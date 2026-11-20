@@ -25,6 +25,47 @@ const nextConfig: NextConfig = {
         destination: "/services/workflow-automation",
         permanent: true,
       },
+      // Legacy URLs previously indexed by search engines
+      {
+        source: "/ai-agent-development",
+        destination: "/services/ai-agent-development",
+        permanent: true,
+      },
+      {
+        source: "/web-development-company-india",
+        destination: "/services/custom-software-development",
+        permanent: true,
+      },
+      {
+        source: "/industries/logistics-transportation",
+        destination: "/services/inventory-management",
+        permanent: true,
+      },
+      {
+        source: "/industries/manufacturing-it-services",
+        destination: "/industries/manufacturing",
+        permanent: true,
+      },
+      {
+        source: "/custom-crm-development",
+        destination: "/services/crm-development",
+        permanent: true,
+      },
+      {
+        source: "/ecommerce-website-development",
+        destination: "/industries/retail-ecommerce",
+        permanent: true,
+      },
+      {
+        source: "/ai-ml-development",
+        destination: "/services/generative-ai-custom-llms",
+        permanent: true,
+      },
+      {
+        source: "/seo-services-india",
+        destination: "/services",
+        permanent: true,
+      },
     ];
   },
 };

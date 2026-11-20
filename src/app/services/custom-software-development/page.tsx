@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    url: "https://spaciva.tech/services/custom-software-development",
+    url: "https://www.spaciva.tech/services/custom-software-development",
     siteName: "Spaciva AI",
     type: "website",
   },
