@@ -595,6 +595,10 @@ export default function ErpSystemsClient() {
           <p className="mt-10 text-slate-600 max-w-[720px]">
             Not listed? If it has an API, we can almost certainly connect it. Some older ERP and accounting software genuinely doesn&apos;t have one, in that case we&apos;ll tell you before you commit and propose a database-level or file-based exchange rather than promising an integration that doesn&apos;t exist.
           </p>
+          <p className="mt-4 text-slate-600 max-w-[720px]">
+            Only need QuickBooks or Xero connected to something else? See{" "}
+            <Link href="/services/quickbooks-xero-integration" className="font-bold text-[#7C3AED] hover:underline">QuickBooks and Xero integration</Link>.
+          </p>
         </div>
       </section>
 

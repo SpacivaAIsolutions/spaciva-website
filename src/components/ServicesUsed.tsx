@@ -13,7 +13,7 @@ export default function ServicesUsed({ hrefs }: { hrefs: string[] }) {
     <section className="py-16 md:py-20 bg-white border-t border-slate-200">
       <div className="max-w-7xl mx-auto px-5 lg:px-10">
         <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-8 text-slate-900">Services used in this project</h2>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className={`grid sm:grid-cols-2 gap-5 ${services.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {services.map((s) => (
             <Link
               key={s.href}

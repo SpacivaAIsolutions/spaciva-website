@@ -46,6 +46,7 @@ const DATA: IndustryData = {
   offers: [
     { title: "Invoice and document processing", desc: "Invoices, receipts, and statements read, validated against your rules, and posted to the ledger, with exceptions sent for review.", href: "/services/document-invoice-processing" },
     { title: "Ledger and ERP integration", desc: "Vendors, invoices, and payments kept in sync across QuickBooks, Xero, Sage, NetSuite, and Business Central.", href: "/services/erp-systems" },
+    { title: "QuickBooks and Xero connections", desc: "Your store, CRM, or own software connected to QuickBooks or Xero when the ready-made app doesn't cover it.", href: "/services/quickbooks-xero-integration" },
     { title: "Finance data pipelines", desc: "Ledger, billing, and bank data pulled into one warehouse on a schedule, monitored so a broken feed doesn't go unnoticed.", href: "/services/data-warehousing-etl" },
     { title: "Management reporting", desc: "Cash, revenue, and margin dashboards on that data layer, refreshed automatically instead of rebuilt each month.", href: "/services/custom-dashboards" },
     { title: "Approval workflows", desc: "Purchase and payment approvals routed by amount and owner, with a full audit trail of who approved what.", href: "/services/workflow-automation" },

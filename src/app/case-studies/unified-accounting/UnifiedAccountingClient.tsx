@@ -308,7 +308,7 @@ export default function UnifiedAccountingClient() {
         </div>
       </section>
 
-      <ServicesUsed hrefs={["/services/document-invoice-processing","/services/erp-systems","/services/data-warehousing-etl"]} />
+      <ServicesUsed hrefs={["/services/quickbooks-xero-integration","/services/document-invoice-processing","/services/erp-systems","/services/data-warehousing-etl"]} />
 
       {/* Next Project Nav */}
       <section className="py-12 bg-white border-t border-slate-200">
