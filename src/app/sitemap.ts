@@ -31,7 +31,7 @@ function entry(route: string): MetadataRoute.Sitemap[number] {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const hubs = ["/", "/services", "/case-studies", "/guides", "/about", "/contact"].filter(
+  const hubs = ["/", "/services", "/case-studies", "/guides", "/about", "/contact", "/privacy"].filter(
     (route) => route === "/" || fs.existsSync(path.join(appDir, route, "page.tsx"))
   );
   const sections = ["services", "industries", "guides", "case-studies"].flatMap((section) =>
