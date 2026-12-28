@@ -622,7 +622,11 @@ export default function DocumentProcessingClient() {
             <Link href="/services/erp-systems" className="font-bold text-[#7C3AED] hover:underline">
               ERP systems
             </Link>
-            .
+            , or on{" "}
+            <Link href="/services/quickbooks-xero-integration" className="font-bold text-[#7C3AED] hover:underline">
+              QuickBooks and Xero integration
+            </Link>{" "}
+            if that&apos;s where your books are.
           </p>
         </div>
       </section>
