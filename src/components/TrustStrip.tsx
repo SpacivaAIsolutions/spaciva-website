@@ -20,7 +20,7 @@ const PARTNERS = [
  * every service page) so the site never shows two different "trusted by" treatments.
  */
 export default function TrustStrip({
-  label = "Trusted by teams in the US, UK, and India",
+  label = "Trusted by teams in the US, UK, UAE, and India",
   sectionClassName = "py-10 bg-white border-y border-[#E2E8F0]",
   containerClassName = "max-w-7xl mx-auto px-5 lg:px-10",
   fadeFrom = "white",

@@ -190,7 +190,7 @@ export default function AboutClient() {
             </h1>
 
             <p className="text-lg md:text-xl text-[#334155] mb-10 leading-relaxed font-medium">
-              Spaciva is an 8-person AI automation and software engineering team based in Ahmedabad, India, working with agencies, professional-services firms, and e-commerce brands across the US, UK, and UAE. We build the AI agents, internal tools, and automated workflows that take repetitive work off your team, and then we stay on to run them.
+              Spaciva is an 8-person AI automation and software engineering team based in Ahmedabad, India, working with agencies, professional-services firms, and e-commerce brands across the US, UK, UAE, and India. We build the AI agents, internal tools, and automated workflows that take repetitive work off your team, and then we stay on to run them.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
