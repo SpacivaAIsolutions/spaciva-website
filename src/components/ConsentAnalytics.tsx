@@ -37,8 +37,42 @@ function subscribe(notify: () => void) {
 }
 
 /**
+ * Lets a visitor who has already answered change their mind. Used on /privacy. It clears the
+ * saved choice and Google's cookies, then reloads so a running gtag script stops as well.
+ */
+export function AnalyticsChoiceReset({ gaId }: { gaId?: string }) {
+  const choice = useSyncExternalStore<Choice | null>(subscribe, readChoice, () => null);
+  if (!gaId || (choice !== "yes" && choice !== "no")) return null;
+
+  const reset = () => {
+    try {
+      localStorage.removeItem(KEY);
+    } catch {
+      // Storage blocked: reloading is enough to forget the choice.
+    }
+    const domain = window.location.hostname.replace(/^www\./, "");
+    for (const cookie of document.cookie.split("; ")) {
+      const name = cookie.split("=")[0];
+      if (!name.startsWith("_ga")) continue;
+      document.cookie = `${name}=; Max-Age=0; path=/`;
+      document.cookie = `${name}=; Max-Age=0; path=/; domain=.${domain}`;
+    }
+    window.location.reload();
+  };
+
+  return (
+    <p>
+      You {choice === "yes" ? "accepted" : "declined"} analytics cookies.{" "}
+      <button type="button" onClick={reset} className="font-bold text-[#7C3AED] hover:underline">
+        Change my choice
+      </button>
+    </p>
+  );
+}
+
+/**
  * Google Analytics, loaded only after the visitor accepts it. Renders nothing at all until
- * NEXT_PUBLIC_GA_ID is set. The banner links to /privacy, so publish that page first.
+ * NEXT_PUBLIC_GA_ID is set.
  */
 export default function ConsentAnalytics({ gaId }: { gaId?: string }) {
   // null on the server and during hydration, where the visitor's choice isn't known.

@@ -317,6 +317,10 @@ export default function ContactPage() {
                       </>
                     )}
                   </button>
+                  <p className="text-sm text-[#334155] text-center">
+                    We use your details to reply to you. See our{" "}
+                    <Link href="/privacy" className="font-bold text-[#7C3AED] hover:underline">privacy policy</Link>.
+                  </p>
                 </form>
               )}
             </motion.div>

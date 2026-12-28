@@ -83,6 +83,9 @@ export default function Footer() {
         <p className="text-sm text-[#334155] font-medium">
           © {new Date().getFullYear()} Spaciva. All rights reserved.
         </p>
+        <Link href="/privacy" className="inline-flex items-center min-h-11 text-sm text-[#334155] font-medium hover:text-[#7C3AED] transition-colors">
+          Privacy policy
+        </Link>
       </div>
     </footer>
   );
