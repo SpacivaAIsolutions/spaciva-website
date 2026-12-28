@@ -496,7 +496,7 @@ export default function CustomSoftwareDevelopmentClient() {
       </section>
 
       {/* Social Trust Strip */}
-      <TrustStrip label="Engineered for ambitious businesses across the US, UK, and India" />
+      <TrustStrip label="Engineered for ambitious businesses across the US, UK, UAE, and India" />
 
       {/* Main Content Layout with Sticky Spec Panel */}
       <div className="max-w-7xl mx-auto px-5 lg:px-10 py-16 md:py-20">
