@@ -1,15 +1,15 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import {
   Bot, Code2, ShieldCheck, Users, KeyRound, Clock, Tag, Wrench,
-  FileCheck2, ChevronDown,
+  FileCheck2,
 } from "lucide-react";
 import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import AnimatedSection from "@/components/AnimatedSection";
+import FaqAccordion from "@/components/FaqAccordion";
 import TrustStrip from "@/components/TrustStrip";
 
 function cn(...c: (string | undefined | false)[]) {
@@ -141,41 +141,6 @@ const FAQS = [
   },
 ];
 
-function FAQItem({ faq, index, isOpen, onClick }: { faq: typeof FAQS[0]; index: number; isOpen: boolean; onClick: () => void }) {
-  const panelId = `about-faq-panel-${index}`;
-  const buttonId = `about-faq-button-${index}`;
-
-  return (
-    <div className="border border-[#E2E8F0] bg-white rounded-2xl overflow-hidden mb-4 shadow-sm hover:border-[#C4B5FD] transition-colors">
-      <button
-        id={buttonId}
-        aria-expanded={isOpen}
-        aria-controls={panelId}
-        className="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none"
-        onClick={onClick}
-      >
-        <span className="flex-1 min-w-0 pr-3 font-bold text-base sm:text-lg text-[#0F172A]">{faq.q}</span>
-        <ChevronDown className={cn("w-5 h-5 shrink-0 text-[#7C3AED] transition-transform duration-300", isOpen && "rotate-180")} />
-      </button>
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            id={panelId}
-            role="region"
-            aria-labelledby={buttonId}
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: "easeInOut" }}
-          >
-            <div className="px-6 pb-5 text-[#334155] leading-relaxed">{faq.a}</div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
-
 const FAQ_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -190,8 +155,6 @@ const FAQ_SCHEMA = {
 };
 
 export default function AboutClient() {
-  const [openFaq, setOpenFaq] = useState<number | null>(0);
-
   return (
     <div className="min-h-screen bg-white text-[#0F172A] overflow-hidden selection:bg-[#7C3AED]/20 selection:text-[#7C3AED] font-sans relative">
       <script
@@ -452,17 +415,7 @@ export default function AboutClient() {
             <p className="text-[#334155] font-medium">Everything you need to know about working with us.</p>
           </div>
 
-          <div>
-            {FAQS.map((faq, index) => (
-              <FAQItem
-                key={index}
-                faq={faq}
-                index={index}
-                isOpen={openFaq === index}
-                onClick={() => setOpenFaq(openFaq === index ? null : index)}
-              />
-            ))}
-          </div>
+          <FaqAccordion faqs={FAQS} />
         </section>
 
         {/* Closing CTA */}

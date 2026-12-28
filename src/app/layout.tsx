@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import localFont from "next/font/local";
+import ConsentAnalytics from "@/components/ConsentAnalytics";
 import LayoutWrapper from "@/components/LayoutWrapper";
 import "./globals.css";
 
@@ -62,6 +63,7 @@ export default function RootLayout({
     <html lang="en" className={`${geist.variable} ${cabinetGrotesk.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col theme-redesign">
         <LayoutWrapper>{children}</LayoutWrapper>
+        <ConsentAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
       </body>
     </html>
   );

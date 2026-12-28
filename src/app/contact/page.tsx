@@ -5,7 +5,9 @@ import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle, Mail, MapPin, Calendar, MessageSquare, Lightbulb, HelpCircle, ExternalLink } from "lucide-react";
 import Script from "next/script";
 import Link from "next/link";
+import BookingButton from "@/components/BookingButton";
 import { LEAD_SOURCE_KEYS } from "@/components/LayoutWrapper";
+import { track } from "@/lib/track";
 
 const TOPICS = [
   "AI agent / chatbot",
@@ -61,12 +63,15 @@ export default function ContactPage() {
       });
       const data = await response.json().catch(() => null);
       if (response.ok && data?.ok) {
+        track("lead_form_submitted", { topic: formData.topic });
         setSubmitted(true);
         setFormData({ name: "", email: "", company: "", topic: "", project: "" });
       } else {
+        track("lead_form_failed");
         alert(data?.error || "Failed to submit request. Please try again.");
       }
     } catch (err) {
+      track("lead_form_failed");
       alert("An error occurred. Please try again later.");
     }
     setIsSubmitting(false);
@@ -134,18 +139,12 @@ export default function ContactPage() {
                   </p>
                 </div>
 
-                <button
-                  onClick={(e) => {
-                    e.preventDefault();
-                    if (typeof window !== 'undefined' && (window as any).Calendly) {
-                      (window as any).Calendly.initPopupWidget({ url: 'https://calendly.com/spacivasolution/30min' });
-                    }
-                  }}
+                <BookingButton
                   className="mt-2 w-full sm:w-auto justify-center px-8 py-4 rounded-full bg-[#7C3AED] text-white font-bold text-base hover:bg-[#6D28D9] hover:scale-[1.02] active:scale-[0.98] transition-all shadow-xl shadow-[#7C3AED]/30 flex items-center gap-2 group"
                 >
                   Let&apos;s Talk Business
                   <ExternalLink className="w-5 h-5 group-hover:translate-x-1 transition-transform shrink-0" />
-                </button>
+                </BookingButton>
               </div>
             </motion.div>
 
@@ -233,8 +232,9 @@ export default function ContactPage() {
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="flex flex-col gap-2">
-                      <label className="text-sm font-bold text-[#334155]">Full Name</label>
+                      <label htmlFor="contact-name" className="text-sm font-bold text-[#334155]">Full Name</label>
                       <input
+                        id="contact-name"
                         type="text"
                         required
                         value={formData.name}
@@ -244,8 +244,9 @@ export default function ContactPage() {
                       />
                     </div>
                     <div className="flex flex-col gap-2">
-                      <label className="text-sm font-bold text-[#334155]">Email Address</label>
+                      <label htmlFor="contact-email" className="text-sm font-bold text-[#334155]">Email Address</label>
                       <input
+                        id="contact-email"
                         type="email"
                         required
                         value={formData.email}
@@ -287,8 +288,9 @@ export default function ContactPage() {
                   </div>
 
                   <div className="flex flex-col gap-2">
-                    <label className="text-sm font-bold text-[#334155]">Project Details</label>
+                    <label htmlFor="contact-project" className="text-sm font-bold text-[#334155]">Project Details</label>
                     <textarea
+                      id="contact-project"
                       required
                       value={formData.project}
                       onChange={(e) => setFormData({ ...formData, project: e.target.value })}
