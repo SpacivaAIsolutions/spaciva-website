@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import InternalBusinessToolsClient from "./InternalBusinessToolsClient";
 
-const TITLE = "Internal Business Tools Development for Ops Teams | Spaciva AI";
+const TITLE = "Custom Internal Tools Development | Spaciva AI";
 const DESCRIPTION =
-  "We build the internal tools your team runs on — admin panels, trackers, approval systems, internal portals. Fixed price, live in weeks, and you own the code outright.";
+  "The spreadsheet or admin panel your team fights with, rebuilt as a tool that fits the job. Fixed price, and you own the code.";
 
 export const metadata: Metadata = {
   title: TITLE,

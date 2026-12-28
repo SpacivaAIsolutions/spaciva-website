@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-const TITLE = "Contact Spaciva AI | Book a 30-Minute AI Automation Call";
+const TITLE = "Book a 30-Minute Automation Call | Spaciva AI";
 const DESCRIPTION =
-  "Book a 30-minute call with Spaciva's engineers to scope an AI automation or custom build, or send a message and get a reply within 24 hours. NDA available before discovery.";
+  "Pick a time to talk to an engineer, or send a message and get a reply within 24 hours. NDA available before we start.";
 
 export const metadata: Metadata = {
   title: TITLE,

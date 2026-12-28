@@ -3,7 +3,7 @@ import CrmDevelopmentClient from "./CrmDevelopmentClient";
 
 const TITLE = "Custom CRM Development Services | Spaciva AI";
 const DESCRIPTION =
-  "When your process doesn't fit HubSpot or Salesforce, we build the CRM that does — your data model, your workflow, your code, fully owned by you.";
+  "A CRM built around how you sell, when the off-the-shelf ones don't fit. Fixed price, no per-seat fees, and you own the code.";
 
 export const metadata: Metadata = {
   title: TITLE,

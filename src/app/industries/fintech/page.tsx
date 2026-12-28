@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import IndustryPage, { type IndustryData } from "@/components/IndustryPage";
 
-const TITLE = "Finance & Accounting Automation for Growing Teams | Spaciva AI";
+const TITLE = "Accounting Automation for Finance Teams | Spaciva AI";
 const DESCRIPTION =
-  "Ledger sync, invoice processing, and ERP integration for finance and accounting teams. Proven on a sync layer across 12+ accounting platforms that cut manual entry 70%.";
+  "For in-house finance teams: invoices read, ledgers kept in step, approvals recorded. 70% less manual entry on our accounting sync build.";
 
 export const metadata: Metadata = {
   title: TITLE,

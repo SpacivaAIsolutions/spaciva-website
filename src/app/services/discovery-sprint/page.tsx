@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import DiscoverySprintClient from "./DiscoverySprintClient";
 
-const TITLE = "Software Project Scoping & Discovery Sprints | Spaciva AI";
+const TITLE = "Software Discovery Sprint: $1,200 Fixed Price | Spaciva AI";
 const DESCRIPTION =
-  "Before anyone can quote your build honestly, someone has to scope it. A fixed-fee discovery sprint that ends in a specification you own — and can take anywhere.";
+  "One to two weeks, $1,200 fixed. You leave with a written scope, risks and a costed range, yours to take anywhere. Comes off the build price.";
 
 export const metadata: Metadata = {
   title: TITLE,

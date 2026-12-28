@@ -3,7 +3,7 @@ import CustomSoftwareDevelopmentClient from "./CustomSoftwareDevelopmentClient";
 
 const TITLE = "Custom Software Development Company | Spaciva AI";
 const DESCRIPTION =
-  "Spaciva is a custom software development company engineering bespoke web applications, enterprise tools, CRMs, ERPs, and cloud systems. Fixed price, 2-week loops, and 100% code ownership.";
+  "Custom software, typically from $8,000, scoped and priced before we write code. You own everything, and we can look after it once it's live.";
 
 export const metadata: Metadata = {
   title: TITLE,

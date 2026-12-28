@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import UnifiedAccountingClient from "./UnifiedAccountingClient";
 
-const TITLE = "Multi-Ledger Accounting Sync (QuickBooks, Xero, NetSuite) | Spaciva AI";
+const TITLE = "Accounting Sync Case Study: 12+ Platforms | Spaciva AI";
 const DESCRIPTION =
-  "How Spaciva built a multi-platform accounting sync layer for 12+ ledgers — QuickBooks, Xero, Sage, NetSuite, Business Central, and more — cutting manual entry by 70%.";
+  "How one sync engine kept vendors, invoices and payments in step across QuickBooks, Xero, NetSuite and more, and cut manual entry by 70%.";
 
 // Article markup so search engines read this as a dated case study.
 const ARTICLE_SCHEMA = {

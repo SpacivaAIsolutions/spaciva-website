@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import DocumentProcessingClient from "./DocumentProcessingClient";
 
-const TITLE = "Invoice & Document Processing Automation Services | Spaciva AI";
+const TITLE = "Invoice Processing Automation Services | Spaciva AI";
 const DESCRIPTION =
-  "Stop retyping invoices, POs, and contracts. We build document processing that reads your files, checks the numbers, and posts them into your systems.";
+  "Invoices, POs and receipts read, checked and posted to QuickBooks, Xero or NetSuite, with a person reviewing anything uncertain.";
 
 export const metadata: Metadata = {
   title: TITLE,

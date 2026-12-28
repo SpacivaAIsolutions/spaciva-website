@@ -3,7 +3,7 @@ import BusinessIntelligenceClient from "./BusinessIntelligenceClient";
 
 const TITLE = "Business Intelligence & Analytics Development | Spaciva AI";
 const DESCRIPTION =
-  "We build the metric layer and self-serve analytics on top of your data — modelled, version-controlled, and governed. No reseller commissions. Fixed price, and you own the whole stack.";
+  "Agree what each number means, fix the data under it, and give your team reports they trust. For companies whose last BI tool let them down.";
 
 export const metadata: Metadata = {
   title: TITLE,

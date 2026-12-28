@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import CreativeLandingPage from "@/components/CreativeLandingPage";
 
 export const metadata: Metadata = {
-  title: "AI Automation for Agencies & DTC Brands | Spaciva AI",
-  description: "Spaciva builds custom AI agents and automations for agencies, professional-services firms, and e-commerce brands in the US and UK. Fixed scope, fixed price, monitored monthly.",
+  title: "AI Automation for Small Businesses | Spaciva AI",
+  description: "We connect your accounting, stock and CRM so data is entered once. For agencies, firms and online stores. Fixed price, and you own the code.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "AI Automation for Agencies & DTC Brands | Spaciva AI",
-    description: "Spaciva builds custom AI agents and automations for agencies, professional-services firms, and e-commerce brands in the US and UK. Fixed scope, fixed price, monitored monthly.",
+    title: "AI Automation for Small Businesses | Spaciva AI",
+    description: "We connect your accounting, stock and CRM so data is entered once. For agencies, firms and online stores. Fixed price, and you own the code.",
     url: "https://www.spaciva.tech",
     siteName: "Spaciva AI",
     images: ["/opengraph-image"],
@@ -17,8 +17,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation for Agencies & DTC Brands | Spaciva AI",
-    description: "Spaciva builds custom AI agents and automations for agencies, professional-services firms, and e-commerce brands in the US and UK. Fixed scope, fixed price, monitored monthly.",
+    title: "AI Automation for Small Businesses | Spaciva AI",
+    description: "We connect your accounting, stock and CRM so data is entered once. For agencies, firms and online stores. Fixed price, and you own the code.",
   },
 };
 

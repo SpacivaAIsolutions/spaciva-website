@@ -3,9 +3,9 @@ import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import CaseStudyCards, { CASE_STUDIES } from "@/components/CaseStudyCards";
 
-const TITLE = "Case Studies: AI Automation & Custom Software | Spaciva AI";
+const TITLE = "Automation & Software Case Studies | Spaciva AI";
 const DESCRIPTION =
-  "Production systems Spaciva has built, with the numbers clients measured: 70% less manual data entry on a 12+ platform accounting sync, 80% faster data entry on a 5,000+ SKU inventory platform.";
+  "What we built, how it works, and the numbers clients measured: 70% less manual entry on an accounting sync, 80% faster entry on a parts system.";
 
 export const metadata: Metadata = {
   title: TITLE,
