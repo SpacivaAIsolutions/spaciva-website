@@ -6,7 +6,7 @@ import { GUIDES } from "@/lib/navigation";
 
 const TITLE = "Guides for Automation & Internal Software | Spaciva AI";
 const DESCRIPTION =
-  "Plain-language guides from the Spaciva engineering team: RAG vs fine-tuning, automation vs AI agents, building vs licensing a CRM, UX for internal tools, and PWAs.";
+  "Plain-language guides from the Spaciva engineering team: RAG vs fine-tuning, automation vs AI agents, building vs licensing a CRM, UX for internal tools, PWAs, and an invoice cost calculator.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -61,7 +61,7 @@ export default function GuidesPage() {
                 <h2 className="text-xl md:text-2xl font-bold text-slate-900 mb-2 group-hover:text-[#7C3AED] transition-colors">{g.title}</h2>
                 <p className="text-slate-600 leading-relaxed mb-4">{g.desc}</p>
                 <span className="inline-flex items-center gap-1.5 font-bold text-[#7C3AED]">
-                  Read the guide
+                  {g.cta ?? "Read the guide"}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
               </Link>
