@@ -1,14 +1,15 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
+import FaqAccordion from "@/components/FaqAccordion";
 import TrustStrip from "@/components/TrustStrip";
 import CaseStudyCards from "@/components/CaseStudyCards";
 import {
   ArrowRight, Sparkles, Code2, Cpu, ShieldCheck,
-  CheckCircle2, ChevronDown, Building2, Factory,
+  CheckCircle2, Building2, Factory,
   ShoppingBag, Rocket, Briefcase,
 } from "lucide-react";
 
@@ -447,34 +448,6 @@ function IndustriesSection() {
   );
 }
 
-function FAQItem({ faq, isOpen, onClick }: { faq: typeof FAQS[0], isOpen: boolean, onClick: () => void }) {
-  return (
-    <div className="border border-[#E2E8F0] bg-white rounded-2xl overflow-hidden mb-4 shadow-sm hover:border-[#C4B5FD] transition-colors">
-      <button
-        className="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none"
-        onClick={onClick}
-      >
-        <span className="flex-1 min-w-0 pr-3 font-bold text-base sm:text-lg text-[#0F172A]">{faq.q}</span>
-        <ChevronDown className={`w-5 h-5 shrink-0 text-[#7C3AED] transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} />
-      </button>
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: "easeInOut" }}
-          >
-            <div className="px-6 pb-5 text-[#334155] leading-relaxed">
-              {faq.a}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
-
 const FAQ_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -489,8 +462,6 @@ const FAQ_SCHEMA = {
 };
 
 function FAQSection() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
-
   return (
     <section className="px-6 md:px-12 max-w-3xl mx-auto pt-8 pb-16 md:pb-24">
       <script
@@ -502,16 +473,7 @@ function FAQSection() {
         <p className="text-[#334155] font-medium">Everything you need to know about working with us.</p>
       </div>
 
-      <div>
-        {FAQS.map((faq, index) => (
-          <FAQItem
-            key={index}
-            faq={faq}
-            isOpen={openIndex === index}
-            onClick={() => setOpenIndex(openIndex === index ? null : index)}
-          />
-        ))}
-      </div>
+      <FaqAccordion faqs={FAQS} />
     </section>
   );
 }
