@@ -80,6 +80,7 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "Invoice Automation Calculator: Is It Worth It?", href: "/guides/invoice-automation-calculator", desc: "Put in your own numbers to see what entering invoices by hand costs, and the most a build should cost you.", published: "2026-12-28", cta: "Open the calculator" },
   { title: "RAG vs Fine-Tuning vs Prompting, Explained", href: "/guides/rag-vs-fine-tuning-vs-prompting", desc: "Five ways to make a model work on your problem, ordered by cost, and how to tell which one you need.", published: "2026-10-29" },
   { title: "Workflow Automation or AI Agent? How to Choose", href: "/guides/automation-vs-ai-agent", desc: "Most processes need automation, not an agent. A practical test for telling the two apart.", published: "2026-10-29" },
   { title: "Build vs License a CRM: The Five-Year Cost Math", href: "/guides/build-vs-license-crm", desc: "Why build-cost-versus-annual-licence is the wrong comparison, and the arithmetic to run instead.", published: "2026-10-29" },

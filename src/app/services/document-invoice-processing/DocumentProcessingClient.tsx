@@ -563,6 +563,10 @@ export default function DocumentProcessingClient() {
           <blockquote className="mt-10 border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-lg font-bold text-slate-900 leading-snug max-w-[680px]">
             Every hour of data entry you remove also removes the errors that hour was going to produce. That second saving is bigger, and it never shows up on the timesheet.
           </blockquote>
+          <p className="mt-6 text-slate-600">
+            Want to check it against your own volume?{" "}
+            <Link href="/guides/invoice-automation-calculator" className="font-bold text-[#7C3AED] hover:underline">Use the invoice automation calculator</Link>.
+          </p>
         </div>
       </section>
 

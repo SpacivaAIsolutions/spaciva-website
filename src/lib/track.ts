@@ -4,7 +4,8 @@ export type LeadEvent =
   | "booking_opened" // visitor clicked a booking button
   | "booking_confirmed" // Calendly confirmed the slot (key event)
   | "lead_form_submitted" // /api/contact answered ok (key event)
-  | "lead_form_failed";
+  | "lead_form_failed"
+  | "calculator_used"; // first change to the invoice calculator; never the numbers
 
 declare global {
   interface Window {
