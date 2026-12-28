@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import AiMonitoringMaintenanceClient from "./AiMonitoringMaintenanceClient";
 
-const TITLE = "AI Monitoring & Maintenance Retainer | Spaciva AI";
+const TITLE = "AI Agent Maintenance & Monitoring from $249/mo | Spaciva AI";
 const DESCRIPTION =
-  "Monitoring, tuning, model updates and fixes on AI systems and automations — ours or someone else's. Monthly, no lock-in, a named engineer who knows it.";
+  "We watch, update and fix AI agents and automations, ours or someone else's. Plans from $249 a month, month to month, with no lock-in.";
 
 export const metadata: Metadata = {
   title: TITLE,

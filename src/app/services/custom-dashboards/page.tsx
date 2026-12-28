@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import CustomDashboardsClient from "./CustomDashboardsClient";
 
-const TITLE = "Custom Dashboard Development for Ops & Client Reporting | Spaciva AI";
+const TITLE = "Custom Dashboard Development Services | Spaciva AI";
 const DESCRIPTION =
-  "We build custom dashboards on a real data layer — your CRM, store, database and ad platforms in one place, refreshed automatically. Fixed price, you own the code.";
+  "Dashboards that pull from your ads, CRM and accounts and refresh themselves, for ops teams and client reporting. Fixed price, you own the code.";
 
 export const metadata: Metadata = {
   title: TITLE,

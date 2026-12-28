@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import IndustryPage, { type IndustryData } from "@/components/IndustryPage";
 
-const TITLE = "AI Automation for Marketing & Creative Agencies | Spaciva AI";
+const TITLE = "AI Automation for Marketing Agencies | Spaciva AI";
 const DESCRIPTION =
-  "We automate the work that eats agency margins: client reporting, onboarding, lead routing, and shared inboxes. Fixed price, live in weeks, monitored monthly.";
+  "Client reports, onboarding and lead routing without the admin. Fixed price, portals in your branding, and you own the code.";
 
 export const metadata: Metadata = {
   title: TITLE,

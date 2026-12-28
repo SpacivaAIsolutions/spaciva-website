@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import AboutClient from "./AboutClient";
 
-const TITLE = "About Spaciva AI — AI Automation & Software Engineers";
+const TITLE = "About Spaciva AI: The Team Behind the Work";
 const DESCRIPTION =
-  "Spaciva is an AI automation and software engineering team in Ahmedabad, India, building custom AI agents, internal tools, and automations for agencies, professional-services firms, and e-commerce brands in the US and UK.";
+  "Spaciva AI is a team of 8 in Ahmedabad, India, building and running automations and custom software for companies in the US, UK, UAE and India.";
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -3,7 +3,7 @@ import CrmAutomationClient from "./CrmAutomationClient";
 
 const TITLE = "CRM Automation & Data Cleanup Services | Spaciva AI";
 const DESCRIPTION =
-  "We clean up your CRM data, connect it to the systems it can't reach, and automate what your team still does by hand. Fixed price, live in weeks.";
+  "HubSpot, Salesforce, Zoho or Pipedrive cleaned up and kept current: duplicates merged, leads routed, records filled in without typing.";
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -28,9 +28,9 @@ const cabinetGrotesk = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.spaciva.tech"),
-  title: "AI Automation for Agencies & DTC Brands | Spaciva AI",
+  title: "AI Automation for Small Businesses | Spaciva AI",
   description:
-    "Spaciva builds custom AI agents and automations for agencies, professional-services firms, and e-commerce brands in the US and UK. Fixed scope, fixed price, monitored monthly.",
+    "We connect your accounting, stock and CRM so data is entered once. For agencies, firms and online stores. Fixed price, and you own the code.",
   // No canonical here: an inherited "/" told Google any page that forgot its own
   // canonical was a duplicate of the homepage. Each page sets its own.
   // Site-wide defaults only. Each page sets its own title/description/url; putting the

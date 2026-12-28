@@ -6,9 +6,9 @@ import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import CaseStudyCards from "@/components/CaseStudyCards";
 import { SERVICE_GROUPS } from "@/lib/navigation";
 
-const TITLE = "AI Automation & Software Development Services | Spaciva AI";
+const TITLE = "AI Automation & Software Services | Spaciva AI";
 const DESCRIPTION =
-  "Every service Spaciva offers, in one place: AI agents and automation, custom software and internal tools, web and SaaS products, and cloud and data work. Fixed price, you own the code.";
+  "Workflow automation, AI agents, integrations, CRMs and internal tools, each with a fixed scope and price. See what we build and what it takes.";
 
 export const metadata: Metadata = {
   title: TITLE,
