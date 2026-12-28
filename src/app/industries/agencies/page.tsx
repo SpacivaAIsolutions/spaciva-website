@@ -60,7 +60,7 @@ const DATA: IndustryData = {
     { q: "Which tools do you connect to?", a: "Most agency stacks: your CRM, project-management tool, Google Workspace or Microsoft 365, Slack or Teams, and the ad and analytics platforms you report from. If a tool has an API we can usually connect it, and we confirm that on the first call before quoting." },
     { q: "Can client portals and reports carry our branding?", a: "Yes. Portals and dashboards are built for you, carry your branding, and you own the code, so there's no per-seat platform fee to pass on to clients." },
     { q: "How long does it take?", a: "Most automations go live in 2 to 3 weeks. A client portal or larger internal tool takes 6 to 12 weeks. You get the timeline with the fixed price, before you commit." },
-    { q: "What happens after launch?", a: "Every system includes a monthly plan: monitoring, tuning, updates, and small changes, with a named engineer who knows your setup. When a client changes their ad account or you change tools, someone is already watching." },
+    { q: "What happens after launch?", a: "Every system includes the first month of monitoring. After that, monthly plans start at $249, and larger plans add small changes and a named engineer who knows your setup. When a client changes their ad account or you change tools, someone on a plan is already watching." },
   ],
   ctaHeading: "Tell us which report takes longest to build.",
   ctaBody: "Book a 30-minute call. We'll look at where your team's hours go, tell you honestly what's worth automating, and give you a fixed price if it is.",

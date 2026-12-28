@@ -105,7 +105,7 @@ const WHY_CHOOSE_US = [
   "Most automations are live in 3 weeks",
   "2–3 hours of daily overlap with US and UK hours",
   "NDA before discovery, standard MSA and SOW",
-  "Every build includes monthly monitoring and tuning",
+  "First month of monitoring included, then from $249 a month",
 ];
 
 // Order matters: the first three are the primary niches and must render first at every breakpoint.
@@ -132,7 +132,7 @@ const FAQS = [
   },
   {
     q: "What happens after a project launches?",
-    a: "Every system we build includes a monthly plan: uptime monitoring, model and prompt tuning, dependency updates, and small feature work, with a named engineer who knows your setup. AI systems drift over time, and that's the nature of the technology, so we scope for it upfront rather than treating it as an afterthought.",
+    a: "Every system we build includes the first month of monitoring. After that, monthly plans start at $249, and larger plans add tuning, small feature work, and a named engineer who knows your setup. AI systems drift over time, and that's the nature of the technology, so we scope for it upfront rather than treating it as an afterthought.",
   },
   { q: "What is your typical timeline?", a: "Most automations go live in 2 to 3 weeks. Custom applications take 6 to 12 weeks, depending on scope. Either way you get a fixed timeline with the fixed price, before you commit." },
   { q: "Who owns the code?", a: "You do. Upon project completion and final payment, 100% of the intellectual property and source code is transferred to your company." },

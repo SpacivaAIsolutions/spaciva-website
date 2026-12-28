@@ -89,7 +89,7 @@ const WHY_FAIL = [
   {
     title: "Nobody owned it after go-live",
     desc: "The implementation partner finished and left. The integrations weren't monitored, an API changed, a sync failed silently, and three weeks of orders didn't reach the warehouse. There was no one to call and no documentation to read.",
-    control: "monitoring and alerting on every integration from day one, plus a monthly plan with a named engineer who knows your setup. This is how every engagement here is scoped, not as an upsell at handover.",
+    control: "monitoring and alerting on every integration from day one, with the first month included. After that, a monthly plan keeps someone watching, and we price it at the start, not at handover.",
   },
 ];
 
