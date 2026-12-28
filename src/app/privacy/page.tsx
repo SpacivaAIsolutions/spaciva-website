@@ -67,6 +67,9 @@ export default function PrivacyPage() {
             Spaciva AI is an automation and software engineering team in Ahmedabad, Gujarat, India. We decide how the
             details described here are used. For any question or request about them, email <EmailLink />.
           </p>
+          <p>
+            Our postal address is Office No. 511, Satyamev Eminence, Sola, Ahmedabad, Gujarat 380060, India.
+          </p>
         </Section>
 
         <Section id="what-we-collect" title="What we collect">
@@ -93,9 +96,10 @@ export default function PrivacyPage() {
 
         <Section id="if-we-contacted-you" title="If we contacted you first">
           <p>
-            We sometimes email businesses we think we can help. For that we use business contact details that are
-            publicly available, such as those on a company&apos;s own website: a name, job title, work email address and
-            facts about the business.
+            We sometimes email businesses we think we can help. For that we use a name, job title, work email address
+            and facts about the business. We get these from company websites, job adverts, public registers and business
+            contact lookup services, which we use to find or check work email addresses. Ask us and we will tell you
+            where we got yours.
           </p>
           <p>
             Reply &ldquo;no&rdquo; to any of these emails, or write to <EmailLink />, and we will stop. We then keep only
@@ -147,6 +151,7 @@ export default function PrivacyPage() {
               Google, which means Google receives your IP address on that page.
             </li>
             <li>The email and video call providers we use to talk to you.</li>
+            <li>Business contact lookup services, when we look for or check a work email address.</li>
           </ul>
           <p>We may also share details if the law requires it.</p>
           <p>
