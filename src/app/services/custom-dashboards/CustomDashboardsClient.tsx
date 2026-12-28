@@ -124,9 +124,7 @@ const FAQS = [
   { q: "What happens when one of our source systems changes its API?", a: "It will, and usually without telling you. Pipelines ship with alerting so we find out before you do, and fixes to anything we built are covered by the monthly plan. Unmonitored pipelines are the main reason dashboards quietly stop being trusted." },
   { q: "Can you take over a dashboard someone else built?", a: "Yes, regularly. We'll audit what exists, usually the pipeline is the problem and the front end is salvageable, and tell you honestly whether to fix or rebuild, with a fixed price for either path." },
   { q: "What does it cost?", a: "It scales with the number of sources, dashboards, and user roles, so we won't quote a figure before the source audit, the gap between a three-source single dashboard and a twelve-source multi-dashboard suite is enormous. You get a fixed price in writing before any work starts, and we carry the risk of our own estimates." },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified
-  // number, consistent with how the same fact is handled on the other service pages.
-  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. A written update every Friday plus a short Loom walkthrough of what moved." },
+  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. A written update every Friday plus a short Loom walkthrough of what moved." },
 ];
 
 const SERVICE_SCHEMA = {

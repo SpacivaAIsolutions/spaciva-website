@@ -11,7 +11,7 @@ const METRICS = [
   { num: "70%", lbl: "Less manual data entry" },
   { num: "1,000+", lbl: "Sync events per day" },
   { num: "OAuth", lbl: "Token rotation secured" },
-  { num: "Zero", lbl: "Token-leak incidents" },
+  { num: "Vaulted", lbl: "Credential storage" },
 ];
 
 const PROBLEM_FEATURES = [
@@ -71,7 +71,7 @@ const SOLUTION_FEATURES = [
 ];
 
 const PLATFORMS = [
-  { title: "QuickBooks Online", desc: "100+ integration patterns. App-store-ready OAuth. Certified-style QBO entity sync.", iconUrl: "https://www.google.com/s2/favicons?domain=quickbooks.intuit.com&sz=128" },
+  { title: "QuickBooks Online", desc: "100+ integration patterns. App-store-ready OAuth. QBO entity sync.", iconUrl: "https://www.google.com/s2/favicons?domain=quickbooks.intuit.com&sz=128" },
   { title: "QuickBooks Desktop", desc: "Legacy and modern connectivity. Desktop-to-cloud migration expertise.", iconUrl: "https://www.google.com/s2/favicons?domain=intuit.com&sz=128" },
   { title: "Xero", desc: "Invoice, contact, and payment sync. Built for UK, AU, and accounting-forward teams.", iconUrl: "https://www.google.com/s2/favicons?domain=xero.com&sz=128" },
   { title: "Sage", desc: "Sage 50, Sage Intacct, Sage Business Cloud. Multi-version support.", iconUrl: "https://www.google.com/s2/favicons?domain=sage.com&sz=128" },
@@ -108,7 +108,7 @@ const OUTCOMES = [
   { num: "70%", title: "Less manual entry", desc: "Vendors, invoices, and payments move through automated pipelines instead of copy-paste between accounting UIs." },
   { num: "1,000+", title: "Events per day", desc: "Serverless workers absorb real-time financial traffic without provisioning a fleet that sits idle overnight." },
   { num: "12+", title: "Platforms, one core", desc: "QuickBooks, Xero, Sage, NetSuite, Business Central, MYOB, FreshBooks, Odoo share the same sync engine — new adapters plug in without rewriting the product." },
-  { num: "Zero", title: "Token-leak incidents", desc: "OAuth rotation and vaulted secrets kept credentials off clients and out of logs across the production run." },
+  { num: "Vaulted", title: "Credential storage", desc: "OAuth rotation and vaulted secrets keep credentials off clients and out of logs." },
   { num: "Owned", title: "Integration IP", desc: "Replacing rented connectors with owned adapters cut recurring iPaaS spend and unlocked deeper entity mappings." },
   { num: "Live", title: "Zero-downtime scale", desc: "Lambda auto-scaling kept sync jobs healthy under load — no overnight batch window that blocked the next business day." }
 ];
@@ -174,7 +174,7 @@ export default function UnifiedAccountingClient() {
                 Finance and product teams were juggling CSV exports, fragile custom scripts, and expensive third-party connectors just to keep vendors, invoices, and payments consistent across QuickBooks, Xero, Sage, NetSuite, Business Central, and a long tail of regional ledgers.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed">
-                Each platform had its own auth model, rate limits, and entity shapes — so "sync" usually meant partial updates, silent failures, and month-end fire drills. The business needed an owned integration layer: one sync engine, modular adapters, and credentials that never leaked.
+                Each platform had its own auth model, rate limits, and entity shapes — so "sync" usually meant partial updates, silent failures, and month-end fire drills. The business needed an owned integration layer: one sync engine, modular adapters, and credentials kept off clients and out of logs.
               </p>
             </div>
 
@@ -211,7 +211,7 @@ export default function UnifiedAccountingClient() {
               Spaciva designed a bi-directional Unified Accounting Integration platform: a shared sync core with modular adapters for all major accounting tools. Vendors, invoices, and payments flow through normalized entity mappers; OAuth 2.0 credentials rotate automatically; workers run on AWS Lambda so traffic spikes do not take the ledger offline.
             </p>
             <p className="text-xl text-slate-600 leading-relaxed">
-              Scheduled jobs and webhook triggers keep systems near real-time. Failed events land in a retry queue with visibility for operators. The result is owned integration logic — deeper mappings, predictable cost, and zero token-leak incidents.
+              Scheduled jobs and webhook triggers keep systems near real-time. Failed events land in a retry queue with visibility for operators. The result is owned integration logic — deeper mappings, predictable cost, and credentials kept in a vault.
             </p>
           </div>
 
@@ -239,7 +239,7 @@ export default function UnifiedAccountingClient() {
           <div className="max-w-3xl mb-16">
             <div className="text-sm font-bold text-[#7C3AED] uppercase tracking-widest mb-4">03b. Platforms we support</div>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-6">One unified API surface across accounting and ERP.</h2>
-            <p className="text-lg text-slate-400">Need a platform not listed here? We have connected SaaS products to 50+ accounting and ERP systems — <a href="/contact" className="text-blue-400 hover:underline">talk to us</a> about your stack.</p>
+            <p className="text-lg text-slate-400">Need a platform not listed here? This build connected 12+ accounting and ERP platforms — <a href="/contact" className="text-blue-400 hover:underline">talk to us</a> about your stack.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">

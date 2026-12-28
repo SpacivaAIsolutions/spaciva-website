@@ -349,7 +349,7 @@ export default function ContactPage() {
                   </div>
                   <div className="min-w-0">
                     <p className="text-[#0F172A] font-medium">Ahmedabad, India</p>
-                    <p className="text-sm text-[#334155]">5 hours of daily overlap with US and UK working hours</p>
+                    <p className="text-sm text-[#334155]">2–3 hours of daily overlap with US and UK working hours</p>
                   </div>
                 </div>
               </div>

@@ -167,9 +167,7 @@ const FAQS = [
   { q: "Can you take over an ERP integration someone else started?", a: "Yes, regularly. We'll audit what exists and tell you honestly whether it's worth salvaging or faster to rebuild, with a fixed price for either path. Sometimes the answer is salvage, a sound integration with no monitoring and no documentation is a much smaller job than it looks." },
   { q: "Should we build a custom ERP or buy one?", a: "Buy, in most cases. Off-the-shelf ERP encodes decades of accounting and inventory practice you don't want to re-derive. A lightweight custom build makes sense in a narrow band: you've outgrown spreadsheets and basic accounting software, your process has genuine specificity a standard system fights, and licence-plus-implementation cost for a Tier 1 ERP exceeds what the problem is worth. We'll tell you honestly which side you're on, and we have no reseller commission riding on the answer." },
   { q: "Who owns the code?", a: "You do. Source code, integration configuration, mapping documentation, and deployment pipelines transfer to you on final payment, whether or not you keep us on a monthly plan. It runs in your accounts." },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified
-  // number, consistent with how the same fact is handled on the other service pages.
-  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. A written update every Friday plus a short Loom walkthrough of what moved." },
+  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. A written update every Friday plus a short Loom walkthrough of what moved." },
 ];
 
 const SERVICE_SCHEMA = {

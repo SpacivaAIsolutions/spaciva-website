@@ -103,8 +103,7 @@ const WHY_CHOOSE_US = [
   "You work with the engineers, not an account manager",
   "Full code and model ownership on final payment",
   "Most automations are live in 3 weeks",
-  // TODO: client to confirm real US/UK daily-overlap hours; using the spec's stated fallback until then.
-  "Video calls in your working hours, not ours",
+  "2–3 hours of daily overlap with US and UK hours",
   "NDA before discovery, standard MSA and SOW",
   "Every build includes monthly monitoring and tuning",
 ];
@@ -129,7 +128,7 @@ const FAQS = [
   // rather than answer vaguely — a non-answer is worse than silence).
   {
     q: "How do you work with clients in different time zones?",
-    a: "We're based in Ahmedabad, India, and stay available for video calls in your US Eastern or UK working hours, not ours. You get a written update every Friday plus a short Loom walkthrough of what moved.",
+    a: "We're based in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours. You get a written update every Friday plus a short Loom walkthrough of what moved.",
   },
   {
     q: "What happens after a project launches?",

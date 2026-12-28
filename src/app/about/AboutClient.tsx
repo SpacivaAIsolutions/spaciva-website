@@ -94,7 +94,7 @@ const WHY_CHOOSE_US = [
   },
   {
     title: "Real overlap with your day",
-    desc: "We work 5 hours of overlap with US Eastern and UK time, with a same-business-day response commitment on anything urgent.",
+    desc: "We keep 2–3 hours of daily overlap with US Eastern and UK working hours, with a same-business-day response commitment on anything urgent.",
     icon: Clock,
   },
   {
@@ -121,7 +121,7 @@ const FAQS = [
   },
   {
     q: "Do you work with companies outside India?",
-    a: "Yes. Most of our work is with clients in the US, UK, and UAE. We run fixed-scope contracts, weekly written updates, and 5 hours of daily overlap with US and UK working hours.",
+    a: "Yes. Most of our work is with clients in the US, UK, and UAE. We run fixed-scope contracts, weekly written updates, and 2–3 hours of daily overlap with US and UK working hours.",
   },
   {
     q: "Who owns the code and the models?",

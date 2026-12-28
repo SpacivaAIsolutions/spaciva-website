@@ -134,9 +134,7 @@ const FAQS = [
   { q: "What if we need changes after launch?", a: "Businesses change, so tools do. The monthly plan covers monitoring, dependency and security updates, and a set amount of feature work each month. You can end it whenever you like and keep everything." },
   { q: "Can you take over a tool someone else built?", a: "Yes, regularly. We'll audit what exists and tell you honestly whether to fix or rebuild, with a fixed price for either path. Sometimes the answer is fix, a tool with sound data underneath and a poor interface is a much smaller job than it looks." },
   { q: "What does it cost?", a: "It scales with the number of tools, integrations, and user roles, so we won't quote a figure before the process audit. You get a fixed price in writing before any work starts, and we carry the risk of our own estimates." },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified
-  // number, consistent with how the same fact is handled on the other service pages.
-  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. A written update every Friday plus a short Loom walkthrough of what moved." },
+  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. A written update every Friday plus a short Loom walkthrough of what moved." },
 ];
 
 const SERVICE_SCHEMA = {

@@ -225,11 +225,9 @@ const FAQS = [
     q: "Who owns what you build?",
     a: "You do. It runs inside your own CRM instance and your own accounts, with documentation handed over. If you stop working with us, everything keeps running and your team or another consultant can maintain it.",
   },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified
-  // number, consistent with how the same fact is handled on the other service pages.
   {
     q: "How do you work with clients abroad?",
-    a: "We're in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. A written update every Friday plus a short Loom walkthrough.",
+    a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. A written update every Friday plus a short Loom walkthrough.",
   },
   // TODO: client to confirm real pricing ($X cleanup/audit, $Y automation build, $Z/month partner
   // plan) and restore the "What does it cost?" FAQ and the pricing section (Section 8) once

@@ -258,11 +258,9 @@ const FAQS = [
     q: "Who owns the code and the models?",
     a: "You do. Source code, prompts, evaluation datasets, and documentation transfer to you on final payment, whether or not you keep us on a monthly plan.",
   },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified number
-  // in the meantime, consistent with how the same fact is handled on the homepage FAQ.
   {
     q: "How do you work across time zones?",
-    a: "We're in Ahmedabad, India, and stay available for video calls in your US Eastern or UK working hours, not ours. You get a written update every Friday plus a Loom walkthrough of what moved.",
+    a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. You get a written update every Friday plus a Loom walkthrough of what moved.",
   },
   // TODO: client to confirm real pricing ($X single-agent, $Y/month, $Z multi-workflow) and add a
   // "How much does an AI agent cost?" FAQ here once confirmed. Per the source spec: omit the
