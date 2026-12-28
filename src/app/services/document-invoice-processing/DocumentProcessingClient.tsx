@@ -51,7 +51,7 @@ const PROCESS = [
   { step: "03", title: "Extract", desc: "Fields are read, including line-item tables, using the right tool for the document rather than one model for everything. Clean digital PDFs are parsed directly. Scans and photos go through OCR first. Variable, unstructured layouts go to a document model." },
   { step: "04", title: "Validate", desc: "Confidence thresholds and your business rules run. Duplicate checks, PO matching, tax and total arithmetic, vendor lookup against your master list, currency handling." },
   { step: "05", title: "Route and post", desc: "Clean documents post straight into QuickBooks, Xero, NetSuite, Zoho Books, Tally, Sage, or your own database. Flagged ones land in a review queue. Approvals route to the right person, with escalation when they sit too long." },
-  { step: "06", title: "Monitor and tune", desc: "Accuracy, exception rate, and throughput tracked on a dashboard you can actually see. Templates retuned as supplier formats change, alerts if the exception rate climbs. This is the monthly plan, and it's scoped in from day one." },
+  { step: "06", title: "Monitor and tune", desc: "Accuracy, exception rate, and throughput tracked on a dashboard you can actually see. Templates retuned as supplier formats change, alerts if the exception rate climbs. The first month of monitoring is included, then this is the monthly plan." },
 ];
 
 const TOOL_GROUPS = [

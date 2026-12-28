@@ -46,7 +46,7 @@ const WHAT_WE_DO = [
   },
   {
     title: "Ongoing monitoring and maintenance",
-    desc: "A monthly plan attached to every system we build: uptime monitoring, dependency updates, small feature work, and a named engineer who knows your setup.",
+    desc: "The first month of monitoring comes with every system we build. After that, monthly plans start at $249 and cover monitoring, updates, and failure response, with small feature work on the larger plans.",
     icon: ShieldCheck,
     href: "/services/ai-monitoring-maintenance",
     link: { href: "/services/ai-monitoring-maintenance", label: "See what's included" },
@@ -133,7 +133,7 @@ const FAQS = [
   },
   {
     q: "What happens after a project launches?",
-    a: "Every system we build comes with a monthly plan: uptime monitoring, updates, and small feature work, with a named engineer who knows your setup. AI systems drift, and that's not a failure case. It's the nature of the technology, and the plan is built to catch it and respond, not just to keep the lights on.",
+    a: "Every system we build comes with the first month of monitoring. After that, monthly plans start at $249, and larger plans add small feature work and a named engineer who knows your setup. AI systems drift, and that's not a failure case. It's the nature of the technology, and the plan is built to catch it and respond, not just to keep the lights on.",
   },
   {
     q: "Will you sign an NDA?",
@@ -222,7 +222,7 @@ export default function AboutClient() {
                 We started Spaciva in 2023 because we kept being called in to fix exactly that: systems that were built correctly and then abandoned. The engineering was rarely the problem. The problem was that nobody had signed up for the part after launch.
               </p>
               <p>
-                So we built the company around that part. Every system we ship comes with a monthly plan to monitor it, tune it, and extend it as your business changes. It&apos;s not an upsell at the end of a project. It&apos;s how the engagement is scoped from day one.
+                So we built the company around that part. Every system we ship comes with its first month of monitoring. After that, a monthly plan can keep watching it, tune it, and extend it as your business changes. We tell you what that costs before you commit, not at the end of a project.
               </p>
             </div>
             <blockquote className="mt-10 border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 md:px-8 md:py-8 text-xl md:text-2xl font-bold text-[#0F172A] leading-snug">

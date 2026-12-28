@@ -62,7 +62,7 @@ const WHY_CHATBOTS_FAIL = [
   },
   {
     title: "The content moved and the index didn't",
-    desc: "Prices changed, the returns policy was rewritten, three products were discontinued. The chatbot keeps answering from the version it was indexed on. Six months later it's confidently quoting a policy you no longer have. This is exactly why every build we ship comes with a monthly plan.",
+    desc: "Prices changed, the returns policy was rewritten, three products were discontinued. The chatbot keeps answering from the version it was indexed on. Six months later it's confidently quoting a policy you no longer have. This is exactly why every build includes the first month of monitoring, and why we recommend a monthly plan after that.",
   },
 ];
 
@@ -208,7 +208,7 @@ const WHY_SPACIVA = [
   { title: "Live in weeks, not quarters", desc: "A single production chatbot typically goes live in about three weeks. Enterprise vendors quote three months because they have three months of process.", icon: Clock },
   { title: "You work with the engineers", desc: "No account manager relaying requirements to a team you never meet. You talk to the people building it.", icon: Code2 },
   { title: "You own all of it", desc: "Source code, prompts, the retrieval pipeline, the test set, and documentation transfer to you on final payment. No proprietary platform, no per-seat licence, no lock-in.", icon: KeyRound },
-  { title: "We stay on", desc: "Every build includes a monthly plan: re-indexing, escalation review, coverage expansion, regression testing. It's scoped from day one, not sold to you at handover.", icon: RefreshCw },
+  { title: "We stay on", desc: "Every build includes the first month of monitoring. After that, a monthly plan can cover re-indexing, escalation review, coverage expansion, and regression testing. We price it at the start, not at handover.", icon: RefreshCw },
 ];
 
 const FAQS = [

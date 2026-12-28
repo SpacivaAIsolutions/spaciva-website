@@ -55,7 +55,7 @@ const WHY_AGENTS_FAIL = [
   },
   {
     title: "It was built once and never touched again",
-    desc: "Your products change, your policies change, and the underlying models change underneath you. An agent that isn't monitored degrades slowly and invisibly until a customer complains. This is exactly why every build we do includes a monthly plan, not as an upsell, but because unmonitored agents fail.",
+    desc: "Your products change, your policies change, and the underlying models change underneath you. An agent that isn't monitored degrades slowly and invisibly until a customer complains. This is exactly why every build we do includes the first month of monitoring, and why we recommend a monthly plan after that: unmonitored agents fail.",
   },
   {
     title: "Nobody owns it after launch",
@@ -206,7 +206,7 @@ const WHY_SPACIVA = [
   },
   {
     title: "We stay on",
-    desc: "Every build includes a monthly plan: monitoring, tuning, updates, and small feature work. It's how we scope from day one, not an upsell at handover.",
+    desc: "Every build includes the first month of monitoring. After that, monthly plans start at $249, and larger plans add tuning and small feature work. You know the cost from day one.",
     icon: RefreshCw,
   },
   {
@@ -236,7 +236,7 @@ const CASE_STUDIES = [
 const FAQS = [
   {
     q: "What does an AI agent development project include?",
-    a: "Workflow discovery, architecture, building the agent against your data, connecting it to your existing tools, testing against real cases, deployment with monitoring, and a monthly plan for tuning and maintenance. You get the source code, prompts, and documentation.",
+    a: "Workflow discovery, architecture, building the agent against your data, connecting it to your existing tools, testing against real cases, and deployment with the first month of monitoring. Tuning and maintenance after that are on a monthly plan, from $249. You get the source code, prompts, and documentation.",
   },
   {
     q: "How long does it take?",

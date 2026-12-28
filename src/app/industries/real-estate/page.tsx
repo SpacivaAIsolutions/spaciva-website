@@ -59,7 +59,7 @@ const DATA: IndustryData = {
     { q: "Which CRMs do you work with?", a: "Off-the-shelf CRMs with an API, including HubSpot, Salesforce, Pipedrive, and Zoho, as well as property-specific systems that expose one. We confirm your stack on the first call. If your process doesn't fit any CRM, we can build one." },
     { q: "Can it reply to leads automatically?", a: "Yes, within rules you set: an instant acknowledgement and booking link for every lead, and anything that needs judgment routed to an agent." },
     { q: "How long does it take?", a: "Most automations go live in 2 to 3 weeks. A portal or larger integration takes 6 to 12 weeks. You get the timeline with the fixed price, before you commit." },
-    { q: "What happens after launch?", a: "Every system includes a monthly plan: monitoring, tuning, updates, and small changes, with a named engineer who knows your setup." },
+    { q: "What happens after launch?", a: "Every system includes the first month of monitoring. After that, monthly plans start at $249, and larger plans add small changes and a named engineer who knows your setup." },
   ],
   ctaHeading: "Tell us how long your first reply takes.",
   ctaBody: "Book a 30-minute call. We'll map where your leads come from, tell you honestly what's worth automating, and give you a fixed price if it is.",

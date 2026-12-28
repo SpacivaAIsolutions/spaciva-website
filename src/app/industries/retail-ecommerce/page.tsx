@@ -59,7 +59,7 @@ const DATA: IndustryData = {
     { q: "Which store platforms do you work with?", a: "We connect to the major store platforms and marketplaces through their APIs, along with your accounting system, warehouse or 3PL, and ad accounts. We confirm your exact stack on the first call before quoting." },
     { q: "Will an AI agent give customers wrong answers?", a: "It answers only from your policies and order data, cites what it used, and hands off to a person when it isn't confident. Accuracy is tested against real past tickets before launch, not after." },
     { q: "How long does it take?", a: "Most automations go live in 2 to 3 weeks. An inventory system or larger integration takes 6 to 12 weeks. You get the timeline with the fixed price, before you commit." },
-    { q: "What happens during peak season?", a: "Every system ships with a monthly plan and a named engineer who knows your setup. Tell us when your peaks are and we'll check capacity and alerts ahead of them." },
+    { q: "What happens during peak season?", a: "If you're on a monthly plan, tell us when your peaks are and we'll check capacity and alerts ahead of them. The first month of monitoring is included with every system, and plans start at $249 a month after that." },
   ],
   ctaHeading: "Tell us where your stock numbers stop matching.",
   ctaBody: "Book a 30-minute call. We'll look at your channels and workflows, tell you honestly what's worth automating, and give you a fixed price if it is.",

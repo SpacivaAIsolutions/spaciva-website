@@ -59,7 +59,7 @@ const DATA: IndustryData = {
     { q: "Do we have to replace our ERP?", a: "No. Most of our manufacturing work sits alongside an existing ERP: integrations, custom modules, and tools for the gaps it doesn't cover. We won't sell you a rollout." },
     { q: "Can you import our existing spreadsheets?", a: "Yes. Bulk imports run through validation first: required fields, duplicate part numbers, and type and range checks, with bad rows rejected and reported rather than loaded silently." },
     { q: "How long does it take?", a: "Most automations go live in 2 to 3 weeks. An inventory system or ERP integration takes 6 to 12 weeks. You get the timeline with the fixed price, before you commit." },
-    { q: "What happens after launch?", a: "Every system includes a monthly plan: monitoring, fixes, updates, and small changes, with a named engineer who knows your setup." },
+    { q: "What happens after launch?", a: "Every system includes the first month of monitoring. After that, monthly plans start at $249, and larger plans add small changes and a named engineer who knows your setup." },
   ],
   ctaHeading: "Tell us which number nobody trusts.",
   ctaBody: "Book a 30-minute call. We'll look at your stock and paperwork flow, tell you honestly what's worth automating, and give you a fixed price if it is.",
