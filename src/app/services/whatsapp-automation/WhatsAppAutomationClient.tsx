@@ -169,11 +169,9 @@ const FAQS = [
     q: "Who owns what you build?",
     a: "You do. Code, flows, templates, and documentation transfer to you on final payment. It runs in your accounts, on your BSP contract. If you stop working with us, it keeps running.",
   },
-  // TODO: client to confirm real US/UK/Gulf daily-overlap hours; rephrased to avoid an unverified
-  // number, consistent with how the same fact is handled on the other service pages.
   {
     q: "How do you work with clients abroad?",
-    a: "We're in Ahmedabad, India, and stay available for video calls in your US, UK, and Gulf working hours, not ours. A written update every Friday plus a short Loom walkthrough.",
+    a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours, and video calls in Gulf working hours. A written update every Friday plus a short Loom walkthrough.",
   },
 ];
 

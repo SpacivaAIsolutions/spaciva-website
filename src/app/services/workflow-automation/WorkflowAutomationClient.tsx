@@ -202,11 +202,9 @@ const FAQS = [
     q: "What's the smallest project you'll take?",
     a: "A single workflow. Plenty of clients start with one, see the time it gives back, and expand from there. We'd rather start small and be right than sell you a package you're unsure about.",
   },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified number,
-  // consistent with how the same fact is handled on the other service pages.
   {
     q: "How do you work with clients abroad?",
-    a: "We're in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. Written update every Friday plus a short Loom walkthrough.",
+    a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. Written update every Friday plus a short Loom walkthrough.",
   },
   // TODO: client to confirm real pricing ($X single workflow, $Y package, $Z/month partner plan)
   // and restore the "What does it cost?" FAQ and the open pricing table (Section 7) once

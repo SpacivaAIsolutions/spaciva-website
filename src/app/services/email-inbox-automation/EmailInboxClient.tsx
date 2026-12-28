@@ -180,9 +180,7 @@ const FAQS = [
   { q: "Can't Gmail filters do this?", a: "For simple, keyword-based sorting, yes, and if that's all you need we'll tell you on the call. People come to us when the sorting needs to understand what the message actually means, pull context from another system, draft a reply, or log to a CRM, which is where rules-based filters stop." },
   { q: "Is our email used to train AI models?", a: "No. We use API tiers with training disabled, or self-hosted models where the data needs to stay inside your environment." },
   { q: "Who owns what you build?", a: "You do. It runs in your accounts, on your platforms, with documentation handed over. If you stop working with us, it keeps running and your team can maintain it." },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified number,
-  // consistent with how the same fact is handled on the other service pages.
-  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. A written update every Friday plus a short Loom walkthrough." },
+  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. A written update every Friday plus a short Loom walkthrough." },
   // TODO: client to confirm real pricing ($X single inbox, $Y multi-inbox, $Z/month partner plan)
   // and restore the "What does it cost?" FAQ and the pricing section (Section 8) once confirmed.
   // Per the source spec: delete rather than publish ranges that can't be honoured.

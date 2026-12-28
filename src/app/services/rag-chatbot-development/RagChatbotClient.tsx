@@ -244,11 +244,9 @@ const FAQS = [
     q: "What happens when our content changes?",
     a: "That's what the monthly plan covers. We re-index changed content, review what got escalated, close coverage gaps, and re-run the regression suite. Content drift is the most common reason chatbots quietly stop being useful, so we scope for it upfront.",
   },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified number,
-  // consistent with how the same fact is handled on the other two service pages.
   {
     q: "How do you work across time zones?",
-    a: "We're in Ahmedabad, India, and stay available for video calls in your US Eastern and UK working hours, not ours. Written update every Friday plus a Loom walkthrough.",
+    a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. Written update every Friday plus a Loom walkthrough.",
   },
   // TODO: client to confirm real pricing ($X single chatbot, $Y multi-source, $Z/month plan, and a
   // typical running-cost range) and restore the pricing section (Section 13) and the "How much does

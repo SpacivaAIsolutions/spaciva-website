@@ -37,7 +37,7 @@ const SPEC_ITEMS = [
   { section: "Capability", label: "Evaluation", value: "Test sets, regression suites, drift monitoring" },
   { section: "Delivery", label: "Infrastructure", value: "Your cloud, your region, or on-premise" },
   { section: "Delivery", label: "Engagement", value: "Fixed scope, monthly retainer, or embedded team" },
-  { section: "Delivery", label: "Base", value: "Ahmedabad, India · overlaps US and UK working hours" },
+  { section: "Delivery", label: "Base", value: "Ahmedabad, India · 2–3 hr daily US & UK overlap" },
   { section: "Ownership", label: "You own", value: "Weights, code, prompts, pipelines, documentation" },
   { section: "Ownership", label: "Data", value: "Never used for model training" },
 ];
@@ -169,11 +169,9 @@ const FAQS = [
     q: "Can you take over a stalled build?",
     a: "Yes, and it’s a common way clients start with us. We’d begin with an assessment of what exists, including telling you honestly if the right move is to rebuild rather than continue.",
   },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified
-  // number, consistent with how the same fact is handled on the other service pages.
   {
     q: "How do you work with clients abroad?",
-    a: "We’re in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. A written update every Friday plus a short Loom walkthrough.",
+    a: "We’re in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. A written update every Friday plus a short Loom walkthrough.",
   },
 ];
 

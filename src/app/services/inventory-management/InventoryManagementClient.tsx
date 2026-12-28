@@ -195,9 +195,7 @@ const FAQS = [
   { q: "What happens to our existing stock data?", a: "Audited and cleansed before it moves, with the rules agreed in writing, then validated against the source before anything is switched off. Your current process keeps running in parallel until the new one reconciles. We don't do cutovers that depend on everything being right first time." },
   { q: "What if a channel changes its API?", a: "They do, usually without warning. Every sync ships with alerting so we find out before you do, and fixes to anything we built are covered by the monthly plan. Unmonitored syncs failing silently is the main way inventory accuracy quietly decays after a project ends." },
   { q: "Who owns the code and the data?", a: "You do. Source code, database, integration configuration, and documentation transfer to you on final payment, whether or not you keep us on a monthly plan. It runs in your accounts." },
-  // TODO: client to confirm real US/UK daily-overlap hours; rephrased to avoid an unverified
-  // number, consistent with how the same fact is handled on the other service pages.
-  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, and stay available for video calls in your US and UK working hours, not ours. A written update every Friday plus a short Loom walkthrough of what moved." },
+  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours and a same-business-day response commitment on anything urgent. A written update every Friday plus a short Loom walkthrough of what moved." },
 ];
 
 const SERVICE_SCHEMA = {

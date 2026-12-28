@@ -75,7 +75,7 @@ const FAQS = [
   { q: "Is this the same as a requirements document?", a: "It includes one, and adds the parts a requirements document usually leaves out: what was checked in your actual systems, what the risks are, what was deliberately excluded, and why. A requirements list tells a developer what to build. A specification tells them enough to price it." },
   { q: "Do you do product strategy more broadly, roadmaps, positioning, pricing?", a: "No. Our horizon is a build; yours is the business, and holding years of product context is a role for someone inside it. If you need that, you need a hire or a specialist consultancy, an agency offering it is describing a dependency rather than a service." },
   { q: "What does it cost, and does it come off the build?", a: "$1,200, and yes, if you build with us, the fee comes off. If you don't, you keep the specification and we've been paid fairly for the work." },
-  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, and stay available for calls in your US Eastern or UK working hours. The sprint runs on calls and written work, so distance genuinely doesn't affect it." },
+  { q: "How do you work with clients abroad?", a: "We're in Ahmedabad, India, with 2–3 hours of daily overlap with US Eastern and UK working hours. The sprint runs on calls and written work, so distance genuinely doesn't affect it." },
 ];
 
 const ARTICLE_SCHEMA = {
