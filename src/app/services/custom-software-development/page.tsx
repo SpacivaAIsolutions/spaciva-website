@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: "https://www.spaciva.tech/services/custom-software-development",
     siteName: "Spaciva AI",
+    images: ["/opengraph-image"],
     type: "website",
   },
   twitter: {
