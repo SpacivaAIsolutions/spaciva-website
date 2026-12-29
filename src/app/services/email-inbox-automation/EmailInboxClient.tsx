@@ -316,6 +316,7 @@ export default function EmailInboxClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — centred, single column, before/after strip. No real (anonymised) inbox screenshot
           exists to build the exact visual the spec calls for, and a mockup with placeholder sender
           names ("John Smith · Re: Meeting") is exactly the fake-looking trap the spec warns
@@ -696,6 +697,7 @@ export default function EmailInboxClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

@@ -131,6 +131,7 @@ export default function UxForInternalSoftwareClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero + self-diagnosis — D-2's adaptation of D's decision-tool device: a scannable
           recognition list rather than an interactive tool, real semantic text throughout. */}
       <section className="relative pt-28 pb-16 md:pt-36 md:pb-20 overflow-hidden bg-slate-50">
@@ -394,6 +395,7 @@ export default function UxForInternalSoftwareClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

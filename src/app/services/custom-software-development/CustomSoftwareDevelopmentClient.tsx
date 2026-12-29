@@ -379,6 +379,7 @@ export default function CustomSoftwareDevelopmentClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero Section */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#7C3AED]/20 via-[#0F172A] to-[#0F172A] -z-10" />
@@ -747,6 +748,7 @@ export default function CustomSoftwareDevelopmentClient() {
         </div>
       </div>
 
+      </main>
       <Footer />
     </div>
   );

@@ -214,6 +214,7 @@ export default function CrmDevelopmentClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — dark base, data-model diagram as the hero element. Built from the one industry
           shape confirmed as genuine delivery experience: property, connected to viewings,
           offers, and a deal with separate buyer/seller sides. */}
@@ -584,6 +585,7 @@ export default function CrmDevelopmentClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

@@ -366,6 +366,7 @@ export default function CloudDevopsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, centred. Beneath the copy: a two-track deploy timeline diagram plus
           the same comparison as real semantic text, distinct from every other B hero device. */}
       <section className="relative pt-28 pb-16 md:pt-36 md:pb-20 overflow-hidden bg-slate-50">
@@ -798,6 +799,7 @@ export default function CloudDevopsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

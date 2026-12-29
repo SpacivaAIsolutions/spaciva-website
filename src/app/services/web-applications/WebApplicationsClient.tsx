@@ -379,6 +379,7 @@ export default function WebApplicationsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — dark base, the application-anatomy diagram: six concerns around a central
           core, not a flow and not a stack, distinct from every other Template C hero. */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden">
@@ -829,6 +830,7 @@ export default function WebApplicationsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

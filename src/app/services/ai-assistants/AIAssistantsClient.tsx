@@ -329,6 +329,7 @@ export default function AIAssistantsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, two column. Right side is a Slack-thread mockup built in HTML/CSS in the
           site's own colours, not a screenshot — and per the source spec, the point of the mockup
           is that a person is in the thread using it, not an AI talking to itself. */}
@@ -764,6 +765,7 @@ export default function AIAssistantsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

@@ -298,6 +298,7 @@ export default function AiMonitoringMaintenanceClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, two column. Right side is an illustrative system-status panel, not a
           live dashboard, chosen because "someone is watching this" is the entire product. */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden bg-slate-50">
@@ -647,6 +648,7 @@ export default function AiMonitoringMaintenanceClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

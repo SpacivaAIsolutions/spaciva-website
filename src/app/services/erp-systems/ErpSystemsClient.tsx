@@ -244,6 +244,7 @@ export default function ErpSystemsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, two column. Right side is a hub-and-spoke integration map, not a
           screenshot: the visual argument that this page sells the connections around an ERP,
           not the ERP itself. */}
@@ -733,6 +734,7 @@ export default function ErpSystemsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

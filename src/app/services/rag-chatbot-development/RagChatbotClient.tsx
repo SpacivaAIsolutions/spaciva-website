@@ -333,6 +333,7 @@ export default function RagChatbotClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light. Single column: no real chatbot screenshot to show, and a stock illustration
           would undercut a page whose whole argument is "we ship real things." */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden bg-slate-50">
@@ -818,6 +819,7 @@ export default function RagChatbotClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

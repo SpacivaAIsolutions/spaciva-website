@@ -249,6 +249,7 @@ export default function BusinessIntelligenceClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, two column. Right side is a data-maturity ladder: a self-location
           device, not an architecture diagram. Rungs 1-2 muted, rung 3 mid-tone, rung 4 accent,
           with the "most teams are here" annotation pointing at rung 3. */}
@@ -740,6 +741,7 @@ export default function BusinessIntelligenceClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

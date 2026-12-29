@@ -281,6 +281,7 @@ export default function DocumentProcessingClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light. Single column: no real anonymised invoice image to build the before/after
           visual from, and a mockup with placeholder text would undercut this page's whole
           argument, so it runs full-width text like the other service pages' same fallback. */}
@@ -701,6 +702,7 @@ export default function DocumentProcessingClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );
