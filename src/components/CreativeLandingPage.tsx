@@ -520,7 +520,8 @@ export default function CreativeLandingPage() {
         }}
       />
 
-      <main className="relative z-10">
+      {/* The page already supplies <main>, so this is a plain wrapper. */}
+      <div className="defer-offscreen relative z-10">
         <HeroSection />
         <WhatWeDoSection />
         <CaseStudyCards
@@ -532,9 +533,9 @@ export default function CreativeLandingPage() {
         <IndustriesSection />
         <FAQSection />
         <CTASection />
-      </main>
+      </div>
 
-      <div className="relative z-10">
+      <div className="defer-offscreen relative z-10">
         <Footer />
       </div>
     </div>
