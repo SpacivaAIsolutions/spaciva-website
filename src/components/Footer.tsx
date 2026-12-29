@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { SERVICE_GROUPS, INDUSTRY_LINKS } from "@/lib/navigation";
 
 // Columns render from the shared directory in lib/navigation. The navbar mega-menu only mounts
@@ -59,7 +59,7 @@ export default function Footer() {
 
         {Object.entries(FOOTER_LINKS).map(([category, links]) => (
           <div key={category}>
-            <h4 className="font-bold text-[#0F172A] mb-4">{category}</h4>
+            <h3 className="font-bold text-[#0F172A] mb-4">{category}</h3>
             <ul className="flex flex-col gap-1">
               {links.map(link => (
                 <li key={link.name}>

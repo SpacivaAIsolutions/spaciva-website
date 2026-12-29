@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
@@ -62,6 +62,7 @@ export default function GuideArticle({ data }: { data: GuideData }) {
 
   return (
     <div className="min-h-screen bg-white text-[#0F172A] overflow-x-hidden selection:bg-[#7C3AED]/20 selection:text-[#7C3AED]">
+      <main>
       {schemas.map((schema, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
@@ -139,6 +140,7 @@ export default function GuideArticle({ data }: { data: GuideData }) {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

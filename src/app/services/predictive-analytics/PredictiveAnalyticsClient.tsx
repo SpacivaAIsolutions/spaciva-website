@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight, ChevronDown,
@@ -255,7 +255,7 @@ function ForecastChart() {
           <strong className="font-bold text-slate-900">The shaded band is the range we&apos;re actually confident about.</strong> It widens the further out it goes, on purpose, every competitor draws one confident line instead.
         </p>
       </div>
-      <p className="text-xs text-slate-400 mt-2">Illustrative shape, not a client result.</p>
+      <p className="text-xs text-slate-500 mt-2">Illustrative shape, not a client result.</p>
     </div>
   );
 }
@@ -310,7 +310,7 @@ export default function PredictiveAnalyticsClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
                 Predictive Analytics
               </div>
@@ -334,16 +334,13 @@ export default function PredictiveAnalyticsClient() {
               <p className="text-sm font-semibold text-slate-500">
                 No per-prediction pricing · Ranges, not point estimates · You own the model and the code
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-lg mx-auto lg:max-w-none bg-white border border-slate-200 rounded-[2rem] p-5 sm:p-7 shadow-xl"
+            <div
+              className="animate-rise w-full max-w-lg mx-auto lg:max-w-none bg-white border border-slate-200 rounded-[2rem] p-5 sm:p-7 shadow-xl"
             >
               <ForecastChart />
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -588,17 +585,17 @@ export default function PredictiveAnalyticsClient() {
                 className="relative flex gap-6 md:gap-10 pb-12 last:pb-0"
               >
                 <div className="flex flex-col items-center shrink-0">
-                  <span className={cn("text-4xl md:text-5xl font-light tabular-nums", item.decision ? "text-amber-500" : "text-[#7C3AED]")}>{item.step}</span>
+                  <span className={cn("text-4xl md:text-5xl font-light tabular-nums", item.decision ? "text-amber-600" : "text-[#7C3AED]")}>{item.step}</span>
                   {idx < PROCESS.length - 1 && <div className="w-px flex-1 bg-[#E2E8F0] mt-4" />}
                 </div>
                 <div className="pt-2 md:pt-3">
                   <div className="flex flex-wrap items-center gap-3 mb-2">
                     <h3 className="text-xl md:text-2xl font-bold text-slate-900">{item.title}</h3>
-                    <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">
+                    <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">
                       {item.duration}
                     </span>
                     {item.marker && (
-                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500 text-white text-xs font-bold uppercase tracking-wide">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-700 text-white text-xs font-bold uppercase tracking-wide">
                         <Milestone className="w-3.5 h-3.5" />
                         {item.marker}
                       </span>
@@ -626,8 +623,8 @@ export default function PredictiveAnalyticsClient() {
                   <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-white shadow-sm")}>
                     <item.icon className={cn("w-4.5 h-4.5", item.current ? "text-white" : "text-[#7C3AED]")} />
                   </span>
-                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-400 font-normal"> (this page)</span>}</h3>
-                  <p className="text-slate-500 text-xs leading-relaxed">{item.desc}</p>
+                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-600 font-normal"> (this page)</span>}</h3>
+                  <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
                 </>
               );
               return item.href ? (

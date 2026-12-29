@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, Send, ArrowDown,
@@ -338,7 +338,7 @@ export default function AIAssistantsClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
                 AI Assistants
               </div>
@@ -362,13 +362,10 @@ export default function AIAssistantsClient() {
               <p className="text-sm font-semibold text-slate-500">
                 Live in 3–4 weeks · Runs on your data, in your tools, owned by you
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-sm mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-sm mx-auto lg:max-w-none"
             >
               <div className="bg-white rounded-[2rem] border border-slate-200 shadow-xl p-4 sm:p-5">
                 <div className="flex items-center gap-2.5 pb-4 mb-4 border-b border-slate-100">
@@ -377,7 +374,7 @@ export default function AIAssistantsClient() {
                   </div>
                   <div>
                     <p className="font-bold text-sm text-slate-900">account-questions</p>
-                    <p className="text-xs text-slate-400">Slack · internal assistant</p>
+                    <p className="text-xs text-slate-500">Slack · internal assistant</p>
                   </div>
                 </div>
 
@@ -395,7 +392,7 @@ export default function AIAssistantsClient() {
                     </div>
                     <div className="bg-[#7C3AED] text-white rounded-2xl rounded-tl-sm px-4 py-3 max-w-[85%]">
                       <p className="text-sm leading-relaxed mb-2">Contract renews 14 Sept · last invoice paid 3 Aug · one open support ticket (#2291, waiting on us) · account owner is Priya.</p>
-                      <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide text-white/70">
+                      <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide text-white">
                         <Send className="w-2.5 h-2.5" /> Sources: CRM, billing, helpdesk
                       </span>
                     </div>
@@ -409,7 +406,7 @@ export default function AIAssistantsClient() {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -594,7 +591,7 @@ export default function AIAssistantsClient() {
             ))}
           </div>
 
-          <h3 className="text-sm font-bold uppercase tracking-widest text-slate-400 mb-4">Connected to</h3>
+          <h3 className="text-sm font-bold uppercase tracking-widest text-slate-500 mb-4">Connected to</h3>
           <div className="flex flex-wrap gap-2 mb-6">
             {CONNECTED_TOOLS.map((tool) => (
               <span key={tool.name} className="inline-flex items-center gap-1.5 pl-2 pr-3 py-1.5 rounded-full bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-600">
@@ -679,7 +676,7 @@ export default function AIAssistantsClient() {
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 ) : (
-                  <span className="mt-auto text-xs font-bold uppercase tracking-wide text-[#7C3AED]/60">This page</span>
+                  <span className="mt-auto text-xs font-bold uppercase tracking-wide text-[#7C3AED]">This page</span>
                 )}
               </div>
             ))}

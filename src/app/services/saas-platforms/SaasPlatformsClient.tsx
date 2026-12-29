@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, AlertTriangle,
@@ -182,7 +182,7 @@ export default function SaasPlatformsClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
                 SaaS Platforms
               </div>
@@ -206,21 +206,18 @@ export default function SaasPlatformsClient() {
               <p className="text-sm font-semibold text-slate-500">
                 Fixed scope, fixed price · We don&apos;t take equity · Your repo and your cloud, from day one
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-md mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-md mx-auto lg:max-w-none"
             >
               <div className="bg-white rounded-[2rem] border border-slate-200 shadow-xl p-6 sm:p-8">
                 <div className="mb-6">
-                  <p className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">What founders plan for v1</p>
+                  <p className="text-xs font-bold uppercase tracking-widest text-slate-500 mb-3">What founders plan for v1</p>
                   <div className="relative max-h-[130px] overflow-hidden">
                     <ul className="flex flex-wrap gap-1.5">
                       {PLANNED_V1.map((item) => (
-                        <li key={item} className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-400 text-xs font-semibold">{item}</li>
+                        <li key={item} className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">{item}</li>
                       ))}
                     </ul>
                     <div className="absolute bottom-0 left-0 right-0 h-10 bg-gradient-to-t from-white to-transparent" aria-hidden="true" />
@@ -239,8 +236,8 @@ export default function SaasPlatformsClient() {
                   </ul>
                 </div>
               </div>
-              <p className="text-xs text-slate-400 mt-3 text-center">The right-hand list ships. The left-hand list is a roadmap, built against paying customers rather than assumptions.</p>
-            </motion.div>
+              <p className="text-xs text-slate-500 mt-3 text-center">The right-hand list ships. The left-hand list is a roadmap, built against paying customers rather than assumptions.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -481,8 +478,8 @@ export default function SaasPlatformsClient() {
                   <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-white shadow-sm")}>
                     <item.icon className={cn("w-4.5 h-4.5", item.current ? "text-white" : "text-[#7C3AED]")} />
                   </span>
-                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-400 font-normal"> (this page)</span>}</h3>
-                  <p className="text-slate-500 text-xs leading-relaxed">{item.desc}</p>
+                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-600 font-normal"> (this page)</span>}</h3>
+                  <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
                 </>
               );
               return item.href ? (

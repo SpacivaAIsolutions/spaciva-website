@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { ArrowRight } from "lucide-react";
 import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
@@ -56,6 +56,7 @@ const SCHEMAS = [
 export default function ServicesPage() {
   return (
     <div className="min-h-screen bg-white text-[#0F172A] overflow-x-hidden">
+      <main>
       {SCHEMAS.map((schema, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
@@ -128,6 +129,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

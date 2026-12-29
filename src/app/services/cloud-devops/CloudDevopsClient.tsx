@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -372,7 +372,7 @@ export default function CloudDevopsClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[900px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               Cloud &amp; DevOps
             </div>
@@ -396,21 +396,21 @@ export default function CloudDevopsClient() {
             <p className="text-sm font-semibold text-slate-500 mb-10">
               Your AWS account, your code, your control · Fixed price · No lock-in and no proprietary tooling
             </p>
-          </motion.div>
+          </div>
 
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.15 }}>
+          <div className="animate-rise">
             <div className="bg-white border border-slate-200 rounded-[1.5rem] shadow-lg p-6 sm:p-8">
               <DeployTimeline />
             </div>
-          </motion.div>
+          </div>
 
           <div className="mt-6 max-w-2xl mx-auto text-left">
             <table className="w-full border-collapse text-sm">
               <caption className="sr-only">Deploy comparison: today versus after</caption>
               <thead>
                 <tr className="border-b border-slate-200">
-                  <th scope="col" className="py-2 text-xs font-bold uppercase tracking-widest text-slate-400 text-left"></th>
-                  <th scope="col" className="py-2 text-xs font-bold uppercase tracking-widest text-slate-400 text-left">Today</th>
+                  <th scope="col" className="py-2 text-xs font-bold uppercase tracking-widest text-slate-500 text-left"></th>
+                  <th scope="col" className="py-2 text-xs font-bold uppercase tracking-widest text-slate-500 text-left">Today</th>
                   <th scope="col" className="py-2 text-xs font-bold uppercase tracking-widest text-[#7C3AED] text-left">After</th>
                 </tr>
               </thead>
@@ -528,7 +528,7 @@ export default function CloudDevopsClient() {
 
               <div className="grid md:grid-cols-2 md:gap-6">
                 <div>
-                  <h3 className="font-bold text-slate-400 text-xs uppercase tracking-widest mb-4">A month now</h3>
+                  <h3 className="font-bold text-slate-500 text-xs uppercase tracking-widest mb-4">A month now</h3>
                   <div className="flex flex-col gap-4">
                     {MONTH_NOW.map((row) => (
                       <div key={row.week} className="bg-slate-50 rounded-2xl p-5">
@@ -562,7 +562,7 @@ export default function CloudDevopsClient() {
                 <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-6">
                   <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">A cloud cost and readiness audit</h2>
                   <span className="text-2xl font-extrabold text-[#7C3AED]">$299</span>
-                  <span className="text-sm font-bold text-slate-400 uppercase tracking-wide">One week</span>
+                  <span className="text-sm font-bold text-slate-500 uppercase tracking-wide">One week</span>
                 </div>
                 <p className="text-slate-600 leading-relaxed mb-8 max-w-[680px]">
                   The easiest way to find out whether we&apos;re useful, and the one engagement that frequently pays for itself before it finishes.
@@ -622,7 +622,7 @@ export default function CloudDevopsClient() {
                       <div className="lg:mt-4 lg:pr-4">
                         <div className="flex flex-wrap items-center gap-2 mb-2">
                           <h3 className="font-bold text-slate-900">{item.title}</h3>
-                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
+                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
                         </div>
                         <p className="text-slate-600 text-sm leading-relaxed">{item.desc}</p>
                       </div>
@@ -712,8 +712,8 @@ export default function CloudDevopsClient() {
                       <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-slate-50")}>
                         <item.icon className={cn("w-4.5 h-4.5", item.current ? "text-white" : "text-[#7C3AED]")} />
                       </span>
-                      <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-400 font-normal"> (this page)</span>}</h3>
-                      <p className="text-slate-500 text-xs leading-relaxed">{item.desc}</p>
+                      <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-600 font-normal"> (this page)</span>}</h3>
+                      <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
                     </>
                   );
                   return item.href ? (

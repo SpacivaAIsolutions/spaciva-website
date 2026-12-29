@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ArrowDown, Receipt, ClipboardCheck, Wallet, FileSignature,
@@ -289,7 +289,7 @@ export default function DocumentProcessingClient() {
         <div className="absolute top-20 right-0 w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-[#7C3AED]/5 rounded-full blur-3xl -z-10" />
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+          <div className="animate-rise max-w-[620px]">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               Document & Invoice Processing
             </div>
@@ -313,7 +313,7 @@ export default function DocumentProcessingClient() {
             <p className="text-sm font-semibold text-slate-500">
               Live in 3–4 weeks · You own the code, the models, and the data
             </p>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -542,16 +542,16 @@ export default function DocumentProcessingClient() {
                 <h3 className="font-bold text-slate-900 px-6 pt-5 pb-3">{row.title}</h3>
                 <div className="grid sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-[#E2E8F0]">
                   <div className="p-6 bg-slate-50">
-                    <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-400 mb-2">By hand</span>
+                    <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-500 mb-2">By hand</span>
                     <p className="text-slate-500 text-sm leading-relaxed mb-3">{row.manual}</p>
                     <p className="text-xl font-extrabold text-slate-600 tracking-tight">{row.manualStat}</p>
-                    <p className="text-xs font-semibold text-slate-400 mt-0.5">{row.manualCaption}</p>
+                    <p className="text-xs font-semibold text-slate-500 mt-0.5">{row.manualCaption}</p>
                   </div>
                   <div className="p-6 bg-[#F5F3FF]">
                     <span className="inline-block text-xs font-bold uppercase tracking-wide text-[#7C3AED] mb-2">Automated</span>
                     <p className="text-slate-700 text-sm leading-relaxed mb-3">{row.automated}</p>
                     <p className="text-xl font-extrabold text-[#7C3AED] tracking-tight">{row.automatedStat}</p>
-                    <p className="text-xs font-semibold text-[#7C3AED]/70 mt-0.5">{row.automatedCaption}</p>
+                    <p className="text-xs font-semibold text-[#7C3AED] mt-0.5">{row.automatedCaption}</p>
                   </div>
                 </div>
               </motion.div>

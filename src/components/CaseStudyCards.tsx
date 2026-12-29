@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { ArrowRight } from "lucide-react";
 
 // One source for the case-study proof cards (the "What we've built" pattern first used on the

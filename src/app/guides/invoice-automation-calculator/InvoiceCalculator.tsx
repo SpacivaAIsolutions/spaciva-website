@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { calculate, money, verdict } from "@/lib/invoice-calculator";
 import { track } from "@/lib/track";
 

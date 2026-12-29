@@ -29,7 +29,7 @@ export default function SpecPanel({ items, title = "At a glance" }: { items: Spe
             <div key={item.label}>
               {showHeading && (
                 <div className={idx === 0 ? "mb-3" : "mt-5 mb-3 pt-5 border-t border-slate-100"}>
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{item.section}</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-500">{item.section}</span>
                 </div>
               )}
               <div className="flex items-baseline gap-3 mb-3 last:mb-0">
@@ -37,7 +37,7 @@ export default function SpecPanel({ items, title = "At a glance" }: { items: Spe
                   {String(idx + 1).padStart(2, "0")}
                 </span>
                 <div className="min-w-0">
-                  <dt className="text-[11px] font-bold uppercase tracking-wide text-slate-400 mb-0.5">{item.label}</dt>
+                  <dt className="text-[11px] font-bold uppercase tracking-wide text-slate-500 mb-0.5">{item.label}</dt>
                   <dd className="text-sm text-slate-700 leading-snug">{item.value}</dd>
                 </div>
               </div>

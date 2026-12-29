@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   Bot, Code2, ShieldCheck, Users, KeyRound, Clock, Tag, Wrench,
@@ -175,11 +175,8 @@ export default function AboutClient() {
       <main className="relative z-10">
         {/* Hero */}
         <section className="pt-32 pb-16 md:pt-40 md:pb-24 px-6 md:px-12 max-w-7xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="max-w-3xl"
+          <div
+            className="animate-rise max-w-3xl"
           >
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               About Spaciva
@@ -202,7 +199,7 @@ export default function AboutClient() {
                 See our work
               </Link>
             </div>
-          </motion.div>
+          </div>
         </section>
 
         {/* Proof strip */}

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, Sparkles, Cloud, Grid3x3, TrendingUp, CheckCircle2,
@@ -375,7 +375,7 @@ export default function CrmAutomationClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[780px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               CRM Automation
             </div>
@@ -403,24 +403,21 @@ export default function CrmAutomationClient() {
             <p className="text-sm font-semibold text-slate-500 mb-12">
               Most builds live in 2–4 weeks · HubSpot · Salesforce · Zoho · Pipedrive
             </p>
-          </motion.div>
+          </div>
 
           {/* Before/after strip — two deal records */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            className="grid sm:grid-cols-2 gap-4 text-left"
+          <div
+            className="animate-rise grid sm:grid-cols-2 gap-4 text-left"
           >
             <div className="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6">
-              <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-400 mb-3">Before</span>
+              <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-500 mb-3">Before</span>
               <div className="flex flex-col gap-2 mb-4 text-sm">
-                <div className="flex justify-between"><span className="text-slate-400">Stage updated</span><span className="font-semibold text-slate-500">34 days ago</span></div>
-                <div className="flex justify-between"><span className="text-slate-400">Owner</span><span className="font-semibold text-slate-500">None</span></div>
-                <div className="flex justify-between"><span className="text-slate-400">Company</span><span className="font-semibold text-slate-500">Blank</span></div>
-                <div className="flex justify-between"><span className="text-slate-400">Records</span><span className="font-semibold text-amber-600">Duplicate found</span></div>
+                <div className="flex justify-between"><span className="text-slate-500">Stage updated</span><span className="font-semibold text-slate-500">34 days ago</span></div>
+                <div className="flex justify-between"><span className="text-slate-500">Owner</span><span className="font-semibold text-slate-500">None</span></div>
+                <div className="flex justify-between"><span className="text-slate-500">Company</span><span className="font-semibold text-slate-500">Blank</span></div>
+                <div className="flex justify-between"><span className="text-slate-500">Records</span><span className="font-semibold text-amber-700">Duplicate found</span></div>
               </div>
-              <p className="text-xs font-semibold text-slate-400">A forecast built on this is a guess.</p>
+              <p className="text-xs font-semibold text-slate-500">A forecast built on this is a guess.</p>
             </div>
             <div className="bg-gradient-to-br from-[#F5F3FF] to-white border-2 border-[#7C3AED]/30 rounded-2xl p-5 sm:p-6 shadow-lg shadow-[#7C3AED]/10">
               <span className="inline-block text-xs font-bold uppercase tracking-wide text-[#7C3AED] mb-3">After</span>
@@ -432,7 +429,7 @@ export default function CrmAutomationClient() {
               </div>
               <p className="text-xs font-semibold text-[#7C3AED]/70">A forecast built on this is a forecast.</p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -462,7 +459,7 @@ export default function CrmAutomationClient() {
                       <span
                         className={cn(
                           "text-sm font-semibold leading-snug transition-colors duration-300",
-                          isActive ? "text-[#7C3AED]" : "text-slate-400 group-hover:text-slate-600"
+                          isActive ? "text-[#7C3AED]" : "text-slate-500 group-hover:text-slate-600"
                         )}
                       >
                         {item.label}
@@ -504,7 +501,7 @@ export default function CrmAutomationClient() {
                     <h3 className="font-bold text-slate-900 text-lg px-6 pt-6 pb-4">{row.day}</h3>
                     <div className="grid md:grid-cols-2 md:divide-x divide-[#E2E8F0]">
                       <div className="p-6 bg-slate-50">
-                        <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-400 mb-2">Before</span>
+                        <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-500 mb-2">Before</span>
                         <p className="text-slate-500 text-sm leading-relaxed">{row.before}</p>
                       </div>
                       <div className="p-6 bg-[#F5F3FF]">
@@ -572,7 +569,7 @@ export default function CrmAutomationClient() {
                       <div className="lg:mt-4 lg:pr-4">
                         <div className="flex flex-wrap items-center gap-2 mb-2">
                           <h3 className="font-bold text-slate-900">{item.title}</h3>
-                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">
+                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">
                             {item.duration}
                           </span>
                         </div>

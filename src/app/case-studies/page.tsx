@@ -43,6 +43,7 @@ const SCHEMA = {
 export default function CaseStudiesPage() {
   return (
     <div className="min-h-screen bg-white text-[#0F172A] overflow-x-hidden">
+      <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(SCHEMA) }} />
 
       <section className="relative pt-28 pb-4 md:pt-40 md:pb-8 bg-slate-50">
@@ -76,6 +77,7 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

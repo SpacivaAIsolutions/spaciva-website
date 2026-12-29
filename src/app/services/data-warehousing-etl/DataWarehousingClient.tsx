@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown,
@@ -192,7 +192,7 @@ function CrossoverChart() {
           <span className="w-3 h-3 rounded-full bg-[#7C3AED] inline-block" /> Custom pipeline, priced once then flat
         </span>
       </div>
-      <p className="text-xs text-white/40 mt-2">Illustrative shape, not measured data. The crossover depends on your row volume and churn, not on a fixed timeline.</p>
+      <p className="text-xs text-white/60 mt-2">Illustrative shape, not measured data. The crossover depends on your row volume and churn, not on a fixed timeline.</p>
     </div>
   );
 }
@@ -223,7 +223,7 @@ function PipelineDiagram() {
               className="flex-1 min-w-0 bg-white/5 border border-white/10 rounded-xl px-1 sm:px-1.5 py-2.5 sm:py-3 text-center"
             >
               <p className="font-bold text-[9px] sm:text-[10.5px] text-white leading-tight">{s.label}</p>
-              {s.sub && <p className="text-[8px] sm:text-[9px] text-white/40 mt-1 leading-tight">{s.sub}</p>}
+              {s.sub && <p className="text-[8px] sm:text-[9px] text-white/60 mt-1 leading-tight">{s.sub}</p>}
             </motion.div>
             {i < stages.length - 1 && <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4 text-white/25 shrink-0" aria-hidden="true" />}
           </Fragment>
@@ -357,7 +357,7 @@ export default function DataWarehousingClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/20 border border-[#7C3AED]/30 text-[#C4B5FD] text-xs font-bold uppercase tracking-widest mb-6">
                 Data Warehousing &amp; ETL Pipelines
               </div>
@@ -381,18 +381,15 @@ export default function DataWarehousingClient() {
               <p className="text-sm font-semibold text-white/50">
                 No reseller commissions · You own the code, the infra, and the warehouse
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-lg mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-lg mx-auto lg:max-w-none"
             >
               <div className="bg-white/5 border border-white/10 rounded-[2rem] p-5 sm:p-7 backdrop-blur-sm">
                 <PipelineDiagram />
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -645,15 +642,15 @@ export default function DataWarehousingClient() {
             <tbody>
               <tr className="border-b border-[#E2E8F0]">
                 <th scope="row" className="sticky left-0 bg-white px-5 py-4 text-xs font-bold uppercase tracking-wide text-slate-500 align-top whitespace-nowrap">Best for</th>
-                {ENGAGEMENT_MODELS.map((m) => <td key={m.label} className="px-5 py-4 text-sm text-slate-600 align-top">{m.bestFor}</td>)}
+                {ENGAGEMENT_MODELS.map((m) => <td key={m.label} className="px-5 py-4 text-sm text-white/70 align-top">{m.bestFor}</td>)}
               </tr>
               <tr className="border-b border-[#E2E8F0]">
                 <th scope="row" className="sticky left-0 bg-white px-5 py-4 text-xs font-bold uppercase tracking-wide text-slate-500 align-top whitespace-nowrap">Includes</th>
-                {ENGAGEMENT_MODELS.map((m) => <td key={m.label} className="px-5 py-4 text-sm text-slate-600 align-top">{m.includes}</td>)}
+                {ENGAGEMENT_MODELS.map((m) => <td key={m.label} className="px-5 py-4 text-sm text-white/70 align-top">{m.includes}</td>)}
               </tr>
               <tr>
                 <th scope="row" className="sticky left-0 bg-white px-5 py-4 text-xs font-bold uppercase tracking-wide text-slate-500 align-top whitespace-nowrap">Pricing</th>
-                {ENGAGEMENT_MODELS.map((m) => <td key={m.label} className="px-5 py-4 text-sm font-bold text-[#7C3AED] align-top">{m.from}</td>)}
+                {ENGAGEMENT_MODELS.map((m) => <td key={m.label} className="px-5 py-4 text-sm font-bold text-[#A78BFA] align-top">{m.from}</td>)}
               </tr>
             </tbody>
           </table>

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import { Code2 } from "lucide-react";
 import Footer from "@/components/Footer";
@@ -137,7 +137,7 @@ export default function UxForInternalSoftwareClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[820px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               UI/UX Design
             </div>
@@ -152,15 +152,15 @@ export default function UxForInternalSoftwareClient() {
             <p className="-mt-6 mb-10 text-sm text-slate-500">
               By the Spaciva AI team · Published <time dateTime="2026-08-26">26 August 2026</time> · <Link href="/guides" className="font-semibold hover:text-[#7C3AED]">More guides</Link>
             </p>
-          </motion.div>
+          </div>
 
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.15 }}>
+          <div className="animate-rise">
             <div className="bg-white border border-slate-200 rounded-[1.5rem] shadow-lg overflow-hidden text-left">
               <table className="w-full border-collapse">
                 <caption className="sr-only">Common symptoms of business software with a design problem, and what each usually means</caption>
                 <thead>
                   <tr className="border-b border-slate-200">
-                    <th scope="col" className="px-5 py-3 text-xs font-bold uppercase tracking-widest text-slate-400 text-left w-1/2">What you&apos;re seeing</th>
+                    <th scope="col" className="px-5 py-3 text-xs font-bold uppercase tracking-widest text-slate-500 text-left w-1/2">What you&apos;re seeing</th>
                     <th scope="col" className="px-5 py-3 text-xs font-bold uppercase tracking-widest text-[#7C3AED] text-left w-1/2 border-l border-slate-100">What it usually means</th>
                   </tr>
                 </thead>
@@ -174,7 +174,7 @@ export default function UxForInternalSoftwareClient() {
                 </tbody>
               </table>
             </div>
-          </motion.div>
+          </div>
           <p className="mt-6 text-sm text-slate-500 max-w-[600px] mx-auto">
             None of these are training problems, though they&apos;re usually treated as one. All four are design problems with specific, findable causes.
           </p>
@@ -295,7 +295,7 @@ export default function UxForInternalSoftwareClient() {
             <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-6">
               <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">A UX audit</h2>
               <span className="text-2xl font-extrabold text-[#7C3AED]">$399</span>
-              <span className="text-sm font-bold text-slate-400 uppercase tracking-wide">One week</span>
+              <span className="text-sm font-bold text-slate-500 uppercase tracking-wide">One week</span>
             </div>
             <p className="text-slate-600 leading-relaxed mb-8 max-w-[680px]">
               You have an application. People use it reluctantly, or don&apos;t. You need to know why, specifically, before you spend anything on fixing it.

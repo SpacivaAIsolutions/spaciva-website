@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, AlertTriangle,
@@ -253,7 +253,7 @@ export default function ErpSystemsClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
                 ERP Systems
               </div>
@@ -283,13 +283,10 @@ export default function ErpSystemsClient() {
                   QuickBooks, Xero, NetSuite, Sage, Business Central, and Odoo
                 </Link>.
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-md mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-md mx-auto lg:max-w-none"
               role="img"
               aria-label="Diagram: a hub-and-spoke integration map. At the centre is your ERP. Six spokes run out to an e-commerce store, a CRM, bank and payments, warehouse and 3PL, reporting and BI, and document intake."
             >
@@ -335,7 +332,7 @@ export default function ErpSystemsClient() {
                   ))}
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -614,8 +611,8 @@ export default function ErpSystemsClient() {
                   <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-white shadow-sm")}>
                     <item.icon className={cn("w-4.5 h-4.5", item.current ? "text-white" : "text-[#7C3AED]")} />
                   </span>
-                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-400 font-normal"> (this page)</span>}</h3>
-                  <p className="text-slate-500 text-xs leading-relaxed">{item.desc}</p>
+                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-600 font-normal"> (this page)</span>}</h3>
+                  <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
                 </>
               );
               return item.href ? (

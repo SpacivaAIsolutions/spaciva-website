@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown,
@@ -267,7 +267,7 @@ export default function CustomDashboardsClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/20 border border-[#7C3AED]/30 text-[#C4B5FD] text-xs font-bold uppercase tracking-widest mb-6">
                 Custom Dashboards
               </div>
@@ -291,13 +291,10 @@ export default function CustomDashboardsClient() {
               <p className="text-sm font-semibold text-white/50">
                 Runs on your infrastructure · You own the code and the pipeline
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-sm mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-sm mx-auto lg:max-w-none"
               role="img"
               aria-label="Diagram: four stacked layers, bottom to top. Sources: CRM, Shopify, Postgres, ad platforms, spreadsheets. Pipeline: scheduled sync, validation, deduplication, error alerting. Warehouse: one modelled source of truth with historical snapshots. Dashboard: role-based views, alerts, export, embedded. Most dashboard projects only build the top layer, which is why they stop being trusted."
             >
@@ -318,8 +315,8 @@ export default function CustomDashboardsClient() {
                   </div>
                 ))}
               </div>
-              <p className="text-xs text-white/40 mt-3 text-center">Most dashboard projects only build the top layer. That&apos;s why they stop being trusted.</p>
-            </motion.div>
+              <p className="text-xs text-white/60 mt-3 text-center">Most dashboard projects only build the top layer. That&apos;s why they stop being trusted.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -445,7 +442,7 @@ export default function CustomDashboardsClient() {
                       <div className="lg:mt-4 lg:pr-4">
                         <div className="flex flex-wrap items-center gap-2 mb-2">
                           <h3 className="font-bold text-slate-900">{item.title}</h3>
-                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
+                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
                         </div>
                         <p className="text-slate-600 text-sm leading-relaxed">{item.desc}</p>
                       </div>
@@ -547,7 +544,7 @@ export default function CustomDashboardsClient() {
                 <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-white/10")}>
                   <item.icon className="w-4.5 h-4.5 text-white" />
                 </span>
-                <h3 className="font-bold text-white text-sm mb-1.5">{item.title}{item.current && <span className="text-white/40 font-normal"> (this page)</span>}</h3>
+                <h3 className="font-bold text-white text-sm mb-1.5">{item.title}{item.current && <span className="text-white/60 font-normal"> (this page)</span>}</h3>
                 <p className="text-white/50 text-xs leading-relaxed">{item.desc}</p>
               </>
             );
@@ -599,14 +596,14 @@ export default function CustomDashboardsClient() {
               <h3 className={cn("font-bold text-lg mb-3", idx === 1 ? "text-slate-900" : "text-white")}>{m.label}</h3>
               <p className={cn("text-sm leading-relaxed mb-4", idx === 1 ? "text-slate-600" : "text-white/60")}>{m.includes}</p>
               <p className={cn("text-sm font-bold mb-5", idx === 1 ? "text-[#7C3AED]" : "text-[#C4B5FD]")}>{m.from}</p>
-              <p className={cn("mt-auto pt-4 border-t text-xs font-semibold", idx === 1 ? "border-slate-100 text-slate-500" : "border-white/10 text-white/40")}>Good for: {m.bestFor}</p>
+              <p className={cn("mt-auto pt-4 border-t text-xs font-semibold", idx === 1 ? "border-slate-100 text-slate-500" : "border-white/10 text-white/60")}>Good for: {m.bestFor}</p>
             </div>
           ))}
         </div>
 
         <p className="mt-8 text-white/50 text-sm max-w-[720px]">
           Every build includes monitoring for the first month. After that it&apos;s a monthly fee,{" "}
-          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">see what that covers</Link>, and you can stop any time, you keep the code, the pipeline, the data model, and the documentation either way.
+          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#A78BFA] hover:underline">see what that covers</Link>, and you can stop any time, you keep the code, the pipeline, the data model, and the documentation either way.
         </p>
       </section>
 

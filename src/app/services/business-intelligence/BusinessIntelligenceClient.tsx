@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, AlertTriangle,
@@ -258,7 +258,7 @@ export default function BusinessIntelligenceClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
                 Business Intelligence
               </div>
@@ -282,13 +282,10 @@ export default function BusinessIntelligenceClient() {
               <p className="text-sm font-semibold text-slate-500">
                 No reseller commissions · Open-source stack by default · You own the warehouse, the models, and the code
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-sm mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-sm mx-auto lg:max-w-none"
               role="img"
               aria-label="Diagram: a four-rung data maturity ladder. Rung one, spreadsheets, can't answer anything spanning two systems or anything about last year. Rung two, each tool's own reports, can't answer anything the tool's data model doesn't already contain. Rung three, dashboards, can't answer anything nobody thought of when the dashboard was specified. Rung four, a modelled foundation, can answer fewer and fewer things, with new questions costing hours rather than weeks. Most teams calling Spaciva are on rung three."
             >
@@ -315,14 +312,14 @@ export default function BusinessIntelligenceClient() {
                       <item.icon className={cn("w-4 h-4", item.tone === "accent" ? "text-white" : "text-[#7C3AED]")} />
                       <span className={cn("font-bold text-sm", item.tone === "accent" ? "text-white" : "text-slate-900")}>{item.title}</span>
                     </div>
-                    <p className={cn("text-xs leading-relaxed", item.tone === "accent" ? "text-white/80" : "text-slate-500")}>
+                    <p className={cn("text-xs leading-relaxed", item.tone === "accent" ? "text-white" : "text-slate-600")}>
                       Can&apos;t answer: {item.cant}
                     </p>
                   </div>
                 ))}
               </div>
               <p className="text-xs text-slate-500 mt-4 text-center">Most teams calling us are on rung three.</p>
-            </motion.div>
+            </div>
           </div>
 
           <p className="text-center text-sm text-slate-500 mt-10 max-w-[600px] mx-auto">
@@ -619,8 +616,8 @@ export default function BusinessIntelligenceClient() {
                   <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-white shadow-sm")}>
                     <item.icon className={cn("w-4.5 h-4.5", item.current ? "text-white" : "text-[#7C3AED]")} />
                   </span>
-                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-400 font-normal"> (this page)</span>}</h3>
-                  <p className="text-slate-500 text-xs leading-relaxed">{item.desc}</p>
+                  <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-600 font-normal"> (this page)</span>}</h3>
+                  <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
                 </>
               );
               return item.href ? (

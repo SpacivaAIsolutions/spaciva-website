@@ -101,14 +101,12 @@ const OUTCOMES = [
 export default function PartsFlowClient() {
   return (
     <div className="min-h-screen bg-white text-[#0F172A] selection:bg-[#7C3AED]/20 selection:text-[#7C3AED] font-sans">
+      <main>
       {/* Hero Section */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-28 overflow-hidden bg-white text-slate-900">
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="max-w-4xl"
+          <div
+            className="animate-rise max-w-4xl"
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-6">
               FinTech · Inventory Ops
@@ -130,7 +128,7 @@ export default function PartsFlowClient() {
               />
 
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -174,8 +172,8 @@ export default function PartsFlowClient() {
                     transition={{ delay: idx * 0.1 }}
                     className="p-8 bg-white rounded-3xl shadow-sm border border-slate-100"
                   >
-                    <div className="text-2xl font-bold text-slate-300 mb-4 font-mono">{feature.num}</div>
-                    <h4 className="text-xl font-bold text-slate-900 mb-3">{feature.title}</h4>
+                    <div className="text-2xl font-bold text-slate-500 mb-4 font-mono">{feature.num}</div>
+                    <h3 className="text-xl font-bold text-slate-900 mb-3">{feature.title}</h3>
                     <p className="text-slate-600 leading-relaxed">{feature.desc}</p>
                   </motion.div>
                 ))}
@@ -207,8 +205,8 @@ export default function PartsFlowClient() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {SOLUTION_FEATURES.map((feature, idx) => (
                 <div key={idx} className="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-blue-200 transition-colors">
-                  <div className="text-xl font-bold text-blue-300 mb-4 font-mono">{feature.num}</div>
-                  <h4 className="text-lg font-bold text-slate-900 mb-3">{feature.title}</h4>
+                  <div className="text-xl font-bold text-blue-600 mb-4 font-mono">{feature.num}</div>
+                  <h3 className="text-lg font-bold text-slate-900 mb-3">{feature.title}</h3>
                   <p className="text-slate-600 leading-relaxed text-sm">{feature.desc}</p>
                 </div>
               ))}
@@ -230,13 +228,13 @@ export default function PartsFlowClient() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {ARCHITECTURE.map((arch, idx) => (
               <div key={idx} className="p-6 border border-slate-200 rounded-3xl">
-                <h4 className="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+                <h3 className="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
                   {idx === 0 && <LayoutGrid className="w-5 h-5 text-blue-500" />}
                   {idx === 1 && <Server className="w-5 h-5 text-blue-500" />}
                   {idx === 2 && <Database className="w-5 h-5 text-blue-500" />}
                   {idx === 3 && <Cloud className="w-5 h-5 text-blue-500" />}
                   {arch.title}
-                </h4>
+                </h3>
                 <div className="flex flex-col gap-2">
                   {arch.tags.map((tag, i) => (
                     <span key={i} className="px-4 py-2 bg-slate-50 text-slate-700 rounded-lg text-sm font-medium border border-slate-100">
@@ -262,7 +260,7 @@ export default function PartsFlowClient() {
             {OUTCOMES.map((out, idx) => (
               <div key={idx} className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
                 <div className="text-4xl font-extrabold text-blue-600 mb-4">{out.num}</div>
-                <h4 className="text-xl font-bold text-slate-900 mb-3">{out.title}</h4>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">{out.title}</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">{out.desc}</p>
               </div>
             ))}
@@ -285,6 +283,7 @@ export default function PartsFlowClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

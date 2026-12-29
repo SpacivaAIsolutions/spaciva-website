@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -174,11 +174,8 @@ function HeroSection() {
         </div>
 
         {/* Creative Feature Pills */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-12 flex flex-col sm:flex-row flex-wrap gap-4 mx-auto lg:mx-0 w-full max-w-2xl"
+        <div
+          className="animate-rise mt-12 flex flex-col sm:flex-row flex-wrap gap-4 mx-auto lg:mx-0 w-full max-w-2xl"
         >
           {/* Weekly written updates + Loom walkthrough */}
           <div className="flex items-center gap-3 bg-white/60 backdrop-blur-md border border-gray-200/50 rounded-2xl px-5 py-3 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(124,58,237,0.1)] hover:-translate-y-1 transition-all duration-300 group cursor-default">
@@ -203,7 +200,7 @@ function HeroSection() {
             </div>
             <span className="text-[#0F172A] font-bold text-[13px] tracking-wide">You own the code</span>
           </div>
-        </motion.div>
+        </div>
       </div>
 
       <div className="flex-1 w-full max-w-lg lg:max-w-none relative mt-12 lg:mt-0">
@@ -222,11 +219,11 @@ function HeroSection() {
                     />
                   </div>
                   <div className="min-w-0">
-                    <h3 className="font-bold text-[#0F172A] text-base sm:text-lg mb-0.5">
+                    <h2 className="font-bold text-[#0F172A] text-base sm:text-lg mb-0.5">
                       <Link href={service.href} className="after:absolute after:inset-0 after:rounded-3xl focus:outline-none">
                         {service.title}
                       </Link>
-                    </h3>
+                    </h2>
                     <p className="text-xs sm:text-sm font-medium text-[#334155]">
                       {service.items.map((item, i) => (
                         <span key={item.label}>
@@ -247,17 +244,14 @@ function HeroSection() {
               </>
             );
             return (
-              <motion.div
+              <div
                 key={service.title}
-                initial={{ opacity: 0, x: 20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, delay: 0.3 + index * 0.1, ease: [0.22, 1, 0.36, 1] }}
-                className={`relative bg-white rounded-3xl border border-[#E2E8F0] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-lg hover:border-[#C4B5FD] transition-all duration-300 group transform ${index % 2 === 0 ? 'lg:-translate-x-4' : 'lg:translate-x-4'}`}
+                className={`animate-rise relative bg-white rounded-3xl border border-[#E2E8F0] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-lg hover:border-[#C4B5FD] transition-all duration-300 group transform ${index % 2 === 0 ? 'lg:-translate-x-4' : 'lg:translate-x-4'}`}
               >
                 <div className="flex items-center justify-between p-5">
                   {content}
                 </div>
-              </motion.div>
+              </div>
             );
           })}
         </div>

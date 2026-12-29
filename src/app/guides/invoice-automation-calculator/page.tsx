@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import GuideArticle, { type GuideData } from "@/components/GuideArticle";
 import InvoiceCalculator from "./InvoiceCalculator";
 

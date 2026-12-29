@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, RotateCw,
@@ -290,7 +290,7 @@ export default function InternalBusinessToolsClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/20 border border-[#7C3AED]/30 text-[#C4B5FD] text-xs font-bold uppercase tracking-widest mb-6">
                 Internal Business Tools
               </div>
@@ -314,13 +314,10 @@ export default function InternalBusinessToolsClient() {
               <p className="text-sm font-semibold text-white/50">
                 Runs on your infrastructure · You own the code, the data, and the documentation
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-sm mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-sm mx-auto lg:max-w-none"
               role="img"
               aria-label="Diagram: a three-rung escalation ladder. Rung one, a shared spreadsheet, breaks when two people edit at once, with no permissions and no history. Rung two, a no-code app, breaks as per-seat cost climbs and the logic outgrows the builder. Rung three, a built tool, is owned outright with permissions, an audit trail, integrations, and documentation, and nothing to outgrow. Most teams call Spaciva somewhere between rung two and rung three."
             >
@@ -344,12 +341,12 @@ export default function InternalBusinessToolsClient() {
                       <item.icon className={cn("w-4 h-4", item.accent ? "text-white" : "text-white/50")} />
                       <span className={cn("font-bold text-sm", item.accent ? "text-white" : "text-white/80")}>{item.title}</span>
                     </div>
-                    <p className={cn("text-xs leading-relaxed", item.accent ? "text-white/80" : "text-white/40")}>{item.breaks}</p>
+                    <p className={cn("text-xs leading-relaxed", item.accent ? "text-white" : "text-white/60")}>{item.breaks}</p>
                   </div>
                 ))}
               </div>
-              <p className="text-xs text-white/40 mt-4 text-center">Most teams call us somewhere between rung two and rung three. A few should stay on rung two, and we&apos;ll say so.</p>
-            </motion.div>
+              <p className="text-xs text-white/60 mt-4 text-center">Most teams call us somewhere between rung two and rung three. A few should stay on rung two, and we&apos;ll say so.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -436,7 +433,7 @@ export default function InternalBusinessToolsClient() {
                     <div key={stage.n} className="flex items-center flex-1 last:flex-none">
                       <span className={cn(
                         "w-11 h-11 rounded-full flex items-center justify-center font-bold text-sm shrink-0 border-2",
-                        stage.failure ? "bg-amber-500 border-amber-500 text-white" : "bg-[#7C3AED] border-[#7C3AED] text-white"
+                        stage.failure ? "bg-amber-700 border-amber-700 text-white" : "bg-[#7C3AED] border-[#7C3AED] text-white"
                       )}>
                         {stage.n}
                       </span>
@@ -451,13 +448,13 @@ export default function InternalBusinessToolsClient() {
                   {LIFECYCLE.map((stage) => (
                     <div key={stage.n} className="md:contents">
                       <div className="flex items-start gap-3 md:block">
-                        <span className={cn("md:hidden w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs shrink-0 border-2", stage.failure ? "bg-amber-500 border-amber-500 text-white" : "bg-[#7C3AED] border-[#7C3AED] text-white")}>
+                        <span className={cn("md:hidden w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs shrink-0 border-2", stage.failure ? "bg-amber-700 border-amber-700 text-white" : "bg-[#7C3AED] border-[#7C3AED] text-white")}>
                           {stage.n}
                         </span>
                         <div>
                           <h3 className={cn("font-bold mb-1.5", stage.failure ? "text-amber-700" : "text-slate-900")}>
                             {stage.title}
-                            {stage.failure && <span className="block text-[11px] font-bold uppercase tracking-wide text-amber-600 mt-0.5">The failure point</span>}
+                            {stage.failure && <span className="block text-[11px] font-bold uppercase tracking-wide text-amber-700 mt-0.5">The failure point</span>}
                           </h3>
                           <p className="text-slate-600 text-sm leading-relaxed">{stage.desc}</p>
                         </div>
@@ -490,11 +487,11 @@ export default function InternalBusinessToolsClient() {
               <div className="flex flex-col gap-6 mb-12 max-w-[760px]">
                 {RUN_IN.map((item) => (
                   <div key={item.n} className="flex gap-4">
-                    <span className="text-2xl font-light text-slate-300 tabular-nums shrink-0 w-8">{item.n}</span>
+                    <span className="text-2xl font-light text-slate-500 tabular-nums shrink-0 w-8">{item.n}</span>
                     <div>
                       <div className="flex flex-wrap items-center gap-2 mb-1">
                         <h3 className="font-bold text-slate-900">{item.title}</h3>
-                        <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
+                        <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
                       </div>
                       <p className="text-slate-600 text-sm leading-relaxed">{item.desc}</p>
                     </div>
@@ -525,7 +522,7 @@ export default function InternalBusinessToolsClient() {
                   </div>
                 ))}
               </div>
-              <p className="flex items-center gap-2 text-xs font-semibold text-slate-400 mb-10">
+              <p className="flex items-center gap-2 text-xs font-semibold text-slate-500 mb-10">
                 <RotateCw className="w-3.5 h-3.5" aria-hidden="true" />
                 Ship loops back to Build for the next slice
               </p>
@@ -632,7 +629,7 @@ export default function InternalBusinessToolsClient() {
                 <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-white/10")}>
                   <item.icon className="w-4.5 h-4.5 text-white" />
                 </span>
-                <h3 className="font-bold text-white text-sm mb-1.5">{item.title}{item.current && <span className="text-white/40 font-normal"> (this page)</span>}</h3>
+                <h3 className="font-bold text-white text-sm mb-1.5">{item.title}{item.current && <span className="text-white/60 font-normal"> (this page)</span>}</h3>
                 <p className="text-white/50 text-xs leading-relaxed">{item.desc}</p>
               </>
             );
@@ -665,14 +662,14 @@ export default function InternalBusinessToolsClient() {
               <h3 className={cn("font-bold text-lg mb-3", idx === 1 ? "text-slate-900" : "text-white")}>{m.label}</h3>
               <p className={cn("text-sm leading-relaxed mb-4", idx === 1 ? "text-slate-600" : "text-white/60")}>{m.includes}</p>
               <p className={cn("text-sm font-bold mb-5", idx === 1 ? "text-[#7C3AED]" : "text-[#C4B5FD]")}>{m.from}</p>
-              <p className={cn("mt-auto pt-4 border-t text-xs font-semibold", idx === 1 ? "border-slate-100 text-slate-500" : "border-white/10 text-white/40")}>Good for: {m.bestFor}</p>
+              <p className={cn("mt-auto pt-4 border-t text-xs font-semibold", idx === 1 ? "border-slate-100 text-slate-500" : "border-white/10 text-white/60")}>Good for: {m.bestFor}</p>
             </div>
           ))}
         </div>
 
         <p className="mt-8 text-white/50 text-sm max-w-[720px]">
           Every build includes monitoring for the first month. After that it&apos;s a monthly fee,{" "}
-          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">see what that covers</Link>, and you can stop any time, you keep the code, the database, and the documentation either way. If your own team takes it over, we hand over properly rather than leaving them to reverse-engineer it.
+          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#A78BFA] hover:underline">see what that covers</Link>, and you can stop any time, you keep the code, the database, and the documentation either way. If your own team takes it over, we hand over properly rather than leaving them to reverse-engineer it.
         </p>
       </section>
 

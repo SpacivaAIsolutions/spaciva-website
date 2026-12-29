@@ -1,7 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
-
 const PARTNERS = [
   { type: "img", name: "Siddhraj", logo: "/partnerslogo/siddhraj.jpeg", className: "h-14 md:h-16 object-contain mix-blend-darken shrink-0" },
   { type: "img", name: "Unoloft", logo: "/partnerslogo/unoloft.webp", className: "h-7 md:h-8 object-contain shrink-0" },
@@ -33,7 +29,7 @@ export default function TrustStrip({
   return (
     <section className={`${sectionClassName} relative z-20 overflow-hidden`}>
       <div className={`${containerClassName} relative`}>
-        <p className="text-center text-sm font-bold text-[#94A3B8] uppercase tracking-wider mb-8">{label}</p>
+        <p className="text-center text-sm font-bold text-[#64748B] uppercase tracking-wider mb-8">{label}</p>
 
         <div
           className={
@@ -51,11 +47,7 @@ export default function TrustStrip({
         />
 
         <div className="flex overflow-hidden">
-          <motion.div
-            animate={{ x: ["0%", "-50%"] }}
-            transition={{ repeat: Infinity, ease: "linear", duration: 30 }}
-            className="flex w-max"
-          >
+          <div className="flex w-max animate-marquee">
             {/* Render 2 identical sets for seamless infinite scroll */}
             {[1, 2].map((set) => (
               <div key={set} className="flex items-end gap-12 md:gap-20 pr-12 md:pr-20">
@@ -67,13 +59,13 @@ export default function TrustStrip({
                       <img src={p.logo} alt={p.name} loading="lazy" decoding="async" className={`${p.className} w-auto max-w-none`} />
                     )}
                     {p.type !== "text" && (
-                      <span className="text-xs font-semibold text-[#94A3B8] whitespace-nowrap">{p.name}</span>
+                      <span className="text-xs font-semibold text-[#64748B] whitespace-nowrap">{p.name}</span>
                     )}
                   </div>
                 ))}
               </div>
             ))}
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

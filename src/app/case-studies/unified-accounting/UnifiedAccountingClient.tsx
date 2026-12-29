@@ -116,14 +116,12 @@ const OUTCOMES = [
 export default function UnifiedAccountingClient() {
   return (
     <div className="min-h-screen bg-white text-[#0F172A] selection:bg-[#7C3AED]/20 selection:text-[#7C3AED] font-sans">
+      <main>
       {/* Hero Section */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-28 overflow-hidden bg-white text-slate-900">
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="max-w-4xl"
+          <div
+            className="animate-rise max-w-4xl"
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-6">
               FinTech · Accounting Integrations
@@ -145,7 +143,7 @@ export default function UnifiedAccountingClient() {
               />
 
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -189,8 +187,8 @@ export default function UnifiedAccountingClient() {
                     transition={{ delay: idx * 0.1 }}
                     className="p-8 bg-white rounded-3xl shadow-sm border border-slate-100"
                   >
-                    <div className="text-2xl font-bold text-slate-300 mb-4 font-mono">{feature.num}</div>
-                    <h4 className="text-xl font-bold text-slate-900 mb-3">{feature.title}</h4>
+                    <div className="text-2xl font-bold text-slate-500 mb-4 font-mono">{feature.num}</div>
+                    <h3 className="text-xl font-bold text-slate-900 mb-3">{feature.title}</h3>
                     <p className="text-slate-600 leading-relaxed">{feature.desc}</p>
                   </motion.div>
                 ))}
@@ -222,8 +220,8 @@ export default function UnifiedAccountingClient() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {SOLUTION_FEATURES.map((feature, idx) => (
                 <div key={idx} className="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-blue-200 transition-colors">
-                  <div className="text-xl font-bold text-blue-300 mb-4 font-mono">{feature.num}</div>
-                  <h4 className="text-lg font-bold text-slate-900 mb-3">{feature.title}</h4>
+                  <div className="text-xl font-bold text-blue-600 mb-4 font-mono">{feature.num}</div>
+                  <h3 className="text-lg font-bold text-slate-900 mb-3">{feature.title}</h3>
                   <p className="text-slate-600 leading-relaxed text-sm">{feature.desc}</p>
                 </div>
               ))}
@@ -237,7 +235,7 @@ export default function UnifiedAccountingClient() {
       <section className="py-16 md:py-24 bg-slate-900 text-white">
         <div className="max-w-7xl mx-auto px-5 lg:px-10">
           <div className="max-w-3xl mb-16">
-            <div className="text-sm font-bold text-[#7C3AED] uppercase tracking-widest mb-4">03b. Platforms we support</div>
+            <div className="text-sm font-bold text-[#A78BFA] uppercase tracking-widest mb-4">03b. Platforms we support</div>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-6">One unified API surface across accounting and ERP.</h2>
             <p className="text-lg text-slate-400">Need a platform not listed here? This build connected 12+ accounting and ERP platforms — <a href="/contact" className="text-blue-400 hover:underline">talk to us</a> about your stack.</p>
           </div>
@@ -248,7 +246,7 @@ export default function UnifiedAccountingClient() {
                 <div className="w-10 h-10 bg-blue-500/20 rounded-lg flex items-center justify-center mb-4 overflow-hidden">
                   <img src={platform.iconUrl} alt={platform.title} className="w-6 h-6 object-contain" />
                 </div>
-                <h4 className="font-bold text-white mb-2">{platform.title}</h4>
+                <h3 className="font-bold text-white mb-2">{platform.title}</h3>
                 <p className="text-xs text-slate-400 leading-relaxed">{platform.desc}</p>
               </div>
             ))}
@@ -268,13 +266,13 @@ export default function UnifiedAccountingClient() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {ARCHITECTURE.map((arch, idx) => (
               <div key={idx} className="p-6 border border-slate-200 rounded-3xl">
-                <h4 className="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+                <h3 className="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
                   {idx === 0 && <Server className="w-5 h-5 text-blue-500" />}
                   {idx === 1 && <Database className="w-5 h-5 text-blue-500" />}
                   {idx === 2 && <ShieldCheck className="w-5 h-5 text-blue-500" />}
                   {idx === 3 && <Cloud className="w-5 h-5 text-blue-500" />}
                   {arch.title}
-                </h4>
+                </h3>
                 <div className="flex flex-col gap-2">
                   {arch.tags.map((tag, i) => (
                     <span key={i} className="px-4 py-2 bg-slate-50 text-slate-700 rounded-lg text-sm font-medium border border-slate-100">
@@ -300,7 +298,7 @@ export default function UnifiedAccountingClient() {
             {OUTCOMES.map((out, idx) => (
               <div key={idx} className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
                 <div className="text-4xl font-extrabold text-blue-600 mb-4">{out.num}</div>
-                <h4 className="text-xl font-bold text-slate-900 mb-3">{out.title}</h4>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">{out.title}</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">{out.desc}</p>
               </div>
             ))}
@@ -323,6 +321,7 @@ export default function UnifiedAccountingClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

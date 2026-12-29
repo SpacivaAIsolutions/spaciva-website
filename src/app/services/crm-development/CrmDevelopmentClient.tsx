@@ -1,7 +1,6 @@
 "use client";
 
-import Link from "next/link";
-import { motion } from "framer-motion";
+import Link from "@/components/SiteLink";
 import {
   ArrowRight,
   Home, Users, Percent,
@@ -203,7 +202,7 @@ function CostChart() {
           <span className="w-3 h-3 rounded-full bg-[#7C3AED] inline-block" /> Custom build plus maintenance
         </span>
       </div>
-      <p className="text-xs text-slate-400 mt-2">Illustrative shape, not measured data. Run your own numbers with the method below.</p>
+      <p className="text-xs text-slate-500 mt-2">Illustrative shape, not measured data. Run your own numbers with the method below.</p>
     </div>
   );
 }
@@ -223,7 +222,7 @@ export default function CrmDevelopmentClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/20 border border-[#7C3AED]/30 text-[#C4B5FD] text-xs font-bold uppercase tracking-widest mb-6">
                 CRM Development
               </div>
@@ -247,13 +246,10 @@ export default function CrmDevelopmentClient() {
               <p className="text-sm font-semibold text-white/50">
                 Fixed scope or retainer · Full source code ownership · Built to be maintained
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-sm mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-sm mx-auto lg:max-w-none"
               role="img"
               aria-label="Diagram: a data model for a property CRM. Property is the central record. It connects to Viewings and Offers, and to a Deal record. The Deal splits into a Buyer side and a Seller side, each with its own view and permissions, plus a calculated commission split. This is not the standard contact-company-deal shape a platform like HubSpot ships with."
             >
@@ -285,13 +281,13 @@ export default function CrmDevelopmentClient() {
                       <span className="font-semibold text-[11px] text-white/70">Seller side</span>
                     </div>
                   </div>
-                  <div className="flex items-center gap-1.5 mt-3 text-white/40">
+                  <div className="flex items-center gap-1.5 mt-3 text-white/60">
                     <Percent className="w-3 h-3" />
                     <span className="text-[11px] font-semibold">Commission split, calculated</span>
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -379,7 +375,7 @@ export default function CrmDevelopmentClient() {
                     <div className="pb-2">
                       <div className="flex flex-wrap items-center gap-2 mb-1.5">
                         <h3 className="font-bold text-slate-900">{item.title}</h3>
-                        <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
+                        <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">{item.duration}</span>
                       </div>
                       <p className="text-slate-600 text-sm leading-relaxed max-w-[640px]">{item.desc}</p>
                     </div>
@@ -560,7 +556,7 @@ export default function CrmDevelopmentClient() {
             </div>
           ))}
         </div>
-        <p className="mt-4 text-white/40 text-sm max-w-[680px]">
+        <p className="mt-4 text-white/60 text-sm max-w-[680px]">
           Want AI built into the CRM itself?{" "}
           <Link href="/services/ai-assistants" className="font-bold text-[#C4B5FD] hover:underline">AI assistants</Link>{" "}
           and{" "}
