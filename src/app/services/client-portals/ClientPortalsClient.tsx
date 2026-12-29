@@ -354,6 +354,7 @@ export default function ClientPortalsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, centred (Template B's signature). Beneath the copy: the inbound
           request ledger, real table markup, deliberately mundane, not an infographic. */}
       <section className="relative pt-28 pb-16 md:pt-36 md:pb-20 overflow-hidden bg-slate-50">
@@ -775,6 +776,7 @@ export default function ClientPortalsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

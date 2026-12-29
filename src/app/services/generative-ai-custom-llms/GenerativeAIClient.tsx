@@ -289,6 +289,7 @@ export default function GenerativeAIClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — Template C's inverted base: dark page, and the hero element is a layered
           architecture diagram built from plain divs (crisp at every size, no rasterisation),
           not a screenshot. The "Application" layer is greyed and links down to Section 9. */}
@@ -653,6 +654,7 @@ export default function GenerativeAIClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

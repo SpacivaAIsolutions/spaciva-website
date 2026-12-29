@@ -350,6 +350,7 @@ export default function DataWarehousingClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(TECH_ARTICLE_SCHEMA) }} />
 
+      <main>
       {/* Hero — dark base, left-to-right pipeline flow diagram, distinct from every other
           Template C hero shape (layer stack, ladder, object model, application anatomy). */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden">
@@ -720,6 +721,7 @@ export default function DataWarehousingClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

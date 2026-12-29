@@ -342,6 +342,7 @@ export default function WorkflowAutomationClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — centred, single column, before/after strip. Deliberately not the two-column
           screenshot hero used on the AI Agent page, per the Template B spec. */}
       <section className="relative pt-28 pb-16 md:pt-36 md:pb-20 overflow-hidden bg-slate-50">
@@ -756,6 +757,7 @@ export default function WorkflowAutomationClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

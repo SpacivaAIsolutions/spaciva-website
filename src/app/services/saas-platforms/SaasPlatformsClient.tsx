@@ -174,6 +174,7 @@ export default function SaasPlatformsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, two column. Right side is a reduction device: a long muted list of
           what founders plan against a short accent list of what v1 actually needs. Semantic
           <ul> lists per the accessibility note, not SVG, for crawlability. */}
@@ -572,6 +573,7 @@ export default function SaasPlatformsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

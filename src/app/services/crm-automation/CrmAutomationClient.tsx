@@ -369,6 +369,7 @@ export default function CrmAutomationClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — centred, single column, before/after strip: two deal records, built in HTML/CSS
           in the site's own colours rather than a screenshot of a real CRM. */}
       <section className="relative pt-28 pb-16 md:pt-36 md:pb-20 overflow-hidden bg-slate-50">
@@ -725,6 +726,7 @@ export default function CrmAutomationClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

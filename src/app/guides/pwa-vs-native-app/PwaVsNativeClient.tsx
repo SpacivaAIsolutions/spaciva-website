@@ -227,6 +227,7 @@ export default function PwaVsNativeClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero + decision tool — Template D's defining element, above everything else */}
       <section className="relative pt-28 pb-16 md:pt-36 md:pb-20 overflow-hidden bg-slate-50">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
@@ -441,6 +442,7 @@ export default function PwaVsNativeClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

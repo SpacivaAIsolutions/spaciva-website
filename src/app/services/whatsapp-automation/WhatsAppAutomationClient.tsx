@@ -258,6 +258,7 @@ export default function WhatsAppAutomationClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, two column. The right side is a chat-thread mockup built in HTML/CSS using
           the site's own violet accent, not WhatsApp's green UI or a screenshot of Meta's product,
           per the source spec's trademark/brand-safety guidance. */}
@@ -723,6 +724,7 @@ export default function WhatsAppAutomationClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

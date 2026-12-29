@@ -302,6 +302,7 @@ export default function PredictiveAnalyticsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(TECH_ARTICLE_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, two column. Right side is a forecast chart with a visibly widening
           prediction interval, the entire positioning of the page stated before any copy. */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-28 overflow-hidden bg-slate-50">
@@ -733,6 +734,7 @@ export default function PredictiveAnalyticsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

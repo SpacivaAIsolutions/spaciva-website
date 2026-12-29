@@ -67,6 +67,7 @@ export default function IndustryPage({ data }: { data: IndustryData }) {
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
 
+      <main>
       {/* Hero */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden bg-slate-50">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-blue-100/50 via-slate-50 to-slate-50 -z-10" />
@@ -224,6 +225,7 @@ export default function IndustryPage({ data }: { data: IndustryData }) {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

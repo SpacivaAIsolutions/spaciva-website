@@ -282,6 +282,7 @@ export default function InternalBusinessToolsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — dark base. Hero visual is a three-rung escalation ladder, deliberately not the
           Custom Dashboards page's four-layer architecture diagram, per the source spec's
           insistence that C-pages stay visually distinguishable at a glance. */}
@@ -744,6 +745,7 @@ export default function InternalBusinessToolsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

@@ -260,6 +260,7 @@ export default function CustomDashboardsClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — dark base, architecture diagram as the hero element: Sources → Pipeline →
           Warehouse → Dashboard, stacked bottom to top with connecting lines. */}
       <section className="relative pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden">
@@ -679,6 +680,7 @@ export default function CustomDashboardsClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

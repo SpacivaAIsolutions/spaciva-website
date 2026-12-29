@@ -329,6 +329,7 @@ export default function InventoryManagementClient() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
+      <main>
       {/* Hero — light, centred (Template B's signature, distinct from A/C's two-column heroes).
           Beneath the copy: a five-link leakage chain with three marked break points, replacing
           B-1's manual/automated split and B-3's document journey. */}
@@ -786,6 +787,7 @@ export default function InventoryManagementClient() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );
