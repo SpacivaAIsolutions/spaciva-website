@@ -265,7 +265,7 @@ const SERVICE_SCHEMA = {
   },
   areaServed: ["US", "GB", "IN", "AE"],
   description:
-    "Custom RAG chatbots grounded in your own documents, with source citations, accuracy testing before launch, and monthly monitoring.",
+    "Custom RAG chatbots grounded in your own documents, with source citations, accuracy testing before launch, and the first month of monitoring included.",
 };
 
 const FAQ_SCHEMA = {

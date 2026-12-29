@@ -3,7 +3,7 @@ import AIAgentDevelopmentClient from "./AIAgentDevelopmentClient";
 
 const TITLE = "AI Agent Development Services for Growing Teams | Spaciva AI";
 const DESCRIPTION =
-  "Custom AI agents that handle support, intake, and document work, built on your data, live in 3 weeks, and monitored monthly. Fixed price, full code ownership.";
+  "Custom AI agents for support, intake, and document work, built on your data and live in 3 weeks. Fixed price, you own the code, first month monitored.";
 
 export const metadata: Metadata = {
   title: TITLE,

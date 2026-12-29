@@ -34,7 +34,7 @@ const WHAT_WE_DO: { title: string; body: ReactNode; priceLine?: string; tags: st
         <InlineLink href="/services/workflow-automation">Lead intake, qualification and routing</InlineLink>.{" "}
         <InlineLink href="/services/document-invoice-processing">Invoice and document processing</InlineLink>.{" "}
         <InlineLink href="/services/email-inbox-automation">Inbox triage and drafted replies</InlineLink>.{" "}
-        <InlineLink href="/services/custom-dashboards">Automated client reporting</InlineLink>. Built to run in production and monitored monthly.
+        <InlineLink href="/services/custom-dashboards">Automated client reporting</InlineLink>. Built to run in production, with the first month of monitoring included.
       </>
     ),
     // TODO: client to confirm a real starting price. Per spec, if unavailable, render "Live in 3 weeks" alone.
@@ -63,7 +63,7 @@ const WHAT_WE_DO: { title: string; body: ReactNode; priceLine?: string; tags: st
     title: "Monitoring & Maintenance",
     body: (
       <>
-        A monthly plan on every system we build: uptime monitoring, model and prompt tuning, updates, and small feature work, with a named engineer who knows your setup. Hosting and deploy pipelines included, see{" "}
+        The first month of monitoring comes with every build. After that, a monthly plan covers uptime monitoring, model and prompt tuning, updates, and small feature work, with a named engineer who knows your setup. Hosting and deploy pipelines included, see{" "}
         <InlineLink href="/services/cloud-devops">cloud &amp; DevOps</InlineLink>.
       </>
     ),
@@ -152,7 +152,7 @@ function HeroSection() {
             AI automation that runs <span className="text-[#7C3AED]">your busywork</span>
           </h1>
           <p className="text-lg md:text-xl text-[#334155] max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed font-medium">
-            We build custom AI agents and automations for agencies, professional-services firms, and DTC brands in the US and UK, integrated with the tools you already use, and monitored by us every month.
+            We build custom AI agents and automations for agencies, professional-services firms, and DTC brands in the US and UK. They connect to the tools you already use, and the first month of monitoring is included.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 justify-center lg:justify-start">

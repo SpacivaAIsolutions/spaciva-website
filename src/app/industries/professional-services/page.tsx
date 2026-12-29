@@ -3,7 +3,7 @@ import IndustryPage, { type IndustryData } from "@/components/IndustryPage";
 
 const TITLE = "AI Automation for Professional Services Firms | Spaciva AI";
 const DESCRIPTION =
-  "Document and invoice processing, client intake, and client portals for accounting, legal, and consulting firms. Fixed price, you own the code, monitored monthly.";
+  "Document and invoice processing, intake, and client portals for accounting, legal, and consulting firms. Fixed price, first month of monitoring included.";
 
 export const metadata: Metadata = {
   title: TITLE,

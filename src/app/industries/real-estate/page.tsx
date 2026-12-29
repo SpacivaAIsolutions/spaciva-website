@@ -3,7 +3,7 @@ import IndustryPage, { type IndustryData } from "@/components/IndustryPage";
 
 const TITLE = "Real Estate Lead Routing & CRM Automation | Spaciva AI";
 const DESCRIPTION =
-  "Lead intake, routing, and CRM automation for real-estate teams, plus client portals and document processing. Fixed price, live in weeks, monitored monthly.";
+  "Lead intake, routing, CRM automation, client portals, and document processing for real-estate teams. Fixed price, first month of monitoring included.";
 
 export const metadata: Metadata = {
   title: TITLE,

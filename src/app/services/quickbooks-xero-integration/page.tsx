@@ -9,7 +9,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 const URL = "https://www.spaciva.tech/services/quickbooks-xero-integration";
 const TITLE = "QuickBooks & Xero Integration Developers | Spaciva AI";
 const DESCRIPTION =
-  "Custom QuickBooks and Xero integrations for when the app store connector falls short. Fixed price, you own the code, monitored monthly.";
+  "Custom QuickBooks and Xero integrations for when the app store connector falls short. Fixed price, you own the code, first month of monitoring included.";
 
 export const metadata: Metadata = {
   title: TITLE,

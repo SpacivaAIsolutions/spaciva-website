@@ -72,7 +72,7 @@ export default function ServicesPage() {
               What we build
             </h1>
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed mb-8">
-              We&apos;re not a full-service agency. AI automation comes first; the custom software, product, and data work is the engineering layer it runs on. Every build is fixed price, you own the code, and it&apos;s monitored monthly after launch.
+              We&apos;re not a full-service agency. AI automation comes first; the custom software, product, and data work is the engineering layer it runs on. Every build is fixed price, you own the code, and the first month of monitoring after launch is included.
             </p>
             <nav aria-label="Service groups" className="flex flex-wrap gap-3">
               {SERVICE_GROUPS.map((g, i) => (

@@ -8,7 +8,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
   {
     title: "AI Automation & Agents",
     shortTitle: "AI Automation",
-    blurb: "Agents and automations that take repetitive work off your team, built on your data and monitored monthly.",
+    blurb: "Agents and automations that take repetitive work off your team, built on your data and monitored for the first month.",
     items: [
       { label: "AI Agents", href: "/services/ai-agent-development", desc: "Agents that handle support, intake, and document work, live in about 3 weeks." },
       { label: "AI Chatbots (RAG-powered)", href: "/services/rag-chatbot-development", desc: "Chatbots that answer from your own docs, cite sources, and escalate when unsure." },

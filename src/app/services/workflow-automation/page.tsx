@@ -3,7 +3,7 @@ import WorkflowAutomationClient from "./WorkflowAutomationClient";
 
 const TITLE = "Workflow Automation Services for Growing Teams | Spaciva AI";
 const DESCRIPTION =
-  "We automate the repetitive work eating your team's week: onboarding, reporting, data entry, follow-ups. Fixed price, a single workflow live in about 2 weeks, monitored monthly.";
+  "We automate repetitive work: onboarding, reporting, data entry, follow-ups. Fixed price, a single workflow live in about 2 weeks, first month monitored.";
 
 export const metadata: Metadata = {
   title: TITLE,

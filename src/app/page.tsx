@@ -35,7 +35,7 @@ export default function Home() {
             "name": "Spaciva AI",
             "url": "https://www.spaciva.tech",
             "logo": "https://www.spaciva.tech/logos/darklogo.svg",
-            "description": "AI automation and software engineering for agencies, professional-services firms, and DTC brands. Custom AI agents, internal tools, and monthly-monitored automations, based in Ahmedabad, India.",
+            "description": "AI automation and software engineering for agencies, professional-services firms, and DTC brands. Custom AI agents, internal tools, and automations, with the first month of monitoring included. Based in Ahmedabad, India.",
             "email": "connect@spaciva.tech",
             "address": {
               "@type": "PostalAddress",

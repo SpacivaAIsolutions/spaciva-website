@@ -33,7 +33,7 @@ function Fill({ children }: { children: React.ReactNode }) {
 const WHAT_WE_DO = [
   {
     title: "AI automation and agents: our core work",
-    desc: "Custom AI agents and automated workflows built on your own data and integrated with the tools you already use. Support agents, lead intake and routing, document and invoice processing, automated reporting, client onboarding. Built to run in production, monitored monthly.",
+    desc: "Custom AI agents and automated workflows built on your own data and integrated with the tools you already use. Support agents, lead intake and routing, document and invoice processing, automated reporting, client onboarding. Built to run in production, with the first month of monitoring included.",
     icon: Bot,
     big: true,
     href: "/services/ai-agent-development",
