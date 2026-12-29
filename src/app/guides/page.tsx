@@ -6,7 +6,7 @@ import { GUIDES } from "@/lib/navigation";
 
 const TITLE = "Guides for Automation & Internal Software | Spaciva AI";
 const DESCRIPTION =
-  "Plain-language guides from the Spaciva engineering team: RAG vs fine-tuning, automation vs AI agents, building vs licensing a CRM, UX for internal tools, PWAs, and an invoice cost calculator.";
+  "Plain guides from Spaciva's engineers: choosing an AI company, automation vs AI agents, RAG vs fine-tuning, CRM costs, and an invoice automation calculator.";
 
 export const metadata: Metadata = {
   title: TITLE,

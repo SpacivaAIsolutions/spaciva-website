@@ -196,9 +196,9 @@ const OWNERSHIP_MANIFEST = [
 ];
 
 const INDUSTRIES = [
-  { name: "Healthcare & Life Sciences", href: "/industries/healthcare", desc: "HIPAA-aligned patient portals, clinical trackers & EHR syncs" },
+  { name: "Healthcare & Life Sciences", href: "/services/workflow-automation", desc: "HIPAA-aligned patient portals, clinical trackers & EHR syncs" },
   { name: "Fintech & Financial Services", href: "/industries/fintech", desc: "Ledger systems, loan underwriting tools & compliance registers" },
-  { name: "Logistics & Supply Chain", href: "/industries/logistics", desc: "Fleet management, order dispatch, track-and-trace portals" },
+  { name: "Logistics & Supply Chain", href: "/services/inventory-management", desc: "Fleet management, order dispatch, track-and-trace portals" },
   { name: "Real Estate & PropTech", href: "/industries/real-estate", desc: "Property CRMs, transaction pipelines, investor dashboards" },
   { name: "Manufacturing & Utilities", href: "/industries/manufacturing", desc: "Factory telemetry, preventative maintenance, inventory ERPs" },
   { name: "SaaS & Tech Startups", href: "/industries/startups", desc: "Product discovery sprints, MVP builds & multi-tenant engines" },

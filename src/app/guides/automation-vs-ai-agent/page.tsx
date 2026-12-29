@@ -4,7 +4,7 @@ import GuideArticle, { type GuideData } from "@/components/GuideArticle";
 
 const TITLE = "Workflow Automation or AI Agent? How to Choose | Spaciva AI";
 const DESCRIPTION =
-  "Most business processes need workflow automation, not an AI agent. A practical test for telling them apart, what each costs to run, and why to start with automation.";
+  "Most business processes need workflow automation, not an AI agent. A practical test for telling them apart, and what each one costs to run.";
 
 export const metadata: Metadata = {
   title: TITLE,

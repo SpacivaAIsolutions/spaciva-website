@@ -311,7 +311,7 @@ export default function GenerativeAIClient() {
                 Model selection, retrieval, fine-tuning, evaluation, guardrails, and deployment, including self-hosted, where your data can&apos;t leave your environment. This is the part that decides whether an AI system holds up in production or quietly degrades after launch.
               </p>
               <p className="text-base text-white/60 mb-8 leading-relaxed">
-                This page is for teams that already have a product, a dataset, or an AI system that needs engineering underneath it. If you want a specific job automated, start with{" "}
+                This page is for teams that already have a product, a dataset, or an AI system that needs engineering underneath it. If you want a specific job done, start with our <Link href="/services/ai-development" className="font-bold text-[#C4B5FD] hover:text-white transition-colors">AI development overview</Link>,{" "}
                 <Link href="/services/ai-agent-development" className="font-bold text-[#C4B5FD] hover:text-white transition-colors">AI agents</Link> or{" "}
                 <Link href="/services/workflow-automation" className="font-bold text-[#C4B5FD] hover:text-white transition-colors">workflow automation</Link> instead.
               </p>

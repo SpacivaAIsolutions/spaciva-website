@@ -4,7 +4,7 @@ import GuideArticle, { type GuideData } from "@/components/GuideArticle";
 
 const TITLE = "Build vs License a CRM: The Five-Year Cost Math | Spaciva AI";
 const DESCRIPTION =
-  "Build cost versus annual licence is the wrong comparison for a CRM. How to compare a custom build against per-seat licensing over five years, and when each one wins.";
+  "How to compare building a custom CRM with paying per-seat licences over five years, and when each one wins. Build cost against annual licence misleads.";
 
 export const metadata: Metadata = {
   title: TITLE,

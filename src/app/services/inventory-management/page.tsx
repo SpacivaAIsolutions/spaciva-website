@@ -3,7 +3,7 @@ import InventoryManagementClient from "./InventoryManagementClient";
 
 const TITLE = "Custom Inventory Management Software & Sync | Spaciva AI";
 const DESCRIPTION =
-  "We build inventory systems that keep one accurate stock number across every channel and location — sync, reorder logic, barcode scanning. Fixed price, you own it.";
+  "Inventory systems that keep one accurate stock number across every channel and location, with reorder rules and barcode scanning. Fixed price, you own it.";
 
 export const metadata: Metadata = {
   title: TITLE,

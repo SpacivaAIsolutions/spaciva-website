@@ -3,7 +3,7 @@ import DataWarehousingClient from "./DataWarehousingClient";
 
 const TITLE = "Data Warehousing & ETL Pipeline Development | Spaciva AI";
 const DESCRIPTION =
-  "We build and run the pipelines behind your data — ingestion, warehouse, orchestration, monitoring. Fixed price for the build, a named engineer afterwards, you own it all.";
+  "We build and run the pipelines and warehouse behind your data. Fixed price for the build, a named engineer afterwards, and you own all of it.";
 
 export const metadata: Metadata = {
   title: TITLE,

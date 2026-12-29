@@ -3,7 +3,7 @@ import PwaVsNativeClient from "./PwaVsNativeClient";
 
 const TITLE = "PWA vs Native App: Which Do You Actually Need? | Spaciva AI";
 const DESCRIPTION =
-  "An honest comparison of progressive web apps and native apps — what each does well, where PWAs genuinely fall short, and how to tell which one your project needs.";
+  "Progressive web apps and native apps compared: what each does well, where PWAs fall short, and how to tell which one your project needs.";
 
 export const metadata: Metadata = {
   title: TITLE,

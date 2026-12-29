@@ -10,6 +10,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
     shortTitle: "AI Automation",
     blurb: "Agents and automations that take repetitive work off your team, built on your data and monitored for the first month.",
     items: [
+      { label: "AI Development", href: "/services/ai-development", desc: "What we build with AI, what it costs, and how to tell whether you need it." },
       { label: "AI Agents", href: "/services/ai-agent-development", desc: "Agents that handle support, intake, and document work, live in about 3 weeks." },
       { label: "AI Chatbots (RAG-powered)", href: "/services/rag-chatbot-development", desc: "Chatbots that answer from your own docs, cite sources, and escalate when unsure." },
       { label: "Workflow Automation", href: "/services/workflow-automation", desc: "Onboarding, reporting, data entry, and follow-ups automated end to end." },
@@ -80,6 +81,7 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "How to Choose an AI Development Company", href: "/guides/choosing-ai-development-company", desc: "Nine questions to ask before you sign, what a good answer sounds like, and how to compare quotes.", published: "2026-12-29" },
   { title: "Invoice Automation Calculator: Is It Worth It?", href: "/guides/invoice-automation-calculator", desc: "Put in your own numbers to see what entering invoices by hand costs, and the most a build should cost you.", published: "2026-12-28", cta: "Open the calculator" },
   { title: "RAG vs Fine-Tuning vs Prompting, Explained", href: "/guides/rag-vs-fine-tuning-vs-prompting", desc: "Five ways to make a model work on your problem, ordered by cost, and how to tell which one you need.", published: "2026-10-29" },
   { title: "Workflow Automation or AI Agent? How to Choose", href: "/guides/automation-vs-ai-agent", desc: "Most processes need automation, not an agent. A practical test for telling the two apart.", published: "2026-10-29" },
