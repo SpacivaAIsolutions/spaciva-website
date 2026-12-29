@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { ArrowRight } from "lucide-react";
 
 function cn(...c: (string | undefined | false)[]) {

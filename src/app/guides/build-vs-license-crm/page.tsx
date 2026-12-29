@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import GuideArticle, { type GuideData } from "@/components/GuideArticle";
 
 const TITLE = "Build vs License a CRM: The Five-Year Cost Math | Spaciva AI";

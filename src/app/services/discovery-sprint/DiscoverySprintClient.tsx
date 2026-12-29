@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import { FileSearch, ClipboardList, LayoutDashboard, Workflow, Repeat, Building2, Code2 } from "lucide-react";
 import Footer from "@/components/Footer";
@@ -144,7 +144,7 @@ export default function DiscoverySprintClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[780px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               Discovery &amp; Scoping
             </div>
@@ -156,9 +156,9 @@ export default function DiscoverySprintClient() {
             <p className="text-lg md:text-xl text-slate-600 mb-10 leading-relaxed max-w-[680px] mx-auto">
               Not honestly, not from a conversation and a document. Every fixed price you&apos;ve been given for custom software was either padded to cover what the vendor didn&apos;t know, or it was a number that will move later. The difference between the two is whether anyone did the work of finding out first.
             </p>
-          </motion.div>
+          </div>
 
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.15 }}>
+          <div className="animate-rise">
             <ol className="bg-white border border-slate-200 rounded-[1.5rem] shadow-lg p-6 sm:p-8 text-left flex flex-col gap-5">
               {QUESTIONS.map((q, idx) => (
                 <li key={q} className={cn("flex gap-4", idx > 0 && "pt-5 border-t border-slate-100")}>
@@ -167,7 +167,7 @@ export default function DiscoverySprintClient() {
                 </li>
               ))}
             </ol>
-          </motion.div>
+          </div>
           <p className="mt-6 text-sm text-slate-500 max-w-[600px] mx-auto">
             Most projects can answer two or three. A quote produced without answers to the rest is a guess wearing a number.
           </p>
@@ -242,7 +242,7 @@ export default function DiscoverySprintClient() {
             <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-8">
               <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">A discovery sprint</h2>
               <span className="text-2xl font-extrabold text-[#7C3AED]">$1,200</span>
-              <span className="text-sm font-bold text-slate-400 uppercase tracking-wide">One to two weeks</span>
+              <span className="text-sm font-bold text-slate-500 uppercase tracking-wide">One to two weeks</span>
             </div>
 
             <div className="mb-8">

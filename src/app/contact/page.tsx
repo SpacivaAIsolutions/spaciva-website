@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle, Mail, MapPin, Calendar, MessageSquare, Lightbulb, HelpCircle, ExternalLink } from "lucide-react";
 import Script from "next/script";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import BookingButton from "@/components/BookingButton";
 import { LEAD_SOURCE_KEYS } from "@/components/LayoutWrapper";
 import { track } from "@/lib/track";
@@ -98,11 +98,8 @@ export default function ContactPage() {
       <main className="flex-1 w-full pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto relative z-10 flex flex-col gap-12">
 
         {/* Header Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="text-center max-w-3xl mx-auto flex flex-col items-center"
+        <div
+          className="animate-rise text-center max-w-3xl mx-auto flex flex-col items-center"
         >
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4 text-[#0F172A]">
@@ -111,7 +108,7 @@ export default function ContactPage() {
           <p className="text-lg text-[#334155] font-medium leading-relaxed max-w-2xl mx-auto">
             Forget the buzzwords. AI agents, automation, or custom software—we&apos;ll recommend what actually fits your business.
           </p>
-        </motion.div>
+        </div>
 
         {/* Two Column Layout: Call & Message Side by Side */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 w-full max-w-6xl mx-auto mt-4">
@@ -119,11 +116,8 @@ export default function ContactPage() {
           {/* Left Column: Call Card & Contact Info */}
           <div className="flex flex-col gap-8">
             {/* Priority 1: Meeting Button Card */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full relative"
+            <div
+              className="animate-rise w-full relative"
             >
               {/* Glowing border effect */}
               <div className="absolute -inset-1 bg-gradient-to-r from-[#7C3AED] to-[#4F46E5] rounded-[32px] blur opacity-20 pointer-events-none" />
@@ -146,14 +140,11 @@ export default function ContactPage() {
                   <ExternalLink className="w-5 h-5 group-hover:translate-x-1 transition-transform shrink-0" />
                 </BookingButton>
               </div>
-            </motion.div>
+            </div>
 
             {/* Alternate CTAs Card */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-              className="bg-white/80 backdrop-blur-md border border-[#E2E8F0] rounded-3xl p-5 sm:p-8 flex flex-col gap-4 shadow-xl shadow-slate-200/50"
+            <div
+              className="animate-rise bg-white/80 backdrop-blur-md border border-[#E2E8F0] rounded-3xl p-5 sm:p-8 flex flex-col gap-4 shadow-xl shadow-slate-200/50"
             >
               <h3 className="text-xl font-bold mb-2 text-[#0F172A]">How can we help?</h3>
 
@@ -182,18 +173,15 @@ export default function ContactPage() {
                 </div>
                 <ArrowRight className="w-4 h-4 shrink-0 text-gray-400 group-hover:text-indigo-600 group-hover:translate-x-1 transition-all" />
               </Link>
-            </motion.div>
+            </div>
           </div>
 
           {/* Right Column: Form & Info */}
           <div className="flex flex-col gap-8">
 
             {/* Form */}
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="bg-white/80 backdrop-blur-md border border-[#E2E8F0] rounded-3xl p-5 sm:p-8 relative overflow-hidden shadow-xl shadow-slate-200/50 flex-1 flex flex-col justify-center"
+            <div
+              className="animate-rise bg-white/80 backdrop-blur-md border border-[#E2E8F0] rounded-3xl p-5 sm:p-8 relative overflow-hidden shadow-xl shadow-slate-200/50 flex-1 flex flex-col justify-center"
             >
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#7C3AED]/5 rounded-full blur-3xl pointer-events-none" />
 
@@ -323,14 +311,11 @@ export default function ContactPage() {
                   </p>
                 </form>
               )}
-            </motion.div>
+            </div>
 
             {/* Contact Info Card */}
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-              className="bg-white/80 backdrop-blur-md border border-[#E2E8F0] rounded-3xl p-5 sm:p-8 flex flex-col gap-6 shadow-xl shadow-slate-200/50"
+            <div
+              className="animate-rise bg-white/80 backdrop-blur-md border border-[#E2E8F0] rounded-3xl p-5 sm:p-8 flex flex-col gap-6 shadow-xl shadow-slate-200/50"
             >
               <h3 className="text-xl font-bold text-[#0F172A]">Direct Contact</h3>
 
@@ -353,7 +338,7 @@ export default function ContactPage() {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
 
           </div>
         </div>

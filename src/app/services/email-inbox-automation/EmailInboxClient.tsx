@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, Users, Briefcase, ShoppingBag, Settings,
@@ -326,7 +326,7 @@ export default function EmailInboxClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[780px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               Email & Inbox Automation
             </div>
@@ -350,18 +350,15 @@ export default function EmailInboxClient() {
             <p className="text-sm font-semibold text-slate-500 mb-12">
               Most builds live in 2 weeks · Nothing sends without your rules
             </p>
-          </motion.div>
+          </div>
 
           {/* Before/after strip — abstract inbox diagram, the page's signature first-viewport element */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            className="grid sm:grid-cols-2 gap-4 text-left"
+          <div
+            className="animate-rise grid sm:grid-cols-2 gap-4 text-left"
           >
             <div className="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6">
               <div className="flex items-baseline justify-between mb-4">
-                <span className="text-xs font-bold uppercase tracking-wide text-slate-400">Before</span>
+                <span className="text-xs font-bold uppercase tracking-wide text-slate-500">Before</span>
                 <span className="text-2xl font-extrabold text-slate-700 tabular-nums">214</span>
               </div>
               <div className="flex flex-col gap-1.5 mb-3">
@@ -372,7 +369,7 @@ export default function EmailInboxClient() {
                   </div>
                 ))}
               </div>
-              <p className="text-xs font-semibold text-slate-400">Everything looks urgent.</p>
+              <p className="text-xs font-semibold text-slate-500">Everything looks urgent.</p>
             </div>
 
             <div className="bg-gradient-to-br from-[#F5F3FF] to-white border-2 border-[#7C3AED]/30 rounded-2xl p-5 sm:p-6 shadow-lg shadow-[#7C3AED]/10">
@@ -389,13 +386,13 @@ export default function EmailInboxClient() {
                 ].map((lane) => (
                   <div key={lane.label} className={cn("flex items-center justify-between rounded-lg px-3 py-2", lane.tone)}>
                     <span className="text-xs font-bold">{lane.label}</span>
-                    <span className="text-xs font-bold tabular-nums opacity-70">{lane.count}</span>
+                    <span className="text-xs font-bold tabular-nums">{lane.count}</span>
                   </div>
                 ))}
               </div>
               <p className="text-xs font-semibold text-[#7C3AED]/70">6 items actually need you.</p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -469,7 +466,7 @@ export default function EmailInboxClient() {
                     <h3 className="font-bold text-slate-900 text-lg px-6 pt-6 pb-4">{row.time}</h3>
                     <div className="grid md:grid-cols-2 md:divide-x divide-[#E2E8F0]">
                       <div className="p-6 bg-slate-50">
-                        <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-400 mb-2">Before</span>
+                        <span className="inline-block text-xs font-bold uppercase tracking-wide text-slate-500 mb-2">Before</span>
                         <p className="text-slate-500 text-sm leading-relaxed">{row.before}</p>
                       </div>
                       <div className="p-6 bg-[#F5F3FF]">
@@ -532,7 +529,7 @@ export default function EmailInboxClient() {
                       <div className="lg:mt-4 lg:pr-4">
                         <div className="flex flex-wrap items-center gap-2 mb-2">
                           <h3 className="font-bold text-slate-900">{item.title}</h3>
-                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">
+                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">
                             {item.duration}
                           </span>
                         </div>

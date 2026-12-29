@@ -143,6 +143,36 @@
   animation: marquee 30s linear infinite;
 }
 
+/* Opening animations. They move the content but never hide it, so text can be read before
+   any script has loaded. */
+@keyframes rise {
+  from {
+    transform: translateY(20px);
+  }
+}
+
+@keyframes drop-in {
+  from {
+    transform: translateY(-72px);
+  }
+}
+
+.animate-rise {
+  animation: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-drop-in {
+  animation: drop-in 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise,
+  .animate-drop-in,
+  .animate-marquee {
+    animation: none;
+  }
+}
+
 /* Typography specifics for Dstudio style */
 .tracking-tightest {
   letter-spacing: -0.04em;

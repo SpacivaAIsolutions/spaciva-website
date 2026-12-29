@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ArrowDown, Users, Briefcase, ShoppingBag, Settings,
@@ -348,7 +348,7 @@ export default function WorkflowAutomationClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[780px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               Workflow Automation
             </div>
@@ -372,22 +372,19 @@ export default function WorkflowAutomationClient() {
             <p className="text-sm font-semibold text-slate-500 mb-12">
               A single workflow live in about 2 weeks, a package in 3 to 4 · You own everything we build
             </p>
-          </motion.div>
+          </div>
 
           {/* Before/after strip — the page's signature element, in the first viewport.
               Density itself does the persuading: a cluttered chain of manual steps against one
               calm automated card, so the contrast reads before anyone reads a word. */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            className="relative grid sm:grid-cols-[1fr_auto_1fr] gap-4 sm:gap-3 items-center text-left"
+          <div
+            className="animate-rise relative grid sm:grid-cols-[1fr_auto_1fr] gap-4 sm:gap-3 items-center text-left"
           >
             {/* Before — a visibly busy chain of hand-offs */}
             <div className="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6">
               <div className="flex items-baseline justify-between mb-4">
-                <span className="text-xs font-bold uppercase tracking-wide text-slate-400">Before</span>
-                <span className="text-2xl font-extrabold text-slate-700 tabular-nums">≈40<span className="text-sm font-bold text-slate-400 ml-1">min</span></span>
+                <span className="text-xs font-bold uppercase tracking-wide text-slate-500">Before</span>
+                <span className="text-2xl font-extrabold text-slate-700 tabular-nums">≈40<span className="text-sm font-bold text-slate-500 ml-1">min</span></span>
               </div>
               <div className="flex items-start gap-2.5 mb-2.5">
                 <Circle className="w-3.5 h-3.5 mt-0.5 shrink-0 fill-slate-300 text-slate-300" />
@@ -399,7 +396,7 @@ export default function WorkflowAutomationClient() {
                   <span className="text-sm text-slate-500 leading-snug">{step}</span>
                 </div>
               ))}
-              <p className="mt-3 text-xs font-semibold text-slate-400">Seven hand-offs, and steps get missed when it&apos;s busy.</p>
+              <p className="mt-3 text-xs font-semibold text-slate-500">Seven hand-offs, and steps get missed when it&apos;s busy.</p>
             </div>
 
             {/* Transformation arrow — desktop only between the two panels */}
@@ -436,7 +433,7 @@ export default function WorkflowAutomationClient() {
               </div>
               <p className="mt-3 text-xs font-semibold text-[#7C3AED]/70">Unattended, and nothing is ever missed.</p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -514,11 +511,11 @@ export default function WorkflowAutomationClient() {
                       <div className="p-6 bg-slate-50">
                         <div className="flex items-center gap-2 mb-3">
                           <XCircle className="w-4 h-4 text-slate-400" />
-                          <span className="text-xs font-bold uppercase tracking-wide text-slate-400">By hand</span>
+                          <span className="text-xs font-bold uppercase tracking-wide text-slate-500">By hand</span>
                         </div>
                         <p className="text-slate-500 text-sm leading-relaxed mb-4">{row.manual}</p>
                         <p className="text-2xl font-extrabold text-slate-600 tracking-tight">{row.manualStat}</p>
-                        <p className="text-xs font-semibold text-slate-400 mt-0.5">{row.manualCaption}</p>
+                        <p className="text-xs font-semibold text-slate-500 mt-0.5">{row.manualCaption}</p>
                       </div>
                       <div className="p-6 bg-gradient-to-br from-[#F5F3FF] to-white">
                         <div className="flex items-center gap-2 mb-3">
@@ -562,7 +559,7 @@ export default function WorkflowAutomationClient() {
                       <div className="lg:mt-4 lg:pr-4">
                         <div className="flex flex-wrap items-center gap-2 mb-2">
                           <h3 className="font-bold text-slate-900">{item.title}</h3>
-                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">
+                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">
                             {item.duration}
                           </span>
                         </div>

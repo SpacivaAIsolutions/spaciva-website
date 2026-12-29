@@ -236,11 +236,8 @@ export default function GovernmentClient() {
         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-indigo-500/5 rounded-full blur-3xl -z-10" />
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="max-w-4xl"
+          <div
+            className="animate-rise max-w-4xl"
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-100/50 border border-blue-200 text-blue-700 text-sm font-semibold mb-6">
               <Landmark className="w-4 h-4" />
@@ -265,7 +262,7 @@ export default function GovernmentClient() {
                 Explore Government Solutions
               </a>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 

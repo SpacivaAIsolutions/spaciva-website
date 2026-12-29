@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, CheckCircle2, RotateCw,
@@ -386,7 +386,7 @@ export default function WebApplicationsClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/20 border border-[#7C3AED]/30 text-[#C4B5FD] text-xs font-bold uppercase tracking-widest mb-6">
                 Web Applications
               </div>
@@ -410,20 +410,17 @@ export default function WebApplicationsClient() {
               <p className="text-sm font-semibold text-white/50">
                 Fixed scope, fixed price · Shipping every two weeks · Your repo, your cloud, from day one
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-md mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-md mx-auto lg:max-w-none"
             >
               <div className="bg-white/5 border border-white/10 rounded-[2rem] p-5 sm:p-7 backdrop-blur-sm">
                 <AnatomyDiagram />
                 <AnatomyGrid />
-                <p className="text-xs text-white/40 mt-3 text-center">Most quotes price the first box. The other five are where projects fail.</p>
+                <p className="text-xs text-white/60 mt-3 text-center">Most quotes price the first box. The other five are where projects fail.</p>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -530,7 +527,7 @@ export default function WebApplicationsClient() {
                 rather than a feature grid, per the explicit "must not drift" build note. Real
                 <ul>/<li> markup with <strong> item names for LLM/crawler structure. */}
             <section id="manifest" className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
-              <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-widest mb-4 font-mono">
+              <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-widest mb-4 font-mono">
                 Handover manifest
               </div>
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Exactly what you receive on final payment</h2>
@@ -543,7 +540,7 @@ export default function WebApplicationsClient() {
                   <div key={group.category} className={cn("py-7", gi > 0 && "border-t border-slate-100")}>
                     <div className="flex items-center gap-2.5 mb-5">
                       <group.icon className="w-4 h-4 text-slate-400" />
-                      <h3 className="font-mono text-xs font-bold uppercase tracking-widest text-slate-400">{String(gi + 1).padStart(2, "0")} — {group.category}</h3>
+                      <h3 className="font-mono text-xs font-bold uppercase tracking-widest text-slate-500">{String(gi + 1).padStart(2, "0")} — {group.category}</h3>
                     </div>
                     <ul className="flex flex-col gap-4">
                       {group.items.map((item) => (
@@ -575,11 +572,11 @@ export default function WebApplicationsClient() {
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-10 text-slate-900">Something you can click, from week one</h2>
 
               <div className="flex gap-4 mb-12 max-w-[760px]">
-                <span className="text-2xl font-light text-slate-300 tabular-nums shrink-0 w-8">01</span>
+                <span className="text-2xl font-light text-slate-500 tabular-nums shrink-0 w-8">01</span>
                 <div>
                   <div className="flex flex-wrap items-center gap-2 mb-1">
                     <h3 className="font-bold text-slate-900">{RUN_IN.title}</h3>
-                    <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">{RUN_IN.duration}</span>
+                    <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">{RUN_IN.duration}</span>
                   </div>
                   <p className="text-slate-600 text-sm leading-relaxed">{RUN_IN.desc}</p>
                 </div>
@@ -601,7 +598,7 @@ export default function WebApplicationsClient() {
                       <item.icon className="w-5 h-5 text-[#7C3AED]" />
                     </div>
                     <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}</h3>
-                    <p className="text-slate-500 text-xs leading-relaxed">{item.desc}</p>
+                    <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
                     {item.marker && (
                       <span className="inline-block mt-3 px-2 py-1 rounded-full bg-[#7C3AED] text-white text-[10px] font-bold uppercase tracking-wide">{item.marker}</span>
                     )}
@@ -611,7 +608,7 @@ export default function WebApplicationsClient() {
                   </div>
                 ))}
               </div>
-              <p className="flex items-center gap-2 text-xs font-semibold text-slate-400 mb-10">
+              <p className="flex items-center gap-2 text-xs font-semibold text-slate-500 mb-10">
                 <RotateCw className="w-3.5 h-3.5" aria-hidden="true" />
                 Ship loops back to Build for the next slice
               </p>
@@ -750,14 +747,14 @@ export default function WebApplicationsClient() {
               <h3 className={cn("font-bold text-lg mb-3", idx === 0 ? "text-slate-900" : "text-white")}>{m.label}</h3>
               <p className={cn("text-sm leading-relaxed mb-4", idx === 0 ? "text-slate-600" : "text-white/60")}>{m.includes}</p>
               <p className={cn("text-sm font-bold mb-5", idx === 0 ? "text-[#7C3AED]" : "text-[#C4B5FD]")}>{m.from}</p>
-              <p className={cn("mt-auto pt-4 border-t text-xs font-semibold", idx === 0 ? "border-slate-100 text-slate-500" : "border-white/10 text-white/40")}>Good for: {m.bestFor}</p>
+              <p className={cn("mt-auto pt-4 border-t text-xs font-semibold", idx === 0 ? "border-slate-100 text-slate-500" : "border-white/10 text-white/60")}>Good for: {m.bestFor}</p>
             </div>
           ))}
         </div>
 
         <p className="mt-8 text-white/50 text-sm max-w-[720px]">
           Every build includes monitoring for the first month. After that it&apos;s a monthly fee,{" "}
-          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">see what that covers</Link>, and you can stop any time, you keep everything in the handover manifest either way. If your own team takes over, we hand over properly rather than leaving them to reverse-engineer it.
+          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#A78BFA] hover:underline">see what that covers</Link>, and you can stop any time, you keep everything in the handover manifest either way. If your own team takes over, we hand over properly rather than leaving them to reverse-engineer it.
         </p>
       </section>
 
@@ -810,7 +807,7 @@ export default function WebApplicationsClient() {
             />
           ))}
         </div>
-        <p className="mt-4 text-white/40 text-sm max-w-[680px] mx-auto text-center">
+        <p className="mt-4 text-white/60 text-sm max-w-[680px] mx-auto text-center">
           Still weighing a native app against a PWA?{" "}
           <Link href="/guides/pwa-vs-native-app" className="font-bold text-[#C4B5FD] hover:underline">Five questions settle it</Link>.
         </p>

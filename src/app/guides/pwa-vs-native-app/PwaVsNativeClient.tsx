@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   WifiOff, GitMerge, Sun, Gauge, Smartphone, BellRing, Code2,
@@ -140,7 +140,7 @@ function DecisionTool() {
         {QUESTIONS.map((q, idx) => (
           <fieldset key={q.id} className="border-t border-slate-100 pt-6 first:border-t-0 first:pt-0">
             <legend className="w-full mb-3">
-              <span className="text-xs font-bold text-slate-400 tabular-nums">{String(idx + 1).padStart(2, "0")}</span>{" "}
+              <span className="text-xs font-bold text-slate-500 tabular-nums">{String(idx + 1).padStart(2, "0")}</span>{" "}
               <span className="font-bold text-slate-900">{q.text}</span>
               <p className="text-sm text-slate-500 mt-1 font-normal">{q.detail}</p>
             </legend>
@@ -183,7 +183,7 @@ function DecisionTool() {
             <p className="text-slate-600 text-sm">{verdictCopy[verdict].body}</p>
           </div>
         ) : (
-          <p className="text-center text-sm text-slate-400">Answer all five to see your verdict.</p>
+          <p className="text-center text-sm text-slate-500">Answer all five to see your verdict.</p>
         )}
       </div>
 
@@ -232,7 +232,7 @@ export default function PwaVsNativeClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[820px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               PWA vs Native
             </div>
@@ -244,11 +244,11 @@ export default function PwaVsNativeClient() {
             <p className="text-lg md:text-xl text-slate-600 mb-10 leading-relaxed max-w-[680px] mx-auto">
               Most businesses quoted for a native app are buying something bigger than the problem requires. But not all of them, there are real cases where a progressive web app can&apos;t do the job, and a firm that tells you otherwise is selling rather than advising. Five questions will tell you which side you&apos;re on.
             </p>
-          </motion.div>
+          </div>
 
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.15 }}>
+          <div className="animate-rise">
             <DecisionTool />
-          </motion.div>
+          </div>
 
           <p className="mt-6 text-sm text-slate-500 max-w-[600px] mx-auto">
             We build progressive web apps. We don&apos;t build native apps. That&apos;s why the first three questions send you elsewhere, we&apos;d rather you knew now.

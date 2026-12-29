@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, ShieldCheck, Info, Clock3,
@@ -242,7 +242,7 @@ function FAQItem({ faq, index, isOpen, onClick }: { faq: typeof FAQS[0]; index: 
 
 function LastReviewed() {
   return (
-    <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-400">
+    <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500">
       <Info className="w-3.5 h-3.5" />
       Last reviewed {LAST_REVIEWED} against Meta&apos;s published terms
     </div>
@@ -267,7 +267,7 @@ export default function WhatsAppAutomationClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
                 WhatsApp Automation
               </div>
@@ -291,13 +291,10 @@ export default function WhatsAppAutomationClient() {
               <p className="text-sm font-semibold text-slate-500">
                 Live in 3–4 weeks · Official Business API, no unofficial workarounds
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-sm mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-sm mx-auto lg:max-w-none"
             >
               <div className="bg-white rounded-[2rem] border border-slate-200 shadow-xl p-4 sm:p-5">
                 <div className="flex items-center gap-2.5 pb-4 mb-4 border-b border-slate-100">
@@ -306,7 +303,7 @@ export default function WhatsAppAutomationClient() {
                   </div>
                   <div>
                     <p className="font-bold text-sm text-slate-900">Your Business</p>
-                    <p className="text-xs text-slate-400">via WhatsApp Business Platform</p>
+                    <p className="text-xs text-slate-500">via WhatsApp Business Platform</p>
                   </div>
                 </div>
 
@@ -319,7 +316,7 @@ export default function WhatsAppAutomationClient() {
                     <div className="bg-[#7C3AED] text-white rounded-2xl rounded-tr-sm px-4 py-2.5">
                       <p className="text-sm">Your order shipped yesterday and is on the way. Tracking: SPX-4482. Arriving Thursday.</p>
                     </div>
-                    <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide text-[#7C3AED]/70">
+                    <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide text-[#7C3AED]">
                       <Send className="w-2.5 h-2.5" /> Automated
                     </span>
                   </div>
@@ -332,13 +329,13 @@ export default function WhatsAppAutomationClient() {
                     <div className="bg-white border-2 border-[#7C3AED]/30 text-slate-800 rounded-2xl rounded-tr-sm px-4 py-2.5">
                       <p className="text-sm">I&apos;m really sorry about that. I&apos;ve flagged this to Priya on our support team, she&apos;ll message you within the hour.</p>
                     </div>
-                    <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide text-amber-600">
+                    <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide text-amber-700">
                       <UserPlus className="w-2.5 h-2.5" /> Escalated to a human
                     </span>
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -480,17 +477,17 @@ export default function WhatsAppAutomationClient() {
             <div className="relative h-3 rounded-full bg-white border border-[#7C3AED]/20 overflow-hidden mb-3">
               <div className="absolute inset-y-0 left-0 right-0 bg-gradient-to-r from-[#7C3AED]/40 to-[#7C3AED]/70" />
             </div>
-            <div className="flex justify-between text-xs font-semibold text-slate-500 mb-6">
+            <div className="flex justify-between text-xs font-semibold text-slate-600 mb-6">
               <span>Customer messages you (0h)</span>
               <span>Window closes (24h)</span>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="bg-white rounded-xl p-4 border border-[#E2E8F0]">
-                <p className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Until 30 September 2026</p>
+                <p className="text-xs font-bold uppercase tracking-wide text-slate-500 mb-1">Until 30 September 2026</p>
                 <p className="font-bold text-slate-900 text-sm">Free-form replies inside the window were free.</p>
               </div>
               <div className="bg-white rounded-xl p-4 border-2 border-amber-300">
-                <p className="text-xs font-bold uppercase tracking-wide text-amber-600 mb-1">Since 1 October 2026</p>
+                <p className="text-xs font-bold uppercase tracking-wide text-amber-700 mb-1">Since 1 October 2026</p>
                 <p className="font-bold text-slate-900 text-sm">Every reply inside the window is billed per message, at the utility-template rate for that country.</p>
               </div>
             </div>

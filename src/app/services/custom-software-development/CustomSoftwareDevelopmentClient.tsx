@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ChevronDown, CheckCircle2, RotateCw,
@@ -385,7 +385,7 @@ export default function CustomSoftwareDevelopmentClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[640px]">
+            <div className="animate-rise max-w-[640px]">
               <div className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#7C3AED]/20 border border-[#7C3AED]/30 text-[#C4B5FD] text-xs font-bold uppercase tracking-widest mb-6">
                 Custom Software Development Company
               </div>
@@ -411,14 +411,11 @@ export default function CustomSoftwareDevelopmentClient() {
                 <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-[#7C3AED]" /> 100% IP & Repo Ownership</span>
                 <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-[#7C3AED]" /> Working Build from Sprint 1</span>
               </div>
-            </motion.div>
+            </div>
 
             {/* Architecture Ecosystem Hero Graphic */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full"
+            <div
+              className="animate-rise w-full"
             >
               <div className="bg-white/5 border border-white/10 rounded-[2rem] p-6 sm:p-8 backdrop-blur-md relative overflow-hidden shadow-2xl">
                 <div className="flex items-center justify-between pb-5 mb-5 border-b border-white/10">
@@ -485,12 +482,12 @@ export default function CustomSoftwareDevelopmentClient() {
                   </div>
                 </div>
 
-                <div className="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-white/40">
+                <div className="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-white/60">
                   <span>Zero Vendor Lock-in</span>
                   <span>100% Handover Guarantee</span>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -527,7 +524,7 @@ export default function CustomSoftwareDevelopmentClient() {
                         <div className="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-[#7C3AED] group-hover:scale-110 transition-transform">
                           <item.icon className="w-5 h-5" />
                         </div>
-                        <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider bg-slate-200/60 px-2.5 py-1 rounded-full">
+                        <span className="text-[11px] font-bold text-slate-600 uppercase tracking-wider bg-slate-200/60 px-2.5 py-1 rounded-full">
                           {item.badge}
                         </span>
                       </div>
@@ -562,9 +559,9 @@ export default function CustomSoftwareDevelopmentClient() {
                 <table className="w-full text-left border-collapse min-w-[600px]">
                   <thead>
                     <tr className="border-b border-slate-200">
-                      <th className="py-3 px-4 text-xs font-bold uppercase tracking-wider text-slate-400">Criteria</th>
-                      <th className="py-3 px-4 text-xs font-bold uppercase tracking-wider text-slate-400">Off-the-Shelf SaaS</th>
-                      <th className="py-3 px-4 text-xs font-bold uppercase tracking-wider text-slate-400">No-Code Builders</th>
+                      <th className="py-3 px-4 text-xs font-bold uppercase tracking-wider text-slate-500">Criteria</th>
+                      <th className="py-3 px-4 text-xs font-bold uppercase tracking-wider text-slate-500">Off-the-Shelf SaaS</th>
+                      <th className="py-3 px-4 text-xs font-bold uppercase tracking-wider text-slate-500">No-Code Builders</th>
                       <th className="py-3 px-4 text-xs font-bold uppercase tracking-wider text-[#7C3AED] bg-[#7C3AED]/5 rounded-t-xl">Spaciva Custom</th>
                     </tr>
                   </thead>
@@ -599,7 +596,7 @@ export default function CustomSoftwareDevelopmentClient() {
                   <div key={step.n} className="border border-slate-200/90 rounded-2xl p-6 bg-slate-50/50">
                     <div className="flex items-baseline justify-between mb-3">
                       <span className="text-3xl font-extrabold text-[#7C3AED]">{step.n}</span>
-                      <span className="text-xs font-bold uppercase text-slate-400 bg-white border border-slate-200 px-2.5 py-0.5 rounded-full">
+                      <span className="text-xs font-bold uppercase text-slate-500 bg-white border border-slate-200 px-2.5 py-0.5 rounded-full">
                         {step.duration}
                       </span>
                     </div>

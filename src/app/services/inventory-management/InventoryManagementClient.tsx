@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, ArrowDown,
@@ -336,7 +336,7 @@ export default function InventoryManagementClient() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100/40 via-slate-50 to-slate-50 -z-10" />
 
         <div className="max-w-[780px] mx-auto px-5 lg:px-10 text-center relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="animate-rise">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               Inventory Management
             </div>
@@ -360,14 +360,10 @@ export default function InventoryManagementClient() {
             <p className="text-sm font-semibold text-slate-500 mb-12">
               <Link href="/case-studies/partsflow" className="font-bold text-[#7C3AED] hover:underline">80% faster data entry across a 5,000+ SKU catalogue</Link> · You own the code
             </p>
-          </motion.div>
+          </div>
 
           {/* Leakage chain */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            role="img"
+          <div className="animate-rise" role="img"
             aria-label="Diagram: a five-link chain showing where a stock number leaks. Physical shelf, where damage, shrinkage, and returns go unrecorded. Then system count, where sync lag and unlogged manual edits creep in. Then channel listings, where each channel updates on its own schedule or not at all. Then available to promise, where allocated, reserved, and in-transit stock gets miscounted as sellable. Finally, the number you quote a customer, which by then may not be accurate."
           >
             <div className="flex flex-col md:flex-row items-stretch justify-center gap-0 text-left">
@@ -382,7 +378,7 @@ export default function InventoryManagementClient() {
                   {idx < CHAIN_LINKS.length - 1 && (
                     <div className="flex md:flex-col items-center justify-center shrink-0 py-2 md:py-1 px-1">
                       <ArrowDown className="w-4 h-4 text-slate-300" aria-hidden="true" />
-                      <span className="text-[10px] font-bold uppercase tracking-wide text-amber-600 text-center max-w-[110px] leading-tight px-1">
+                      <span className="text-[10px] font-bold uppercase tracking-wide text-amber-700 text-center max-w-[110px] leading-tight px-1">
                         {CHAIN_BREAKS[idx]}
                       </span>
                     </div>
@@ -390,7 +386,7 @@ export default function InventoryManagementClient() {
                 </div>
               ))}
             </div>
-          </motion.div>
+          </div>
           <p className="mt-6 text-sm text-slate-500 max-w-[600px] mx-auto">
             Every business has at least one of these breaks. Most have three and only notice the one that caused an oversell.
           </p>
@@ -476,7 +472,7 @@ export default function InventoryManagementClient() {
 
               <div className="grid md:grid-cols-2 md:gap-6">
                 <div>
-                  <h3 className="font-bold text-slate-400 text-xs uppercase tracking-widest mb-4">A week now</h3>
+                  <h3 className="font-bold text-slate-500 text-xs uppercase tracking-widest mb-4">A week now</h3>
                   <div className="flex flex-col gap-4">
                     {WEEK_NOW.map((row) => (
                       <div key={row.day} className="bg-slate-50 rounded-2xl p-5">
@@ -565,7 +561,7 @@ export default function InventoryManagementClient() {
                       <div className="lg:mt-4 lg:pr-4">
                         <div className="flex flex-wrap items-center gap-2 mb-2">
                           <h3 className="font-bold text-slate-900">{item.title}</h3>
-                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">
+                          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">
                             {item.duration}
                           </span>
                         </div>
@@ -678,8 +674,8 @@ export default function InventoryManagementClient() {
                       <span className={cn("w-9 h-9 rounded-lg flex items-center justify-center shrink-0 mb-3", item.current ? "bg-[#7C3AED]" : "bg-slate-50")}>
                         <item.icon className={cn("w-4.5 h-4.5", item.current ? "text-white" : "text-[#7C3AED]")} />
                       </span>
-                      <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-400 font-normal"> (this page)</span>}</h3>
-                      <p className="text-slate-500 text-xs leading-relaxed">{item.desc}</p>
+                      <h3 className="font-bold text-slate-900 text-sm mb-1.5">{item.title}{item.current && <span className="text-slate-600 font-normal"> (this page)</span>}</h3>
+                      <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
                     </>
                   );
                   return item.href ? (

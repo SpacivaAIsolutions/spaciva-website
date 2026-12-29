@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { ArrowRight } from "lucide-react";
 import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
@@ -101,6 +101,7 @@ const INLINE_LINK = "font-bold text-[#7C3AED] hover:underline";
 export default function QuickBooksXeroIntegrationPage() {
   return (
     <div className="min-h-screen bg-white text-[#0F172A] overflow-x-hidden selection:bg-[#7C3AED]/20 selection:text-[#7C3AED]">
+      <main>
       {SCHEMAS.map((schema) => (
         <script key={schema["@type"]} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
@@ -234,6 +235,7 @@ export default function QuickBooksXeroIntegrationPage() {
         </p>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

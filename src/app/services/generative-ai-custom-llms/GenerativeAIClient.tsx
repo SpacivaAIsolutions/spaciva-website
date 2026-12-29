@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, Info,
@@ -297,7 +297,7 @@ export default function GenerativeAIClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/20 border border-[#7C3AED]/30 text-[#C4B5FD] text-xs font-bold uppercase tracking-widest mb-6">
                 Generative AI &amp; Custom LLMs
               </div>
@@ -326,13 +326,10 @@ export default function GenerativeAIClient() {
               <p className="text-sm font-semibold text-white/50">
                 Fixed scope or retainer · You own the weights, the code, and the pipeline
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-sm mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-sm mx-auto lg:max-w-none"
               role="img"
               aria-label="Diagram: a layered technology stack, bottom to top. Infrastructure, then the model layer, then retrieval and context, then orchestration and tools, then evaluation and guardrails. Spaciva builds and owns all five of those layers. The application layer sits on top, agents, chatbots, and assistants, and is covered by the other service pages this page links down to."
             >
@@ -356,19 +353,19 @@ export default function GenerativeAIClient() {
                       </span>
                       <div className="min-w-0">
                         {layer.href ? (
-                          <Link href={layer.href} className="font-bold text-sm text-white/40 hover:text-white/70 transition-colors">
+                          <Link href={layer.href} className="font-bold text-sm text-white/60 hover:text-white/70 transition-colors">
                             {layer.label}
                           </Link>
                         ) : (
                           <p className="font-bold text-sm text-white">{layer.label}</p>
                         )}
-                        <p className={cn("text-xs leading-snug truncate", layer.covered ? "text-white/50" : "text-white/25")}>{layer.desc}</p>
+                        <p className={cn("text-xs leading-snug truncate", layer.covered ? "text-white/70" : "text-white/60")}>{layer.desc}</p>
                       </div>
                     </div>
                   ))}
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -631,7 +628,7 @@ export default function GenerativeAIClient() {
             </div>
           ))}
         </div>
-        <p className="mt-4 text-white/40 text-sm max-w-[680px] mx-auto text-center">
+        <p className="mt-4 text-white/60 text-sm max-w-[680px] mx-auto text-center">
           <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#C4B5FD] hover:underline">See what the monthly plan actually covers</Link> once a model is in production.
         </p>
       </section>

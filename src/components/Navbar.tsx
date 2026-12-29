@@ -211,17 +211,22 @@ export default function Navbar() {
       setIsDark(dark);
     };
 
-    window.addEventListener("scroll", fn);
+    // At most once per frame: measuring on every scroll event made scrolling stutter on phones.
+    let frame = 0;
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(() => { frame = 0; fn(); });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
     fn();
-    return () => window.removeEventListener("scroll", fn);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      cancelAnimationFrame(frame);
+    };
   }, []);
 
   return (
-    <motion.header
-      initial={{ y: -72, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed top-4 left-0 right-0 z-50 transition-all duration-300 pointer-events-none"
+    <header
+      className="animate-drop-in fixed top-4 left-0 right-0 z-50 transition-all duration-300 pointer-events-none"
     >
       <div className="max-w-7xl mx-auto px-5 lg:px-10 pointer-events-auto relative" onMouseLeave={() => setHoveredMenu(null)}>
         <div className="flex items-center justify-between h-[64px]">
@@ -473,6 +478,6 @@ export default function Navbar() {
           )}
         </AnimatePresence>
       </div>
-    </motion.header >
+    </header>
   );
 }

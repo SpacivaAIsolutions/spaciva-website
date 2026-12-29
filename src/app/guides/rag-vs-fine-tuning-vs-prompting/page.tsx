@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import GuideArticle, { type GuideData } from "@/components/GuideArticle";
 
 const TITLE = "RAG vs Fine-Tuning vs Prompting, Explained | Spaciva AI";

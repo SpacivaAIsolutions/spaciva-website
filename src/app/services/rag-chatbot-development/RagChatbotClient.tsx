@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { motion } from "framer-motion";
 import {
   ArrowRight, Headset, BookOpen, ShoppingBag, FileSearch,
@@ -340,7 +340,7 @@ export default function RagChatbotClient() {
         <div className="absolute top-20 right-0 w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-[#7C3AED]/5 rounded-full blur-3xl -z-10" />
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+          <div className="animate-rise max-w-[620px]">
             <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
               AI Chatbots · RAG-Powered
             </div>
@@ -364,7 +364,7 @@ export default function RagChatbotClient() {
             <p className="text-sm font-semibold text-slate-500">
               Live in 3 weeks · Every answer traceable to a source
             </p>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -514,7 +514,7 @@ export default function RagChatbotClient() {
           >
             {ACCURACY_STEPS.map((item, idx) => (
               <div key={item.title} className="flex flex-col sm:flex-row gap-4 sm:gap-8 p-6 sm:p-8">
-                <span className="text-4xl sm:text-5xl font-extrabold text-[#7C3AED]/25 tabular-nums shrink-0 sm:w-16">
+                <span className="text-4xl sm:text-5xl font-extrabold text-[#7C3AED]/70 tabular-nums shrink-0 sm:w-16">
                   {String(idx + 1).padStart(2, "0")}
                 </span>
                 <div>
@@ -643,7 +643,7 @@ export default function RagChatbotClient() {
                 <div className="pt-2 md:pt-3">
                   <div className="flex flex-wrap items-center gap-3 mb-2">
                     <h3 className="text-xl md:text-2xl font-bold text-slate-900">{item.title}</h3>
-                    <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-500 text-xs font-bold uppercase tracking-wide">
+                    <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide">
                       {item.duration}
                     </span>
                   </div>

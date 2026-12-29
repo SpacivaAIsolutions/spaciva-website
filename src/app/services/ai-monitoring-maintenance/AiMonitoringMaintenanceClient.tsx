@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
-import { motion } from "framer-motion";
+import Link from "@/components/SiteLink";
 import {
   ArrowRight,
   Calendar, TrendingDown, WifiOff, Eye,
@@ -175,7 +174,7 @@ const BREADCRUMB_SCHEMA = {
 function StatusPanel() {
   return (
     <div className="bg-white border border-slate-200 rounded-[2rem] shadow-lg p-5 sm:p-7">
-      <p className="text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-4">System status</p>
+      <p className="text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-4">System status</p>
       <ul className="flex flex-col gap-3">
         {STATUS_PANEL.map((s) => (
           <li key={s.name} className="flex items-center gap-3 py-2.5 border-b border-slate-100 last:border-0">
@@ -201,7 +200,7 @@ function StatusPanel() {
           </li>
         ))}
       </ul>
-      <p className="text-xs text-slate-400 mt-4">Illustrative example, not a live client dashboard.</p>
+      <p className="text-xs text-slate-500 mt-4">Illustrative example, not a live client dashboard.</p>
     </div>
   );
 }
@@ -307,7 +306,7 @@ export default function AiMonitoringMaintenanceClient() {
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 relative">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-[620px]">
+            <div className="animate-rise max-w-[620px]">
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-6">
                 Ongoing Maintenance &amp; AI Monitoring
               </div>
@@ -331,16 +330,13 @@ export default function AiMonitoringMaintenanceClient() {
               <p className="text-sm font-semibold text-slate-500">
                 From $249/month · Month-to-month, no lock-in · Documentation handed over whether you stay or go
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-full max-w-lg mx-auto lg:max-w-none"
+            <div
+              className="animate-rise w-full max-w-lg mx-auto lg:max-w-none"
             >
               <StatusPanel />
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -468,7 +464,7 @@ export default function AiMonitoringMaintenanceClient() {
                   <div className="flex flex-col">
                     {WITHOUT_PLAN.map((row, idx) => (
                       <div key={idx} className={cn("py-3", idx > 0 && "border-t border-slate-100")}>
-                        <span className="text-xs font-bold uppercase tracking-wide text-slate-400">{row.when}</span>
+                        <span className="text-xs font-bold uppercase tracking-wide text-slate-500">{row.when}</span>
                         <p className="text-slate-600 text-sm leading-relaxed mt-1">{row.what}</p>
                       </div>
                     ))}
@@ -484,7 +480,7 @@ export default function AiMonitoringMaintenanceClient() {
                   <div className="flex flex-col">
                     {ON_PLAN.map((row, idx) => (
                       <div key={idx} className={cn("py-3", idx > 0 && "border-t border-white/10")}>
-                        <span className="text-xs font-bold uppercase tracking-wide text-white/40">{row.when}</span>
+                        <span className="text-xs font-bold uppercase tracking-wide text-white/60">{row.when}</span>
                         <p className="text-white/70 text-sm leading-relaxed mt-1">{row.what}</p>
                       </div>
                     ))}
@@ -541,7 +537,7 @@ export default function AiMonitoringMaintenanceClient() {
                 {PLANS.map((plan, idx) => (
                   <div key={plan.label} className={cn("flex flex-col rounded-3xl p-6 md:p-7", idx === 1 ? "bg-[#0F172A] text-white shadow-2xl md:-translate-y-3" : "bg-white border border-slate-200")}>
                     <h3 className={cn("font-bold text-lg mb-2", idx === 1 ? "text-white" : "text-slate-900")}>{plan.label}</h3>
-                    <p className={cn("text-2xl font-extrabold mb-4", idx === 1 ? "text-[#C4B5FD]" : "text-[#7C3AED]")}>{plan.price}<span className="text-sm font-semibold opacity-60">/month</span></p>
+                    <p className={cn("text-2xl font-extrabold mb-4", idx === 1 ? "text-[#C4B5FD]" : "text-[#7C3AED]")}>{plan.price}<span className="text-sm font-semibold">/month</span></p>
                     <p className={cn("text-sm leading-relaxed mb-5", idx === 1 ? "text-white/70" : "text-slate-600")}>{plan.desc}</p>
                     <p className={cn("mt-auto pt-4 border-t text-xs font-semibold", idx === 1 ? "border-white/10 text-white/50" : "border-slate-200 text-slate-500")}>Best for: {plan.bestFor}</p>
                   </div>
