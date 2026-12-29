@@ -8,6 +8,7 @@ import {
   Lock, FolderGit2,
 } from "lucide-react";
 import Footer from "@/components/Footer";
+import { PlainTable } from "@/components/AiDevelopmentPage";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import CaseStudyCards from "@/components/CaseStudyCards";
 import SpecPanel from "@/components/SpecPanel";
@@ -87,6 +88,14 @@ const ENGAGEMENT_MODELS = [
 ];
 
 const FAQS = [
+  {
+    q: "Is bespoke CRM development the same as custom CRM development?",
+    a: "Yes. Bespoke is the more common word in the UK and custom in the US. Both mean a system built around your own process and owned by you, rather than a licence for a standard product.",
+  },
+  {
+    q: "Our team copies data between systems by hand. Do we need a new CRM?",
+    a: "Usually not. If your CRM fits how you work and only the updating is manual, connecting your tools is quicker and cheaper than replacing it. That's CRM automation, and we'd start there. A new CRM makes sense when the records themselves don't fit.",
+  },
   {
     q: "Should we build a custom CRM or use HubSpot or Salesforce?",
     a: "Use the platform unless your core object isn’t a contact or a deal, your process has real structural complexity, per-seat licensing has stopped scaling for you, or the CRM is part of what you sell. If none of those apply, configuring what you have will cost less and serve you better.",
@@ -229,11 +238,11 @@ export default function CrmDevelopmentClient() {
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6 text-white">
-                When your business doesn&apos;t fit the CRM, build the CRM around the business
+                Custom CRM development services, built around how you work
               </h1>
 
               <p className="text-lg md:text-xl text-white/70 mb-8 leading-relaxed">
-                Some companies run a process no off-the-shelf CRM was designed for. We build custom CRMs on your actual data model, your entities, your stages, your rules, integrated with the systems you already run, and handed over as code you own outright.
+                Some companies run a process no off-the-shelf CRM was designed for. We build bespoke CRMs on your actual data model, your entities, your stages, your rules, integrated with the systems you already run, and handed over as code you own outright.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 mb-6">
@@ -335,7 +344,22 @@ export default function CrmDevelopmentClient() {
               <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-4">
                 What We Build
               </div>
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-8 text-slate-900">The shape that doesn&apos;t fit a standard CRM</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What our CRM development services include</h2>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
+                A first release usually covers the parts below. We agree the exact list, and what&apos;s left out, before any code is written.
+              </p>
+              <PlainTable
+                head={["Part", "What you get"]}
+                rows={[
+                  ["Records and stages", "Your own customers, jobs, properties, or orders as the main record, with the stages you really use"],
+                  ["Roles and access", "Each person, team, or partner sees only what they should, with a log of changes"],
+                  ["Automatic updates", "Data passed between your tools by the system, so nobody copies it by hand"],
+                  ["Reports", "The figures your managers ask for, straight from live records"],
+                  ["Data migration", "Your old records cleaned, moved, and checked, with the history kept"],
+                  ["Handover", "Source code, documentation, and training by role"],
+                ]}
+              />
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mt-12 mb-8 text-slate-900">The shape that doesn&apos;t fit a standard CRM</h2>
 
               <div className="rounded-2xl border border-slate-100 bg-slate-50 p-6 md:p-8 mb-8">
                 <div className="flex items-center gap-3 mb-5">

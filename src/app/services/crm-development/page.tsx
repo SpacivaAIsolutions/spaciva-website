@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import CrmDevelopmentClient from "./CrmDevelopmentClient";
 
-const TITLE = "Custom CRM Development Services | Spaciva AI";
+const TITLE = "Custom CRM Development Services (Bespoke CRM) | Spaciva AI";
 const DESCRIPTION =
-  "A CRM built around how you sell, when the off-the-shelf ones don't fit. Fixed price, no per-seat fees, and you own the code.";
+  "Custom and bespoke CRM development for businesses off-the-shelf systems don't fit. Fixed price, no per-seat fees, your old data moved, and you own the code.";
 
 export const metadata: Metadata = {
   title: TITLE,
