@@ -51,6 +51,7 @@ const DATA: IndustryData = {
     { title: "Operations dashboards", desc: "Stock, purchasing, and production figures in one dashboard that refreshes itself.", href: "/services/custom-dashboards" },
     { title: "Demand forecasting", desc: "Reorder and demand forecasts tested against a simple baseline first, so you only pay for a model that beats it.", href: "/services/predictive-analytics" },
   ],
+  guide: { lead: "Supplier invoices still typed in line by line?", label: "See what it costs with the invoice automation calculator", href: "/guides/invoice-automation-calculator" },
   proof: {
     intro: "PartsFlow is the exact match: a spare-parts distributor's inventory platform with validated imports and a live QuickBooks sync.",
     studies: ["partsflow", "unified-accounting"],

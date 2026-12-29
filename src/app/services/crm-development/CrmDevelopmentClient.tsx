@@ -419,9 +419,12 @@ export default function CrmDevelopmentClient() {
                 <p className="text-slate-600 leading-relaxed"><span className="font-bold text-slate-900">Where the crossover lands</span> depends almost entirely on user count. At ten users, off-the-shelf wins decisively and you shouldn&apos;t be reading this page. At two hundred users on a mid-tier plan, the licence cost over five years is frequently several times a custom build. Somewhere between those, it flips.</p>
               </div>
 
-              <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-slate-800 leading-relaxed mb-10">
+              <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-slate-800 leading-relaxed mb-6">
                 Run your own version of this before you talk to anyone. Take your current per-user cost, multiply by your realistic headcount in three years, multiply by sixty months, and add your add-ons and implementation fees. That&apos;s the number to compare against. We&apos;ll do it with you on the call, but the arithmetic doesn&apos;t need us.
               </blockquote>
+              <p className="text-slate-600 leading-relaxed max-w-[720px] mb-10">
+                Want a page you can share with your team? <Link href="/guides/build-vs-license-crm" className="font-bold text-[#7C3AED] hover:underline">Our build vs license guide</Link> lists the numbers to collect and the four situations where building wins.
+              </p>
 
               <div className="border-t border-slate-100 pt-8">
                 <h3 className="font-bold text-slate-900 text-lg mb-3">The cost most people forget</h3>

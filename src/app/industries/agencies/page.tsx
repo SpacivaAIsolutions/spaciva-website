@@ -51,6 +51,7 @@ const DATA: IndustryData = {
     { title: "Branded client portals", desc: "One place for clients to see status, approve work, and download files, carrying your branding rather than a SaaS vendor's.", href: "/services/client-portals" },
     { title: "An assistant that knows your clients", desc: "An AI assistant in Slack or Teams that answers from your briefs, past work, and process docs, so juniors stop interrupting seniors.", href: "/services/ai-assistants" },
   ],
+  guide: { lead: "Not sure whether a process needs automation or an AI agent?", label: "Try the quick test in our guide", href: "/guides/automation-vs-ai-agent" },
   proof: {
     heading: "The closest work we've published",
     intro: "We haven't published an agency case study yet. These two projects are the same kind of work: pulling data out of several systems and making it reliable without manual entry.",

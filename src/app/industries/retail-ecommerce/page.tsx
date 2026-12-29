@@ -51,6 +51,7 @@ const DATA: IndustryData = {
     { title: "Supplier invoice processing", desc: "Supplier invoices and POs read, matched, and posted into your accounting system, with mismatches flagged for review.", href: "/services/document-invoice-processing" },
     { title: "Support inbox triage", desc: "Customer emails sorted by intent and routed, with replies drafted from order data for a person to approve.", href: "/services/email-inbox-automation" },
   ],
+  guide: { lead: "Is automating supplier invoices worth it at your volume?", label: "Check with the invoice automation calculator", href: "/guides/invoice-automation-calculator" },
   proof: {
     intro: "PartsFlow is the closest match: one distributor's 5,000+ SKU catalogue moved off spreadsheets onto validated imports and a live accounting sync.",
     studies: ["partsflow", "unified-accounting"],

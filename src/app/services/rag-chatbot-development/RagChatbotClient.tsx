@@ -598,7 +598,8 @@ export default function RagChatbotClient() {
           </div>
 
           <p className="mt-8 text-slate-600 leading-relaxed max-w-[680px]">
-            Fine-tuning on your own documents to &quot;teach it your business&quot; is the most common expensive mistake we see. It&apos;s slow, it goes stale the day your content changes, and it doesn&apos;t give you sources.
+            Fine-tuning on your own documents to &quot;teach it your business&quot; is the most common expensive mistake we see. It&apos;s slow, it goes stale the day your content changes, and it doesn&apos;t give you sources.{" "}
+            <Link href="/guides/rag-vs-fine-tuning-vs-prompting" className="font-bold text-[#7C3AED] hover:underline">Our guide to RAG, fine-tuning, and prompting</Link> puts the options in order of cost.
           </p>
 
           <p className="mt-4 text-slate-600 leading-relaxed max-w-[680px]">

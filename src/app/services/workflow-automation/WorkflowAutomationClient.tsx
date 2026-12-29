@@ -676,6 +676,9 @@ export default function WorkflowAutomationClient() {
                 <span className="font-bold text-slate-900">Honest answer:</span> we start most clients on automation. It&apos;s cheaper, it works immediately, and it usually reveals which one or two steps genuinely need an agent, a much better basis for that decision than guessing upfront.
               </p>
               <p className="text-slate-600 leading-relaxed max-w-[680px] mt-3">
+                Still deciding? <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">How to choose between automation and an AI agent</Link> has a short test and three worked examples.
+              </p>
+              <p className="text-slate-600 leading-relaxed max-w-[680px] mt-3">
                 Need it to answer questions instead of run a process? That&apos;s a{" "}
                 <Link href="/services/rag-chatbot-development" className="font-bold text-[#7C3AED] hover:underline">
                   RAG chatbot

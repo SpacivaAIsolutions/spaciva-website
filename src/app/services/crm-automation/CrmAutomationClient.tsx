@@ -682,7 +682,8 @@ export default function CrmAutomationClient() {
 
               <p className="text-slate-600 leading-relaxed max-w-[680px] mt-4">
                 And if the honest answer is that no CRM on the market fits how your business actually works, that&apos;s a different page entirely:{" "}
-                <Link href="/services/crm-development" className="font-bold text-[#7C3AED] hover:underline">CRM development</Link>. This page is for &quot;why doesn&apos;t our CRM work properly&quot;. That one is for &quot;should we build our own&quot;, and it&apos;s a much bigger commitment.
+                <Link href="/services/crm-development" className="font-bold text-[#7C3AED] hover:underline">CRM development</Link>. This page is for &quot;why doesn&apos;t our CRM work properly&quot;. That one is for &quot;should we build our own&quot;, and it&apos;s a much bigger commitment.{" "}
+                Before you decide, <Link href="/guides/build-vs-license-crm" className="font-bold text-[#7C3AED] hover:underline">compare five years of licences with a build</Link>.
               </p>
             </section>
 

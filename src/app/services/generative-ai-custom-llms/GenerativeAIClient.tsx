@@ -418,6 +418,10 @@ export default function GenerativeAIClient() {
               <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-lg font-bold text-slate-900 leading-snug">
                 Our default position: prompting and retrieval solve the large majority of business problems. We&apos;ll propose fine-tuning when there&apos;s a specific reason, and we&apos;ll tell you what that reason is.
               </blockquote>
+
+              <p className="mt-6 text-slate-600 leading-relaxed">
+                Want to go through this with your team? <Link href="/guides/rag-vs-fine-tuning-vs-prompting" className="font-bold text-[#7C3AED] hover:underline">Our RAG, fine-tuning, and prompting guide</Link> takes each approach in turn and ends with a quick way to decide.
+              </p>
             </section>
 
             {/* What we work with — tabbed stack breakdown, all panels in the DOM on load */}

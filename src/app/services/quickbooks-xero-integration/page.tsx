@@ -175,7 +175,9 @@ export default function QuickBooksXeroIntegrationPage() {
           <p className="mt-8 text-slate-600 max-w-3xl leading-relaxed">
             If your system has an API, we can usually connect it. If it doesn&apos;t, we&apos;ll say so before you commit and suggest a
             file import instead. For supplier PDFs, start with{" "}
-            <Link href="/services/document-invoice-processing" className={INLINE_LINK}>document and invoice processing</Link>. For
+            <Link href="/services/document-invoice-processing" className={INLINE_LINK}>document and invoice processing</Link>, or
+            check whether it would pay off with the{" "}
+            <Link href="/guides/invoice-automation-calculator" className={INLINE_LINK}>invoice automation calculator</Link>. For
             NetSuite, Business Central, or custom modules, see{" "}
             <Link href="/services/erp-systems" className={INLINE_LINK}>ERP systems</Link>.
           </p>

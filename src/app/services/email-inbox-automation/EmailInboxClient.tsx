@@ -639,6 +639,11 @@ export default function EmailInboxClient() {
                 <span className="font-bold text-slate-900">Honest answer:</span> for a lot of teams, the inbox is a symptom. The mail piles up because the process behind it is manual. We&apos;ll say so on the call if that&apos;s what we see, automating the queue for a process that shouldn&apos;t exist just makes it tidier.
               </p>
 
+              <p className="text-slate-600 leading-relaxed max-w-[680px] mb-8">
+                Not sure whether your inbox needs fixed rules or an agent?{" "}
+                <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">Our guide to choosing between them</Link> uses a messy support inbox as one of its examples.
+              </p>
+
               <p className="text-slate-600 leading-relaxed max-w-[680px] border-t border-[#E2E8F0] pt-8">
                 <Link href="/services/workflow-automation" className="font-bold text-[#7C3AED] hover:underline">Workflow automation</Link>{" "}
                 moves data between tools once the steps are known.{" "}

@@ -690,6 +690,11 @@ export default function AIAssistantsClient() {
             <span className="font-bold text-slate-900">Honest answer:</span> we start most clients on an assistant. It&apos;s cheaper, it&apos;s safe by construction because a person approves everything, and after a month of use you can see exactly which requests are so repetitive and so low-judgement that they should become an agent. That&apos;s a far better basis for the decision than guessing upfront, and it&apos;s why the assistant usually pays for the agent.
           </blockquote>
 
+          <p className="mt-6 text-slate-600 leading-relaxed max-w-3xl">
+            Some of those requests will turn out to follow fixed rules, and those don&apos;t need an agent at all.{" "}
+            <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">See how to tell automation work from agent work</Link>.
+          </p>
+
           <p className="mt-6 text-slate-500 text-sm">
             All three run on the same underlying layer, model selection, retrieval, evaluation, guardrails.{" "}
             <Link href="/services/generative-ai-custom-llms" className="font-bold text-[#7C3AED] hover:underline">

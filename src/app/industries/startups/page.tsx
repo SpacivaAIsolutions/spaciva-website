@@ -53,6 +53,7 @@ const DATA: IndustryData = {
     { title: "Cloud and deploy pipelines", desc: "Infrastructure, CI/CD, and monitoring set up so releases are boring and outages don't reach customers first.", href: "/services/cloud-devops" },
     { title: "After launch", desc: "A monthly plan with a named engineer for fixes, updates, and small features while you find product-market fit.", href: "/services/ai-monitoring-maintenance" },
   ],
+  guide: { lead: "Adding AI to your product?", label: "Read how to choose between RAG, fine-tuning, and prompting", href: "/guides/rag-vs-fine-tuning-vs-prompting" },
   proof: {
     intro: "Two production platforms we designed and built end to end, with the numbers our clients measured.",
     studies: ["unified-accounting", "partsflow"],
