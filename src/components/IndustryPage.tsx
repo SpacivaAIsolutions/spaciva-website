@@ -19,6 +19,8 @@ export type IndustryData = {
   offersIntro?: string;
   // Every offer maps to a live service page; the template links each one.
   offers: { title: string; desc: string; href: string }[];
+  // Optional: the one guide that answers this reader's next question.
+  guide?: { lead: string; label: string; href: string };
   proof: { heading?: string; intro: string; studies: CaseStudySlug[] };
   faqs: { q: string; a: string }[];
   ctaHeading: string;
@@ -128,6 +130,12 @@ export default function IndustryPage({ data }: { data: IndustryData }) {
               </Link>
             ))}
           </div>
+          {data.guide && (
+            <p className="mt-8 text-slate-600">
+              {data.guide.lead}{" "}
+              <Link href={data.guide.href} className="font-bold text-[#7C3AED] hover:underline">{data.guide.label}</Link>.
+            </p>
+          )}
         </div>
       </section>
 

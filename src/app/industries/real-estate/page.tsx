@@ -50,6 +50,7 @@ const DATA: IndustryData = {
     { title: "Owner and tenant portals", desc: "One place for owners and tenants to upload documents, see status, and get updates instead of emailing your team.", href: "/services/client-portals" },
     { title: "Document processing", desc: "Leases, ID documents, and invoices read and posted into your systems, with anything uncertain sent for review.", href: "/services/document-invoice-processing" },
   ],
+  guide: { lead: "Wondering whether to license a CRM or build one around your properties?", label: "Compare the two over five years", href: "/guides/build-vs-license-crm" },
   proof: {
     heading: "The closest work we've published",
     intro: "We haven't published a real-estate case study yet. These two projects are the same kind of work: getting data out of several systems and into one reliable place without manual entry.",

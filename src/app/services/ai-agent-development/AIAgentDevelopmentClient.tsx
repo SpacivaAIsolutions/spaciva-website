@@ -436,6 +436,9 @@ export default function AIAgentDevelopmentClient() {
             </Link>{" "}
             is cheaper and faster to build, and it&apos;s where we start most clients.
           </p>
+          <p className="mt-3 text-slate-600">
+            Not sure which you need? <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">Our guide has a quick test</Link>: try writing the rules down.
+          </p>
         </div>
       </section>
 
