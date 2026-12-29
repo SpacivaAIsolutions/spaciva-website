@@ -11,6 +11,7 @@ import {
   MessageCircle, Send, ListTodo, FileText, Grid3x3, Shuffle, GitBranch, Code2,
 } from "lucide-react";
 import Footer from "@/components/Footer";
+import { PlainTable } from "@/components/AiDevelopmentPage";
 import TrustStrip from "@/components/TrustStrip";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 
@@ -18,7 +19,7 @@ function cn(...c: (string | undefined | false)[]) {
   return c.filter(Boolean).join(" ");
 }
 
-const LAST_REVIEWED = "24 August 2026";
+const LAST_REVIEWED = "29 December 2026";
 
 const WHAT_WE_BUILD = [
   { title: "Order and delivery updates", desc: "Confirmations, dispatch notices, and tracking sent automatically from your store, with the customer able to reply in the same thread and reach a person if something's wrong.", icon: Truck },
@@ -35,23 +36,23 @@ const RULES = [
   { title: "Opt-in is mandatory", desc: "You need documented consent before messaging someone. It can be collected at checkout, on a form, via a QR code, or through a Click-to-WhatsApp ad, but it has to exist and it has to be recorded. We build the capture and the audit trail as part of the project, not as an afterthought." },
   { title: "The 24-hour customer service window", desc: "When a customer messages you, a 24-hour window opens in which you can reply freely. Outside it, you can only reach them with a pre-approved template. This single rule shapes the entire design of a WhatsApp automation, and any vendor who hasn't mentioned it hasn't designed one." },
   { title: "Templates need approval, and category matters", desc: "Outbound messages use templates that Meta reviews. They fall into marketing, utility, and authentication categories, and the category drives both what's permitted and what it costs. Getting an order update classified as marketing rather than utility is an expensive mistake, repeated at volume." },
-  { title: "Quality rating and messaging limits", desc: "Meta scores your number on how recipients react. Blocks and spam reports push the rating down, which caps how many people you can message per day. A campaign that annoys people doesn't just underperform, it reduces what you're allowed to do next month." },
-  { title: "Business verification and display name", desc: "Sending at scale requires a verified Meta Business account, and your display name has to meet Meta's rules. The green verified badge is separate again, discretionary, and not something any vendor can promise you." },
-  { title: "One number, one platform", desc: "A number connected to the Business API can't also be used in the consumer WhatsApp Business app. Deciding which number to migrate, and what happens to the history on it, is a decision to make deliberately, before anyone starts building." },
+  { title: "Quality rating and messaging limits", desc: "Meta sets one messaging limit across all your business numbers, and raises it partly on message quality. Each template is rated too, and one that people block, report, or ignore can be paused or disabled. A campaign that annoys people doesn't just underperform, it holds back what you can send later." },
+  { title: "Business verification and display name", desc: "Sending at scale requires a verified Meta Business account, and your display name has to meet Meta's rules. The verified badge, now a blue checkmark, is separate again, discretionary, and not something any vendor can promise you." },
+  { title: "Your number, in one place or two", desc: "Many businesses can now keep the WhatsApp Business app and connect the same number to the Business API. Some app features change when you do, broadcast lists among them. Whether to share a number, move it, or start a new one is a decision to make deliberately, before anyone starts building." },
 ];
 
 const COST_CATEGORIES = [
   { title: "Marketing", desc: "Promotions, broadcasts, cart recovery, win-backs. The most expensive category by a wide margin, and deliberately so. No volume discounts at any scale." },
   { title: "Utility", desc: "Order updates, shipping alerts, appointment reminders, payment confirmations. Far cheaper, with volume tiers that reduce the rate as you grow." },
   { title: "Authentication", desc: "One-time passcodes and verification. Tightly formatted, cheap, and rule-bound." },
-  { title: "Service", desc: "Your free-form replies inside the 24-hour window. Free until 30 September 2026, billed per message since 1 October 2026." },
+  { title: "Service", desc: "Your free-form replies inside the 24-hour window. Since 1 October 2026, each business number gets 1,000 free a month and pays per message after that." },
 ];
 
 const COST_LEVERS = [
   { title: "Get the category right", desc: "Order and shipping updates belong in utility, not marketing. Misclassification is the most common and most expensive error we see." },
-  { title: "Design for fewer, better messages", desc: "One complete reply instead of three fragments. Since October 2026, message count is the bill." },
-  { title: "Use inbound entry points", desc: "Conversations started from a Click-to-WhatsApp ad or a Page CTA button open a 72-hour entry-point window with free delivery, which survived the October 2026 change." },
-  { title: "Don't broadcast to people who won't engage", desc: "Blocks and spam reports cost you rate limits as well as goodwill, and you still pay for a delivered message someone reports." },
+  { title: "Design for fewer, better messages", desc: "One complete reply instead of three fragments. Once you're past the free 1,000 a month, message count is the bill." },
+  { title: "Use inbound entry points", desc: "When someone messages you from a Click-to-WhatsApp ad on their phone and you reply within 24 hours, Meta opens a free window of up to 7 days. Its message fees don't apply in that time, though the ad still costs money." },
+  { title: "Don't broadcast to people who won't engage", desc: "Blocks and spam reports can get a template paused, and you still pay for a delivered message someone reports." },
 ];
 
 const PROCESS = [
@@ -59,7 +60,7 @@ const PROCESS = [
   { step: "02", title: "Account, number, and verification", duration: "Depends on Meta", desc: "Business verification, choosing and migrating the number, and BSP setup. We handle the submissions; the review timeline belongs to Meta and we won't pretend otherwise." },
   { step: "03", title: "Templates and opt-in", duration: "3–4 days", desc: "Templates written, categorised correctly, and submitted for approval. Opt-in capture built into your checkout, forms, or ads, with the consent record stored properly." },
   { step: "04", title: "Build and integrate", duration: "1–2 weeks", desc: "The conversation flows, the routing logic, the escalation rules, and the connections to your store, CRM, and helpdesk. Tested against real scenarios in a sandbox before a customer ever sees it." },
-  { step: "05", title: "Launch on a limited audience", duration: "3–5 days", desc: "Live to a small segment first, watching quality rating, delivery, and how people actually reply. Problems at 200 recipients are cheap. The same problems at 20,000 cost you your messaging limits." },
+  { step: "05", title: "Launch on a limited audience", duration: "3–5 days", desc: "Live to a small segment first, watching quality rating, delivery, and how people actually reply. Problems at 200 recipients are cheap. The same problems at 20,000 can get your templates paused." },
   { step: "06", title: "Monitor, tune, and re-cost", duration: "Ongoing", desc: "Delivery and read rates, quality rating, escalation rates, and spend per category tracked monthly. Templates revised as they underperform, and the cost model revisited when Meta changes its rates, which it does roughly quarterly." },
 ];
 
@@ -123,19 +124,27 @@ const TOOL_GROUPS = [
 
 const WHERE_WRONG = [
   { title: "Building on an unofficial library", desc: "It's cheaper, it works, and then the number is banned with no appeal. Every contact who saved that number now has a dead line to your business. The saving is real until the day it isn't." },
-  { title: "Treating it as a broadcast channel", desc: "WhatsApp reaches people in a way email doesn't, which is exactly why misusing it is punished. Blocks and spam reports lower your quality rating and cut your daily messaging limit. The channel gets less useful the more you abuse it." },
+  { title: "Treating it as a broadcast channel", desc: "WhatsApp reaches people in a way email doesn't, which is exactly why misusing it is punished. Blocks and spam reports lower your template quality, and Meta can pause or disable the template. The channel gets less useful the more you abuse it." },
   { title: "Automating the conversations that need a person", desc: "A polished automated reply to an angry customer is worse than a slow human one. We'll tell you which categories to leave alone, and we'd rather leave them alone than automate them badly." },
-  { title: "Costing the build and not the run", desc: "A project quoted without a per-message model is a project whose real cost you'll discover in month three. This was survivable when service replies were free. Since October 2026 it isn't." },
+  { title: "Costing the build and not the run", desc: "A project quoted without a per-message model is a project whose real cost you'll discover in month three. That mattered less when every reply was free. Since October 2026, busy support numbers pay for theirs." },
 ];
 
 const FAQS = [
   {
+    q: "Can one inbox filter spam, answer simple questions, and send the rest to the right team?",
+    a: "Yes, and it's one of the most useful things to build. Messages arrive in one shared inbox. Spam is filtered out, simple questions are answered from your own data, and everything else goes to the right person or department with the conversation attached. You decide which topics always go straight to a person.",
+  },
+  {
+    q: "Do we need an agency, or is a WhatsApp automation platform enough?",
+    a: "A platform is enough if you need a shared inbox, broadcasts, and simple menus, and someone on your team can run it. You need an agency when replies depend on live data in your store, CRM, or booking system, or when a wrong answer would be costly. If a platform covers you, we'll say so on the call.",
+  },
+  {
     q: "Didn't Meta ban AI chatbots on WhatsApp?",
-    a: "Meta banned general-purpose AI assistants from the Business API with effect from 15 January 2026, that's why ChatGPT and Copilot left the platform. Business automation for support, orders, bookings, and notifications remains explicitly permitted. Everything we build falls into the permitted category.",
+    a: "Meta banned general-purpose AI assistants from the Business API with effect from 15 January 2026, that's why ChatGPT and Copilot left the platform. The EU has since challenged that ban, so the position for those assistants varies by region. Business automation for support, orders, bookings, and notifications remains explicitly permitted. Everything we build falls into the permitted category.",
   },
   {
     q: "What changed on 1 October 2026?",
-    a: "Service messages, your free-form replies inside the 24-hour customer service window, became chargeable per message, at the same rate as a utility template in that customer's country. Utility templates sent inside the window became chargeable too. If your WhatsApp volume is mostly inbound support, your running costs changed, and any build should be modelled on the new rates.",
+    a: "Meta started charging for service messages, your free-form replies inside the 24-hour customer service window. Each business number gets 1,000 free a month, and pays per message after that. Utility templates sent inside the window became chargeable too. If you handle a lot of inbound support, your running costs changed, and any build should be modelled on the new rates.",
   },
   {
     q: "What does WhatsApp automation cost to run?",
@@ -155,11 +164,11 @@ const FAQS = [
   },
   {
     q: "Do we have to give up our current WhatsApp number?",
-    a: "A number on the Business API can't also run in the consumer WhatsApp Business app. Migrating an existing number is possible and often right, but it's a decision to make deliberately, we'll walk through the trade-off before anything is submitted.",
+    a: "Often not. Meta now lets many businesses keep the WhatsApp Business app and use the same number with the Business API. Some app features change, such as broadcast lists. We'll check whether your number qualifies and walk through the trade-off before anything is submitted.",
   },
   {
-    q: "Can you get us the green verified badge?",
-    a: "We'll prepare and submit the application, but the badge is at Meta's discretion and no vendor can promise it. Anyone who does is telling you something they can't deliver.",
+    q: "Can you get us the verified badge?",
+    a: "We'll prepare and submit the application. The badge is now a blue checkmark, and it is at Meta's discretion and no vendor can promise it. Anyone who does is telling you something they can't deliver.",
   },
   {
     q: "Which BSP should we use?",
@@ -274,11 +283,11 @@ export default function WhatsAppAutomationClient() {
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6 text-slate-900">
-                Your customers are already on WhatsApp. Your systems aren&apos;t.
+                WhatsApp automation agency for support, orders, and leads
               </h1>
 
               <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
-                We build WhatsApp automation on the official Business API: order updates, support replies, lead capture, appointment reminders, connected to your store, your CRM, and your helpdesk. Compliant with Meta&apos;s rules, costed before you commit, and monitored after launch.
+                Your customers are already on WhatsApp. Your systems aren&apos;t. We build WhatsApp automation on the official Business API: order updates, support replies, lead capture, appointment reminders, connected to your store, your CRM, and your helpdesk. Compliant with Meta&apos;s rules, costed before you commit, and monitored after launch.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 mb-6">
@@ -366,7 +375,7 @@ export default function WhatsAppAutomationClient() {
           <div className="grid md:grid-cols-2 gap-5 mb-10">
             <div className="bg-white/5 border border-white/10 rounded-2xl p-6">
               <h3 className="font-bold text-white mb-2">What is no longer allowed</h3>
-              <p className="text-white/60 text-sm leading-relaxed">An open-domain chatbot that answers arbitrary questions, writes content, or acts as a general conversation companion, where that assistant is the product being delivered over WhatsApp. If someone offers you &quot;ChatGPT on WhatsApp&quot; as a service in 2026, they&apos;re selling you something Meta removed.</p>
+              <p className="text-white/60 text-sm leading-relaxed">An open-domain chatbot that answers arbitrary questions, writes content, or acts as a general conversation companion, where that assistant is the product being delivered over WhatsApp. If someone offers you &quot;ChatGPT on WhatsApp&quot; as a service, ask how they comply. In June 2026 the European Commission ordered Meta to let rival assistants back in, so the rules now differ by region.</p>
             </div>
             <div className="bg-[#7C3AED]/10 border border-[#7C3AED]/30 rounded-2xl p-6">
               <h3 className="font-bold text-white mb-2">What is explicitly allowed</h3>
@@ -436,6 +445,35 @@ export default function WhatsAppAutomationClient() {
         </div>
       </section>
 
+      {/* Customer service, then agency or platform: the two searches this page is shown for most */}
+      <section className="py-16 md:py-24 bg-slate-50 border-y border-[#E2E8F0]">
+        <div className="max-w-4xl mx-auto px-5 lg:px-10">
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">How WhatsApp customer service automation works</h2>
+          <p className="text-lg text-slate-600 leading-relaxed mb-6">Every message lands in one shared inbox and takes one of three routes.</p>
+          <ul className="space-y-3 text-slate-600 leading-relaxed mb-12 list-disc pl-5">
+            <li><strong className="text-slate-900">Answered straight away:</strong> order status, opening hours, and booking changes, using live data from your own systems.</li>
+            <li><strong className="text-slate-900">Sent to the right person:</strong> complaints, refunds, and anything unusual, with the conversation and customer record attached.</li>
+            <li><strong className="text-slate-900">Filtered out:</strong> spam and wrong numbers, kept in a list you can check.</li>
+          </ul>
+
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Agency or WhatsApp automation platform?</h2>
+          <p className="text-lg text-slate-600 leading-relaxed mb-8">Plenty of businesses only need a platform. Here&apos;s how to tell.</p>
+          <PlainTable
+            head={["What you need", "Usually enough"]}
+            rows={[
+              ["A shared inbox, saved replies, and simple menus", "A platform, set up by your own team"],
+              ["Opted-in broadcasts from approved templates", "A platform"],
+              ["Replies that use live orders, bookings, or CRM records", "An agency, or your own developer"],
+              ["Messages routed by topic, customer, or urgency across teams", "An agency, often on top of a platform"],
+              ["Answers where a mistake would cost you a customer", "An agency, with testing and a clear handover to people"],
+            ]}
+          />
+          <p className="text-slate-600 leading-relaxed">
+            We can build on a platform you already pay for rather than replacing it. If most of your messages arrive by email instead, start with <Link key="l" href="/services/email-inbox-automation" className="font-bold text-[#7C3AED] hover:underline">email and inbox automation</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* What it costs to run — the second heavy section */}
       <section id="cost-to-run" className="py-16 md:py-28 bg-white scroll-mt-24">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
@@ -443,7 +481,7 @@ export default function WhatsAppAutomationClient() {
             <LastReviewed />
           </div>
           <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4 text-slate-900 text-center">
-            Meta charges you separately, and since 1 October 2026 that includes every reply
+            Meta charges you separately, and busy numbers now pay for replies too
           </h2>
           <p className="text-lg text-slate-600 text-center mb-12 max-w-2xl mx-auto">
             Two bills run alongside each other: what Meta charges to deliver messages, and what we charge to build and run the automation. Most vendors quote the second and stay quiet about the first, which is how a project comes in on budget and then costs three times what anyone expected to operate.
@@ -469,7 +507,7 @@ export default function WhatsAppAutomationClient() {
           <div
             className="bg-[#F5F3FF] border-2 border-[#7C3AED]/20 rounded-3xl p-6 md:p-8 mb-12"
             role="img"
-            aria-label="Diagram of the 24-hour customer service window: when a customer messages you, a 24-hour window opens during which free-form replies are sent. Until 30 September 2026 those replies were free for the full window. Since 1 October 2026, replies sent inside this window are billed per message."
+            aria-label="Diagram of the 24-hour customer service window: when a customer messages you, a 24-hour window opens during which free-form replies are sent. Until 30 September 2026 all of those replies were free. Since 1 October 2026, each business number gets 1,000 free replies a month and is billed per message after that."
           >
             <div className="flex items-center gap-2 mb-4">
               <Clock3 className="w-4 h-4 text-[#7C3AED]" />
@@ -485,28 +523,28 @@ export default function WhatsAppAutomationClient() {
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="bg-white rounded-xl p-4 border border-[#E2E8F0]">
                 <p className="text-xs font-bold uppercase tracking-wide text-slate-500 mb-1">Until 30 September 2026</p>
-                <p className="font-bold text-slate-900 text-sm">Free-form replies inside the window were free.</p>
+                <p className="font-bold text-slate-900 text-sm">All free-form replies inside the window were free.</p>
               </div>
               <div className="bg-white rounded-xl p-4 border-2 border-amber-300">
                 <p className="text-xs font-bold uppercase tracking-wide text-amber-700 mb-1">Since 1 October 2026</p>
-                <p className="font-bold text-slate-900 text-sm">Every reply inside the window is billed per message, at the utility-template rate for that country.</p>
+                <p className="font-bold text-slate-900 text-sm">The first 1,000 replies a month are free for each business number. After that, every reply is billed.</p>
               </div>
             </div>
           </div>
 
           <h3 className="font-bold text-slate-900 text-lg mb-2">What changed on 1 October 2026</h3>
           <div className="text-slate-600 leading-relaxed space-y-4 mb-8">
-            <p>Meta announced on 1 July 2026 that service messages would become billable from 1 October 2026. Since then, every free-form reply your business sends inside the 24-hour window, whether typed by a person or generated by a third-party automation, is charged at the same per-message rate as a utility template in that customer&apos;s country. There&apos;s no volume discount. Utility templates sent inside the window are chargeable too. The country rates are on Meta&apos;s pricing page.</p>
+            <p>Meta started charging for service messages, the free-form replies your business sends inside the 24-hour window. It doesn&apos;t matter whether a person typed the reply or an automation did. Each business number gets 1,000 free a month, unused ones don&apos;t roll over, and after that you pay per message at the rate for that customer&apos;s country. There&apos;s no volume discount on replies. Utility templates sent inside the window are chargeable too. The country rates are on Meta&apos;s pricing page.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-5 mb-12">
             <div className="bg-slate-50 rounded-2xl p-5 border border-[#E2E8F0]">
               <h4 className="font-bold text-slate-900 mb-1.5">Support-heavy businesses are hit hardest</h4>
-              <p className="text-slate-600 text-sm leading-relaxed">If your WhatsApp volume is mostly inbound questions rather than outbound campaigns, almost all of it was free from November 2024 until October 2026. Now almost none of it is. Clinics, property managers, and delivery businesses should model it before building anything.</p>
+              <p className="text-slate-600 text-sm leading-relaxed">If your WhatsApp volume is mostly inbound questions rather than outbound campaigns, it was free from November 2024 until October 2026. Now only the first 1,000 replies a month are. A small business may never pass that. Busy clinics, property managers, and delivery businesses should model it before building anything.</p>
             </div>
             <div className="bg-slate-50 rounded-2xl p-5 border border-[#E2E8F0]">
               <h4 className="font-bold text-slate-900 mb-1.5">Reply count is now a cost, not just a habit</h4>
-              <p className="text-slate-600 text-sm leading-relaxed">Splitting an answer across four short messages used to be free and friendly. Now it costs four times what one message costs. Automation design changes accordingly.</p>
+              <p className="text-slate-600 text-sm leading-relaxed">Splitting an answer across four short messages used to be free and friendly. Past the free 1,000, it costs four times what one message costs. Automation design changes accordingly.</p>
             </div>
           </div>
 

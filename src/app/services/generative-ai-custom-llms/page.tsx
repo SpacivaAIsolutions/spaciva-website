@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import GenerativeAIClient from "./GenerativeAIClient";
 
-const TITLE = "Custom LLM Development & Generative AI Engineering | Spaciva AI";
+const TITLE = "Custom Generative AI & LLM Development Services | Spaciva AI";
 const DESCRIPTION =
-  "Model selection, retrieval, fine-tuning, evaluation, and self-hosted deployment — the engineering layer under your AI systems. Fixed scope, full ownership.";
+  "Custom generative AI built on your own data: model choice, retrieval, fine-tuning, testing, private hosting. Fixed price in writing, and you own the code.";
 
 export const metadata: Metadata = {
   title: TITLE,

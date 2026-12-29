@@ -10,6 +10,7 @@ import {
   Lock, TrendingDown, Anchor,
 } from "lucide-react";
 import Footer from "@/components/Footer";
+import { PlainTable } from "@/components/AiDevelopmentPage";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import SpecPanel from "@/components/SpecPanel";
 
@@ -129,6 +130,14 @@ const SPOKES = [
 ];
 
 const FAQS = [
+  {
+    q: "What is included in custom LLM development services?",
+    a: "Choosing and comparing models, connecting them to your data, writing and testing prompts, fine-tuning where it earns its cost, building the integrations, and hosting the result. We agree which of those you need first, then put the scope, the fixed price, and the delivery date in writing.",
+  },
+  {
+    q: "Do you train a new model from scratch?",
+    a: "Almost never, and you should be wary of anyone who suggests it for a business application. Starting from an existing model and adapting it to your data and task is faster, cheaper, and easier to keep up to date.",
+  },
   {
     q: "Should we fine-tune a model?",
     a: "Probably not yet. Fine-tuning changes behaviour and form, not knowledge, if the model needs to know your information, that’s retrieval. The strongest real case for fine-tuning is moving a task you’ve already proven onto a smaller, cheaper model at volume. We’ll tell you if you’re in that position.",
@@ -304,11 +313,11 @@ export default function GenerativeAIClient() {
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6 text-white">
-                The engineering layer under your AI
+                Custom generative AI and LLM development services
               </h1>
 
               <p className="text-lg md:text-xl text-white/70 mb-8 leading-relaxed">
-                Model selection, retrieval, fine-tuning, evaluation, guardrails, and deployment, including self-hosted, where your data can&apos;t leave your environment. This is the part that decides whether an AI system holds up in production or quietly degrades after launch.
+                We build the engineering layer under your AI: model selection, retrieval, fine-tuning, evaluation, guardrails, and deployment, including self-hosted, where your data can&apos;t leave your environment. This is the part that decides whether an AI system holds up in production or quietly degrades after launch.
               </p>
               <p className="text-base text-white/60 mb-8 leading-relaxed">
                 This page is for teams that already have a product, a dataset, or an AI system that needs engineering underneath it. If you want a specific job done, start with our <Link href="/services/ai-development" className="font-bold text-[#C4B5FD] hover:text-white transition-colors">AI development overview</Link>,{" "}
@@ -380,8 +389,31 @@ export default function GenerativeAIClient() {
           <div className="flex flex-col gap-16 md:gap-24 min-w-0">
             {/* Decision framework — the signature section, most linkable content on the page.
                 Real HTML table, plain text, no accordion. */}
+            {/* Plain answer to "what is custom generative AI?", the search this page is shown for most */}
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What custom generative AI means in practice</h2>
+              <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
+                Custom generative AI is a system that writes, answers, or summarises using your own information, rules, and tone, and works inside the software you already use. It rarely means training a new model. Most of the custom work goes into connecting an existing model to your data, testing it on real cases, and controlling what it&apos;s allowed to do.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">Here&apos;s what a project can include. Few need every row.</p>
+              <PlainTable
+                head={["Part of the work", "What you get"]}
+                rows={[
+                  ["Model choice", "Several models compared on your own examples for quality, speed, and running cost"],
+                  ["Your data", "Search across your documents and records, with sources shown and access permissions respected"],
+                  ["Tone and format", "Prompts, templates, and, where it's worth it, a model fine-tuned for one specific task"],
+                  ["Connections", "The AI working inside your product, CRM, help desk, or internal tools"],
+                  ["Testing", "A set of real cases with agreed answers, run again before every change"],
+                  ["Hosting", "A provider's API with training switched off, or a model running in your own cloud or building"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed max-w-[720px]">
+                Comparing companies first? <Link href="/guides/choosing-ai-development-company" className="font-bold text-[#7C3AED] hover:underline">Our guide to choosing an AI development company</Link> lists the questions to ask any of us.
+              </p>
+            </section>
+
             <section id="decision-framework" className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">RAG vs fine-tuning vs prompting, which one does your problem need?</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Do you need a custom model at all?</h2>
               <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
                 Almost every &quot;should we build a custom LLM?&quot; conversation is really this question, and it gets answered badly because most people answering it sell one specific option. There are five approaches. They&apos;re ordered by cost and complexity, and <span className="font-bold text-slate-900">the right answer is nearly always the first one that works.</span>
               </p>
@@ -497,7 +529,7 @@ export default function GenerativeAIClient() {
               <p className="text-sm text-slate-500 italic mb-8 max-w-[720px]">This is a summary of the engineering implications, not legal advice, take your own.</p>
 
               <div className="text-slate-600 leading-relaxed space-y-5 mb-8 max-w-[720px]">
-                <p>If you serve UK or EU customers, this is live now rather than upcoming.</p>
+                <p>If you serve customers in the EU, this is live now rather than upcoming. It can apply to UK and US businesses too, when their system or its output is used in the EU.</p>
                 <p><span className="font-bold text-slate-900">Already in force.</span> Prohibited practices have applied since February 2025. Obligations on general-purpose AI model providers have applied since August 2025. The Act&apos;s general application, and the Article 50 transparency duties, took effect on <span className="font-bold text-slate-900">2 August 2026</span>. Article 50 is the one that catches ordinary business systems: it covers disclosure when a person is interacting with an AI, and the marking of synthetic content.</p>
                 <p><span className="font-bold text-slate-900">Deferred, not cancelled.</span> The Digital Omnibus on AI, adopted as Regulation (EU) 2026/1744 and in force from 27 July 2026, pushed the high-risk obligations back: stand-alone high-risk systems under Annex III to <span className="font-bold text-slate-900">2 December 2027</span>, and high-risk AI embedded in already-regulated products under Annex I to <span className="font-bold text-slate-900">2 August 2028</span>. These are fixed dates, not conditional ones.</p>
                 <p><span className="font-bold text-slate-900">The trap in that deferral.</span> High-risk documentation describes design decisions being made now. Reconstructing it in 2027 from a system already in production costs several times more than recording it as you build. If there&apos;s any prospect your system lands in a high-risk category, the cheap moment to start documenting is the moment you start building.</p>
