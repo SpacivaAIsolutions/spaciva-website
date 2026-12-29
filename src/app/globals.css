@@ -173,6 +173,23 @@
   }
 }
 
+/* Long pages: the browser skips laying out sections until they are near the screen, so the
+   opening text appears sooner. The heights are estimates, used only until a section is drawn.
+   A link to a section (/#industries) turns this off, so the jump lands on real heights. */
+.defer-offscreen:not(:has(> :target)) > section:not(:first-child),
+.defer-offscreen > footer {
+  content-visibility: auto;
+  contain-intrinsic-height: auto 1000px;
+}
+
+@media (min-width: 768px) {
+
+  .defer-offscreen:not(:has(> :target)) > section:not(:first-child),
+  .defer-offscreen > footer {
+    contain-intrinsic-height: auto 700px;
+  }
+}
+
 /* Typography specifics for Dstudio style */
 .tracking-tightest {
   letter-spacing: -0.04em;
