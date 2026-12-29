@@ -31,7 +31,7 @@ const STEPS = [
   { title: "30-minute call", desc: "We look at the workflow, tell you honestly whether it's worth automating, and what it would take." },
   { title: "Fixed scope and price", desc: "A written scope with a fixed price and timeline. NDA before discovery if you need one." },
   { title: "Build in short loops", desc: "Most automations go live in 2 to 3 weeks; custom applications take 6 to 12. A written update every Friday." },
-  { title: "Monitored monthly", desc: "The first month of monitoring is included. After that, monthly plans start at $249. You own the code." },
+  { title: "First month monitored", desc: "The first month of monitoring is included. After that, monthly plans start at $249. You own the code." },
 ];
 
 const serviceLabel = (href: string) =>

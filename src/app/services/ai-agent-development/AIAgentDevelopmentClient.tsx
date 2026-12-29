@@ -278,7 +278,7 @@ const SERVICE_SCHEMA = {
   },
   areaServed: ["US", "GB", "IN", "AE"],
   description:
-    "Custom AI agents built on your own data, connected to your existing tools, and monitored monthly. Fixed scope, fixed price.",
+    "Custom AI agents built on your own data and connected to your existing tools. Fixed scope, fixed price, first month of monitoring included.",
 };
 
 const FAQ_SCHEMA = {
@@ -370,7 +370,7 @@ export default function AIAgentDevelopmentClient() {
             </h1>
 
             <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
-              Most AI agents look great in a sales call and quietly break in week three. We build agents that run in production: trained on your own data, connected to the tools you already use, and monitored by us every month so they keep working when your business changes.
+              Most AI agents look great in a sales call and quietly break in week three. We build agents that run in production: trained on your own data and connected to the tools you already use. The first month of monitoring is included, and a monthly plan can keep them working as your business changes.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">

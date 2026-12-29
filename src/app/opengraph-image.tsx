@@ -8,6 +8,6 @@ export const contentType = "image/png";
 export default function Image() {
   return renderOgImage({
     headline: "AI automation for agencies, professional-services firms & DTC brands",
-    subline: "Fixed scope · Fixed price · Monitored monthly",
+    subline: "Fixed scope · Fixed price · First month monitored",
   });
 }

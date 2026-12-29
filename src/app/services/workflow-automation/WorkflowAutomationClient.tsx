@@ -222,7 +222,7 @@ const SERVICE_SCHEMA = {
   },
   areaServed: ["US", "GB", "IN", "AE"],
   description:
-    "Automation of repetitive business workflows, connected to your existing tools, fixed price, monitored monthly.",
+    "Automation of repetitive business workflows, connected to your existing tools, fixed price, first month of monitoring included.",
 };
 
 const FAQ_SCHEMA = {
