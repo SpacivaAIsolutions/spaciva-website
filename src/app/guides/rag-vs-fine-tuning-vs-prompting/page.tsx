@@ -4,7 +4,7 @@ import GuideArticle, { type GuideData } from "@/components/GuideArticle";
 
 const TITLE = "RAG vs Fine-Tuning vs Prompting, Explained | Spaciva AI";
 const DESCRIPTION =
-  "Five ways to make a language model work on your problem, ordered by cost: prompting, retrieval, tool use, fine-tuning, and training. How to tell which one you need.";
+  "Prompting, retrieval, tool use, fine-tuning, and training: five ways to make a language model fit your problem, ordered by cost, and how to choose.";
 
 export const metadata: Metadata = {
   title: TITLE,

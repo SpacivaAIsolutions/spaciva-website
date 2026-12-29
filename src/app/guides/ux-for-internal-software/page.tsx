@@ -3,7 +3,7 @@ import UxForInternalSoftwareClient from "./UxForInternalSoftwareClient";
 
 const TITLE = "UX Design for Internal Tools & B2B Software | Spaciva AI";
 const DESCRIPTION =
-  "Design for software people have to use, not choose. UX audits and product design built into every system we ship — so your team adopts it instead of avoiding it.";
+  "Design for software people have to use, not choose. The signs that an internal tool is failing its users, and how to fix it so your team adopts it.";
 
 export const metadata: Metadata = {
   title: TITLE,

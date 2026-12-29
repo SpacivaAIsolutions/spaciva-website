@@ -77,7 +77,7 @@ const WHAT_WE_DO: { title: string; body: ReactNode; priceLine?: string; tags: st
 // Each card's title links to the pillar page; each subline item links to its own service page.
 const HERO_SERVICES: { title: string; href: string; color: string; bg: string; items: { label: string; href?: string }[] }[] = [
   {
-    title: "AI Automation", href: "/services/ai-agent-development", color: "#7C3AED", bg: "#F5F3FF",
+    title: "AI Development", href: "/services/ai-development", color: "#7C3AED", bg: "#F5F3FF",
     items: [
       { label: "Support agents", href: "/services/rag-chatbot-development" },
       { label: "Lead routing", href: "/services/workflow-automation" },
