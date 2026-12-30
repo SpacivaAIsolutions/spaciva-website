@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AIAssistantsClient from "./AIAssistantsClient";
 
-const TITLE = "Custom AI Assistants for Slack, Teams & Internal Tools | Spaciva AI";
+const TITLE = "Custom AI Assistants for Slack & Teams | Spaciva AI";
 const DESCRIPTION =
   "Generic AI doesn't know your clients, your process, or your data. We build assistants that do — in Slack, Teams, or your own app. Fixed price.";
 

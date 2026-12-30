@@ -40,7 +40,7 @@ const TESTS = [
   {
     n: "03",
     title: "Per-seat licensing has stopped making sense",
-    desc: "If you need to give access to a hundred field staff, a network of contractors, or your own clients, per-seat pricing scales badly against you fast. At that point the licence cost over a few years exceeds the build cost, and you own nothing at the end of it. This is the most common reason we’re brought in, and it’s a spreadsheet question rather than a technical one.",
+    desc: "If you need to give access to a hundred field staff, a network of contractors, or your own clients, per-seat pricing scales badly against you fast. At that point the licence cost over a few years exceeds the build cost, and you own nothing at the end of it. It’s a spreadsheet question rather than a technical one.",
   },
   {
     n: "04",
@@ -109,8 +109,24 @@ const FAQS = [
     a: "It depends on entity count and integrations, the same variable that drives cost. Data model and discovery is the first one to two weeks regardless of size. We release core functionality early and add to it rather than disappearing for months.",
   },
   {
+    q: "Is a custom CRM worth it for a small business?",
+    a: "Usually not. With about ten users and a normal sales process, a standard CRM is cheaper and faster to start. It can be worth it for a small firm when the main record isn't a contact or a deal, when many outside people need access, or when the CRM is part of what you sell.",
+  },
+  {
     q: "Can we migrate our existing data?",
     a: "Yes, including history, closed deals, old notes, past correspondence. History matters more to adoption than most people expect. Migration is also the one moment you can leave duplicates and dead fields behind rather than importing them.",
+  },
+  {
+    q: "Will it work on phones for field staff?",
+    a: "Yes, if we plan for it from the start. We build web-based systems that open in a phone's browser, so there's nothing to install from an app store. Tell us early if people work without a signal, because saving work offline is a bigger job and changes the price.",
+  },
+  {
+    q: "How is our customer data protected?",
+    a: "Each role sees only the records it should, changes are logged, and the system runs in your own cloud account and region, so you control access and can remove ours. If your clients require a supplier with a formal security certification, tell us on the first call so we can say whether we fit.",
+  },
+  {
+    q: "Do you have a published CRM case study?",
+    a: "Not yet. Our two published case studies are PartsFlow, a stock system for a spare-parts distributor, and Unified Accounting, which connects 12+ accounting and ERP platforms. They cover custom data models, bulk data imports, and syncing between systems, but they aren't CRMs. If a published CRM project is a must for you, we're not the right choice today.",
   },
   {
     q: "What happens if we stop working with you?",
@@ -134,7 +150,7 @@ const FAQS = [
   },
   {
     q: "Can you take over a stalled build?",
-    a: "Yes, and it's a common way clients start with us. We'd begin with an assessment of what exists, including telling you honestly if rebuilding is cheaper than continuing.",
+    a: "Yes. We'd begin with an assessment of what exists, including telling you honestly if rebuilding is cheaper than continuing.",
   },
   {
     q: "How do you work with clients abroad?",
@@ -308,6 +324,26 @@ export default function CrmDevelopmentClient() {
       <div className="max-w-7xl mx-auto px-5 lg:px-10 py-16 md:py-20">
         <div className="min-[1200px]:grid min-[1200px]:grid-cols-[1fr_300px] min-[1200px]:gap-14">
           <div className="flex flex-col gap-16 md:gap-24 min-w-0">
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What is custom CRM development?</h2>
+              <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
+                Custom CRM development means building a customer system around your own records, stages, and rules, instead of fitting your business into a standard product. You pay to build it and maintain it, not per user, and you own the code. It suits firms whose work doesn&apos;t fit contacts and deals, or whose licence bill grows with every new user.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">It&apos;s also the most expensive way to start. Check the three cheaper options first.</p>
+              <PlainTable
+                head={["Option", "Choose it when", "Watch out for"]}
+                rows={[
+                  ["Set up a standard CRM", "You track people, companies, and deals", "Paying for a higher tier to get one feature"],
+                  [<Link key="automation" href="/services/crm-automation" className="font-bold text-[#7C3AED] hover:underline">Automate the CRM you have</Link>, "The CRM fits, but people copy data by hand", "Automating records that are already wrong"],
+                  ["Use a no-code builder", "A small team needs a simple tracker soon", "Record limits, access rules, and leaving later"],
+                  ["Build a custom CRM", "The records, rules, or user count don't fit the rest", "Upkeep is yours for as long as you use it"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed max-w-[720px]">
+                Need an internal tool that isn&apos;t really a CRM? See <Link href="/services/internal-business-tools" className="font-bold text-[#7C3AED] hover:underline">internal business tools</Link>. If it&apos;s mainly your clients who need to log in, a <Link href="/services/client-portals" className="font-bold text-[#7C3AED] hover:underline">client portal</Link> on top of your current CRM may be enough.
+              </p>
+            </section>
+
             {/* Should you actually build one — the signature section, framed as a self-test */}
             <section id="four-tests" className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Four tests. If you fail all four, don&apos;t build one.</h2>
@@ -386,7 +422,11 @@ export default function CrmDevelopmentClient() {
             {/* How we build it — six stages, tighter than a full timeline since the detail that
                 matters (migration, ownership) gets its own sections */}
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-8 text-slate-900">Six stages to a first release</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">How long does custom CRM development take?</h2>
+              <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
+                Discovery, pricing, and rollout take roughly three to five weeks between them. The build in the middle depends on how many record types, user roles, and connections you need, so we put a delivery date in writing once we&apos;ve seen them.
+              </p>
+              <h3 className="text-lg font-bold text-slate-900 mb-6">Six stages to a first release</h3>
 
               <div className="flex flex-col gap-7">
                 {PROCESS.map((item, idx) => (
@@ -411,7 +451,7 @@ export default function CrmDevelopmentClient() {
 
             {/* Migration — prominent, two columns, not tucked near the FAQ per the source spec */}
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">The stage that decides whether anyone uses it</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">CRM data migration: the stage that decides whether anyone uses it</h2>
               <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
                 More custom CRM projects fail at migration and adoption than at engineering. The software works; the rollout doesn&apos;t. Our guide to <Link href="/guides/ux-for-internal-software" className="font-bold text-[#7C3AED] hover:underline">designing software your team will actually use</Link> covers the design side.
               </p>
@@ -429,7 +469,25 @@ export default function CrmDevelopmentClient() {
             {/* What it actually costs — second heavy section: the honest comparison, the
                 five-year chart, then the ongoing-cost warning */}
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Build versus licence, over five years</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">How much does custom CRM development cost?</h2>
+              <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
+                The build price depends mainly on five things: record types, user roles, connections, the state of your old data, and who needs to log in. We price it in writing before work starts, after we&apos;ve seen your data. We don&apos;t publish a range because a small CRM and a large one can be many times apart.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">You can judge which end you&apos;re at from this table.</p>
+              <PlainTable
+                head={["What decides it", "Smaller build", "Larger build"]}
+                rows={[
+                  ["Record types", "About four, such as client, job, quote, invoice", "Twelve or more that depend on each other"],
+                  ["User roles", "Staff and managers", "Staff, partners, contractors, and clients, each with their own view"],
+                  ["Connections", "Email and calendar", "Accounting, phone system, e-signature, and an old system with no API"],
+                  ["Old data", "One tidy export", "Several sources with duplicates and missing history"],
+                  ["Who logs in", "Your own team", "Your clients, under your brand"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
+                The cheapest way to cut the price is to leave things out of the first release. If you can&apos;t yet say what goes in, a <Link href="/services/discovery-sprint" className="font-bold text-[#7C3AED] hover:underline">discovery sprint</Link> gives you a written scope you can use to compare quotes from any developer.
+              </p>
+              <h3 className="text-xl md:text-2xl font-extrabold tracking-tight mb-4 text-slate-900">Build versus licence, over five years</h3>
               <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
                 The comparison people make is build cost versus annual licence, and it makes custom builds look expensive. The comparison that matters runs over the life of the system.
               </p>
@@ -447,6 +505,18 @@ export default function CrmDevelopmentClient() {
               <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-slate-800 leading-relaxed mb-6">
                 Run your own version of this before you talk to anyone. Take your current per-user cost, multiply by your realistic headcount in three years, multiply by sixty months, and add your add-ons and implementation fees. That&apos;s the number to compare against. We&apos;ll do it with you on the call, but the arithmetic doesn&apos;t need us.
               </blockquote>
+              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-100 mb-6">
+                <h4 className="font-bold text-slate-900 mb-3">A made-up example</h4>
+                <p className="text-slate-600 text-sm leading-relaxed mb-3">
+                  A property firm expects 60 people to need access in three years: agents, office staff, and contractors. Say the plan it needs costs $80 per user a month. 60 users x $80 x 60 months is $288,000, before add-ons and setup. That&apos;s enough to make a fixed build price plus five years of hosting and upkeep worth comparing.
+                </p>
+                <p className="text-slate-600 text-sm leading-relaxed mb-3">
+                  With 10 users the same sum is $48,000. At that size, a standard CRM is usually the better buy.
+                </p>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  The $80 is invented. Use the current price for the plan you&apos;d really need, from <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Salesforce</a>, <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">HubSpot</a>, or whichever CRM you&apos;re considering.
+                </p>
+              </div>
               <p className="text-slate-600 leading-relaxed max-w-[720px] mb-10">
                 Want a page you can share with your team? <Link href="/guides/build-vs-license-crm" className="font-bold text-[#7C3AED] hover:underline">Our build vs license guide</Link> lists the numbers to collect and the four situations where building wins.
               </p>
@@ -459,12 +529,47 @@ export default function CrmDevelopmentClient() {
                 <p className="text-slate-700 font-semibold leading-relaxed max-w-[720px]">
                   Budget for it as a permanent line item, not a contingency. Anyone who quotes you a custom CRM as a one-off build cost is either not planning to be there afterwards or hasn&apos;t told you yet. Our monthly plan is scoped in from day one for exactly that reason (<Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">see what it covers</Link>), and if you&apos;d rather your own team maintains it, we&apos;ll hand over documentation built for that.
                 </p>
+                <p className="text-slate-600 leading-relaxed max-w-[720px] mt-4">
+                  The first month of monitoring is included. After that, monthly plans start at $249, and a CRM with regular new feature work will need a larger one.
+                </p>
               </div>
+            </section>
+
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What should you prepare before asking for a quote?</h2>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Five things are enough for a useful first call. None needs technical knowledge, and they&apos;ll get you better quotes from any developer, not only from us.
+              </p>
+              <ul className="flex flex-col gap-3 mb-8 max-w-[720px]">
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">The things you track.</span> List them in your own words: clients, jobs, sites, quotes, renewals.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">One real case, start to finish.</span> Write down each step, who does it, and where it gets stuck.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">Who needs access.</span> Count them today and in three years, and note what each group must not see.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">The tools it must connect to.</span> Email, accounting, phones, e-signature, and any older system.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">Where the old data lives.</span> An export from your current CRM, or the spreadsheets your team really uses.</span>
+                </li>
+              </ul>
+              <p className="text-slate-600 leading-relaxed max-w-[720px]">
+                Ready to talk it through? <Link href="/contact" className="font-bold text-[#7C3AED] hover:underline">Book a 30-minute call</Link> and bring whatever you have.
+              </p>
             </section>
 
             {/* What you own — tight, four blocks, between two heavy sections */}
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-3 text-slate-900">The whole thing, and the ability to leave</h2>
+              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-3 text-slate-900">What you own: the whole thing, and the ability to leave</h2>
               <p className="text-slate-600 leading-relaxed mb-8 max-w-[680px]">The reason to build rather than licence is ownership. Ownership you can&apos;t exercise isn&apos;t ownership.</p>
 
               <div className="grid sm:grid-cols-2 gap-x-8 gap-y-7">

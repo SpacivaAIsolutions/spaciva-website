@@ -567,7 +567,7 @@ export default function CustomDashboardsClient() {
         <p className="text-white/60 max-w-[720px]">
           And if the real request is &quot;let me ask questions about our own data in plain language,&quot; that&apos;s closer to a{" "}
           <Link href="/services/rag-chatbot-development" className="font-bold text-[#C4B5FD] hover:underline">RAG chatbot</Link>{" "}
-          than a dashboard, and it&apos;s often a smaller build. If you need to know what&apos;s likely to happen next, look at <Link href="/services/predictive-analytics" className="font-bold text-[#C4B5FD] hover:underline">forecasting and predictive analytics</Link>. And if the reports are for your clients, see <Link href="/industries/agencies" className="font-bold text-[#C4B5FD] hover:underline">automated client reporting for agencies</Link>.
+          than a dashboard, and it&apos;s often a smaller build. If you need to know what&apos;s likely to happen next, look at <Link href="/services/predictive-analytics" className="font-bold text-[#C4B5FD] hover:underline">forecasting and predictive analytics</Link>. And if the reports are for your clients, see <Link href="/industries/agencies" className="font-bold text-[#C4B5FD] hover:underline">automated client reporting for agencies</Link>, or our guide to <Link href="/guides/automate-client-reporting-agency" className="font-bold text-[#C4B5FD] hover:underline">what a ready-made reporting tool can do</Link>.
         </p>
       </section>
 

@@ -3,7 +3,7 @@ import WhatsAppAutomationClient from "./WhatsAppAutomationClient";
 
 const TITLE = "WhatsApp Automation Agency | Business API | Spaciva AI";
 const DESCRIPTION =
-  "We build WhatsApp customer service, order updates, and lead capture on the official Business API, connected to your systems. Running costs worked out first.";
+  "We build WhatsApp customer service, order updates, and lead capture on the official Business API, connected to your systems. Running costs agreed first.";
 
 export const metadata: Metadata = {
   title: TITLE,

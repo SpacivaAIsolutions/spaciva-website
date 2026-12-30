@@ -3,7 +3,7 @@ import AboutClient from "./AboutClient";
 
 const TITLE = "About Spaciva AI: The Team Behind the Work";
 const DESCRIPTION =
-  "Spaciva AI is a team of 8 in Ahmedabad, India, building and running automations and custom software for companies in the US, UK, UAE and India.";
+  "Spaciva AI is a small team in Ahmedabad, India, founded in 2023. We build AI agents, automations and software for firms in the US, UK, UAE and India.";
 
 export const metadata: Metadata = {
   title: TITLE,

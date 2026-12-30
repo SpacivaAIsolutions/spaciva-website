@@ -269,7 +269,7 @@ export default function PartsFlowClient() {
         </div>
       </section>
 
-      <ServicesUsed hrefs={["/services/inventory-management","/services/quickbooks-xero-integration","/services/erp-systems","/services/web-applications"]} />
+      <ServicesUsed hrefs={["/services/inventory-management","/services/quickbooks-xero-integration","/services/erp-systems","/services/spreadsheet-to-web-app"]} />
 
       {/* Next Project Nav */}
       <section className="py-12 bg-white border-t border-slate-200">

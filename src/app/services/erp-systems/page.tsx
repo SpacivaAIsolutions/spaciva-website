@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ErpSystemsClient from "./ErpSystemsClient";
 
-const TITLE = "ERP Integration & Custom ERP Development Services | Spaciva AI";
+const TITLE = "ERP Integration & Custom ERP Development | Spaciva AI";
 const DESCRIPTION =
   "We connect, extend, and build ERP systems for mid-market teams — integrations, custom modules, and lightweight builds. Fixed price. We won't sell you a rollout.";
 

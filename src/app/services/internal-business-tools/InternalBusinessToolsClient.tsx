@@ -548,7 +548,7 @@ export default function InternalBusinessToolsClient() {
             {/* Build or buy — two equal-weight cards + comparison table */}
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-8 text-slate-900">You may not need us for this</h2>
-              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">An off-the-shelf or no-code platform is the right answer more often than any agency page admits. Here&apos;s the honest version.</p>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">An off-the-shelf or no-code platform is the right answer more often than any agency page admits. Here&apos;s the honest version. Replacing one Excel or Google Sheets file? See <Link href="/services/spreadsheet-to-web-app" className="font-bold text-[#7C3AED] hover:underline">how we turn a spreadsheet into a web app</Link>.</p>
 
               <div className="grid sm:grid-cols-2 gap-6 mb-10">
                 <div className="p-6 md:p-7 rounded-2xl border border-slate-200 bg-white">

@@ -10,7 +10,7 @@ const DATA: AiDevelopmentData = {
   badge: "AI Development",
   headline: "An AI development company that works to a fixed price",
   intro:
-    "We build AI agents, chatbots, document processing, and assistants that use your data and work inside the tools you already have. We're a team of eight in Ahmedabad, India, with clients in the US, UK, UAE, and India.",
+    "We build AI agents, chatbots, document processing, and assistants that use your data and work inside the tools you already have. We're a small team in Ahmedabad, India, with clients in the US, UK, UAE, and India.",
   areaServed: ["US", "GB", "AE", "IN"],
   sections: [
     {

@@ -511,6 +511,7 @@ export default function WebApplicationsClient() {
 
         <p className="mt-10 text-white/60 max-w-[760px]">
           If you arrived knowing what the application is for, there&apos;s probably a better-fitting page:{" "}
+                <Link href="/services/spreadsheet-to-web-app" className="font-bold text-[#C4B5FD] hover:underline">Excel to web app</Link>,{" "}
           <Link href="/services/internal-business-tools" className="font-bold text-[#C4B5FD] hover:underline">internal tools</Link>,{" "}
           <Link href="/services/custom-dashboards" className="font-bold text-[#C4B5FD] hover:underline">dashboards</Link>, or{" "}
           <Link href="/services/workflow-automation" className="font-bold text-[#C4B5FD] hover:underline">workflow automation</Link>{" "}
@@ -755,7 +756,7 @@ export default function WebApplicationsClient() {
 
         <p className="mt-8 text-white/50 text-sm max-w-[720px]">
           Every build includes monitoring for the first month. After that it&apos;s a monthly fee,{" "}
-          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#A78BFA] hover:underline">see what that covers</Link>, and you can stop any time, you keep everything in the handover manifest either way. If your own team takes over, we hand over properly rather than leaving them to reverse-engineer it.
+          <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#A78BFA] hover:underline">see what that covers</Link>, and you can stop any time, you keep everything in the handover manifest either way. If your own team takes over, we hand over properly rather than leaving them to reverse-engineer it. Inheriting an application someone else built? See <Link href="/services/software-project-rescue" className="font-bold text-[#A78BFA] hover:underline">how a software project rescue works</Link>.
         </p>
       </section>
 
