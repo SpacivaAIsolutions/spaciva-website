@@ -461,7 +461,7 @@ export default function InventoryManagementClient() {
               <p className="mt-10 text-slate-600 max-w-[680px]">
                 Moving data between systems on a schedule is{" "}
                 <Link href="/services/workflow-automation" className="font-bold text-[#7C3AED] hover:underline">workflow automation</Link>{" "}
-                and is often cheaper as its own scope. If your problem is entirely &quot;these two systems don&apos;t talk,&quot; say so on the call, that&apos;s a smaller project than anything on this page and we&apos;ll price it that way.
+                and is often cheaper as its own scope. If your problem is entirely &quot;these two systems don&apos;t talk,&quot; say so on the call, that&apos;s a smaller project than anything on this page and we&apos;ll price it that way. If the two are Shopify and QuickBooks, start with <Link href="/guides/shopify-quickbooks-inventory-sync" className="font-bold text-[#7C3AED] hover:underline">our Shopify and QuickBooks stock sync guide</Link>.
               </p>
             </section>
 
@@ -500,7 +500,7 @@ export default function InventoryManagementClient() {
                 <p className="text-slate-700 leading-relaxed">
                   <Link href="/case-studies/partsflow" className="font-bold text-[#7C3AED] hover:underline">PartsFlow</Link>{" "}
                   — a spare-parts distributor whose warehouse team was hand-keying inventory movements into QuickBooks across a 5,000+ SKU catalogue. Bulk validated imports and a live sync replaced row-by-row spreadsheet work:{" "}
-                  <span className="font-bold text-slate-900">80% faster data entry</span>.
+                  <span className="font-bold text-slate-900">80% faster data entry</span>. If you make or distribute parts too, see <Link href="/industries/manufacturing" className="font-bold text-[#7C3AED] hover:underline">inventory and purchasing for manufacturers</Link>.
                 </p>
               </div>
             </section>

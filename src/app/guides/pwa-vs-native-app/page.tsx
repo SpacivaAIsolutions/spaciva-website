@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import PwaVsNativeClient from "./PwaVsNativeClient";
 
-const TITLE = "PWA vs Native App: Which Do You Actually Need? | Spaciva AI";
+const TITLE = "PWA vs Native App: Differences, Pros and Cons | Spaciva AI";
 const DESCRIPTION =
-  "Progressive web apps and native apps compared: what each does well, where PWAs fall short, and how to tell which one your project needs.";
+  "PWA vs native app compared on cost, offline use, notifications, app stores, and iPhone limits, with pros and cons and five questions to help you choose.";
 
 export const metadata: Metadata = {
   title: TITLE,

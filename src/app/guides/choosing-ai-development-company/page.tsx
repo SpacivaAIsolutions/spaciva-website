@@ -39,7 +39,7 @@ const DATA: GuideData = {
       heading: "Before you contact anyone",
       body: (
         <>
-          <p>Write one page with four things on it. It will do more for your quotes than any list of features.</p>
+          <p>Write one page with four things on it. It will do more for your quotes than any list of features. Our guide to <Link href="/guides/scope-automation-project">mapping a process before you ask for a quote</Link> works through an example.</p>
           <ul className="list-disc pl-6 space-y-2 mb-5">
             <li>The job, as it&apos;s done today, step by step.</li>
             <li>How often it happens and how long it takes.</li>

@@ -522,7 +522,7 @@ export default function SaasPlatformsClient() {
 
           <p className="mt-8 text-slate-600 max-w-[720px]">
             Every build includes monitoring for the first month. After that it&apos;s a monthly fee,{" "}
-            <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">see what that covers</Link>, and you can stop any time, you keep the repository, the infrastructure configuration, and the documentation either way.
+            <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">see what that covers</Link>, and you can stop any time, you keep the repository, the infrastructure configuration, and the documentation either way. Already live, with a rising cloud bill or risky releases? That&apos;s <Link href="/services/cloud-devops" className="font-bold text-[#7C3AED] hover:underline">cloud infrastructure and deployment work</Link>.
           </p>
         </div>
       </section>

@@ -455,7 +455,7 @@ export default function DataWarehousingClient() {
                 We stop at the modelled warehouse. Deciding what the numbers <em>mean</em>, agreed metric definitions, a semantic layer, self-serve exploration, is{" "}
                 <Link href="/services/business-intelligence" className="font-bold text-[#7C3AED] hover:underline">business intelligence</Link>, and it&apos;s a different scope with a different conversation. If you just need one screen answering a known set of questions, that&apos;s a{" "}
                 <Link href="/services/custom-dashboards" className="font-bold text-[#7C3AED] hover:underline">custom dashboard</Link>{" "}
-                and it&apos;s smaller than either.
+                and it&apos;s smaller than either. If you want the warehouse to feed a demand, churn, or revenue forecast, that&apos;s <Link href="/services/predictive-analytics" className="font-bold text-[#7C3AED] hover:underline">predictive analytics</Link>.
               </p>
             </section>
 

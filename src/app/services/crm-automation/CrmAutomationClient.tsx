@@ -671,7 +671,7 @@ export default function CrmAutomationClient() {
               </div>
 
               <p className="text-slate-600 leading-relaxed max-w-[680px] mb-8">
-                <span className="font-bold text-slate-900">Honest answer:</span> the first thing we do on a call is ask what tier you&apos;re on and what&apos;s already switched on. We&apos;ve told people to go and use a feature they were already paying for more than once. It&apos;s a bad way to close that deal and a good way to be the first call when the next one comes up.
+                <span className="font-bold text-slate-900">Honest answer:</span> the first thing we do on a call is ask what tier you&apos;re on and what&apos;s already switched on. We&apos;ve told people to go and use a feature they were already paying for more than once. It&apos;s a bad way to close that deal and a good way to be the first call when the next one comes up. To see what you could set up yourself, read <Link href="/guides/keep-crm-up-to-date" className="font-bold text-[#7C3AED] hover:underline">how to keep a CRM up to date without typing</Link>.
               </p>
 
               <p className="text-slate-600 leading-relaxed max-w-[680px] border-t border-[#E2E8F0] pt-8">

@@ -407,7 +407,7 @@ export default function InternalBusinessToolsClient() {
         </div>
 
         <p className="mt-10 text-white/60 max-w-[720px]">
-          Not on the list? Most internal tools are a variation on three or four of these. Describe what your team does by hand every week and we&apos;ll tell you on the call which shape it is, and whether it&apos;s worth building at all.
+          Not on the list? Most internal tools are a variation on three or four of these. Describe what your team does by hand every week and we&apos;ll tell you on the call which shape it is, and whether it&apos;s worth building at all. If your team works mostly on phones, compare <Link href="/guides/pwa-vs-native-app" className="font-bold text-[#C4B5FD] hover:underline">a progressive web app and a native app</Link> first.
         </p>
       </section>
 

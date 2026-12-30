@@ -81,11 +81,16 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "What the WhatsApp Business API Costs", href: "/guides/whatsapp-business-api-cost", desc: "What Meta charges per message in the US, UK, UAE, and India, plus provider fees and a worked monthly bill.", published: "2026-12-30" },
+  { title: "How to Scope an Automation Project", href: "/guides/scope-automation-project", desc: "Map one process before you ask for a quote, with a worked example and what paid discovery should include.", published: "2026-12-30" },
+  { title: "Why Automations Break, and What Maintenance Covers", href: "/guides/automation-maintenance", desc: "Five common causes, what to do in the first hour, and when you can skip a maintenance plan.", published: "2026-12-30" },
+  { title: "How to Keep Your CRM Up to Date Without Typing", href: "/guides/keep-crm-up-to-date", desc: "What to automate first, which system wins when two disagree, and how to avoid duplicates.", published: "2026-12-30" },
+  { title: "Shopify and QuickBooks Inventory Sync: Fix the Errors", href: "/guides/shopify-quickbooks-inventory-sync", desc: "Why stock counts and order totals drift apart, a check you can do this week, and app versus custom build.", published: "2026-12-30" },
   { title: "How to Choose an AI Development Company", href: "/guides/choosing-ai-development-company", desc: "Nine questions to ask before you sign, what a good answer sounds like, and how to compare quotes.", published: "2026-12-29" },
   { title: "Invoice Automation Calculator: Is It Worth It?", href: "/guides/invoice-automation-calculator", desc: "Put in your own numbers to see what entering invoices by hand costs, and the most a build should cost you.", published: "2026-12-28", cta: "Open the calculator" },
   { title: "RAG vs Fine-Tuning vs Prompting, Explained", href: "/guides/rag-vs-fine-tuning-vs-prompting", desc: "Five ways to make a model work on your problem, ordered by cost, and how to tell which one you need.", published: "2026-10-29" },
   { title: "Workflow Automation or AI Agent? How to Choose", href: "/guides/automation-vs-ai-agent", desc: "Most processes need automation, not an agent. A practical test for telling the two apart.", published: "2026-10-29" },
   { title: "Build vs License a CRM: The Five-Year Cost Math", href: "/guides/build-vs-license-crm", desc: "Why build-cost-versus-annual-licence is the wrong comparison, and the arithmetic to run instead.", published: "2026-10-29" },
   { title: "UX Design for Internal Tools & B2B Software", href: "/guides/ux-for-internal-software", desc: "Design for software people have to use, not choose, and the symptoms that show it's failing.", published: "2026-08-26" },
-  { title: "PWA vs Native App: Which Do You Actually Need?", href: "/guides/pwa-vs-native-app", desc: "What progressive web apps do well, where they genuinely fall short, and how to decide.", published: "2026-08-25" },
+  { title: "PWA vs Native App: Differences, Pros and Cons", href: "/guides/pwa-vs-native-app", desc: "Cost, offline use, notifications, app stores, and iPhone limits compared, with five questions to help you choose.", published: "2026-08-25" },
 ];

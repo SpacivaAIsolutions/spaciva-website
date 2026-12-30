@@ -284,7 +284,7 @@ export default function UxForInternalSoftwareClient() {
 
           <p className="mt-10 text-slate-600 max-w-[680px]">
             Process, stack, pricing, and what you receive on handover are all on{" "}
-            <Link href="/services/web-applications" className="font-bold text-[#7C3AED] hover:underline">web applications</Link>, design isn&apos;t priced separately because it isn&apos;t optional.
+            <Link href="/services/web-applications" className="font-bold text-[#7C3AED] hover:underline">web applications</Link>, design isn&apos;t priced separately because it isn&apos;t optional. If your team works on phones, our comparison of <Link href="/guides/pwa-vs-native-app" className="font-bold text-[#7C3AED] hover:underline">PWAs and native apps</Link> helps you pick the right kind.
           </p>
         </div>
       </section>

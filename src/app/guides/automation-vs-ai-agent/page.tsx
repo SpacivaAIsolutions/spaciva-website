@@ -62,7 +62,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>Automation is cheaper to build and close to free to run: a workflow that fires a thousand times a month costs much the same as one that fires ten. When it breaks, it breaks loudly and in the same place, which makes it easy to fix.</p>
-          <p>An agent costs more on both counts. Each run calls a model, so running cost scales with volume. Behaviour can drift as inputs change or models update, so it needs a test set, monitoring, and periodic tuning. None of that is a reason to avoid agents; it&apos;s a reason to use them only where the judgment is worth paying for.</p>
+          <p>An agent costs more on both counts. Each run calls a model, so running cost scales with volume. Behaviour can drift as inputs change or models update, so it needs a test set, monitoring, and periodic tuning. None of that is a reason to avoid agents; it&apos;s a reason to use them only where the judgment is worth paying for. Plain automations need some care too. Here are <Link href="/guides/automation-maintenance">five common reasons they stop working</Link>.</p>
         </>
       ),
     },
@@ -71,7 +71,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>Automating the predictable steps first is cheaper, it works immediately, and it shows exactly which one or two steps genuinely need an agent. That&apos;s a far better basis for the decision than guessing upfront, and it means the agent, if you need one, is built around a process that already runs.</p>
-          <p>Two adjacent cases are often mistaken for either. If you need a system to <em>answer questions</em> rather than run a process, that&apos;s a <Link href="/services/rag-chatbot-development">RAG chatbot</Link>. If what you need is invoices and contracts read and posted into your systems, that&apos;s <Link href="/services/document-invoice-processing">document processing</Link>.</p>
+          <p>Two adjacent cases are often mistaken for either. If you need a system to <em>answer questions</em> rather than run a process, that&apos;s a <Link href="/services/rag-chatbot-development">RAG chatbot</Link>. If what you need is invoices and contracts read and posted into your systems, that&apos;s <Link href="/services/document-invoice-processing">document processing</Link>. And if your team wants help looking things up and drafting while a person stays in charge, that&apos;s an <Link href="/services/ai-assistants">AI assistant</Link>.</p>
         </>
       ),
     },
@@ -79,7 +79,7 @@ const DATA: GuideData = {
       heading: "Three examples",
       body: (
         <ul className="list-disc pl-6 space-y-2 mb-5">
-          <li><strong>Client onboarding</strong> (signed proposal, create folders, send access requests, schedule kickoff): pure automation.</li>
+          <li><strong>Client onboarding</strong> (signed proposal, create folders, send access requests, schedule kickoff): pure automation. If you run an agency, see <Link href="/industries/agencies">what else we automate for agencies</Link>.</li>
           <li><strong>Lead routing</strong> (read the enquiry, decide whether it&apos;s a fit and who should take it, then create the CRM record and notify): automation with one AI step to read and classify the enquiry.</li>
           <li><strong>Support triage across a messy inbox</strong> (understand the request, look up the order, decide whether to answer, refund, or escalate): an agent, with a person reviewing anything it isn&apos;t sure about.</li>
         </ul>

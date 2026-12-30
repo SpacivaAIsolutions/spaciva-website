@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { RefreshCcw, Layers, Database, Lock, CheckCircle2, Server, Cloud, Code, GitMerge, FileText, Zap, ShieldCheck } from "lucide-react";
+import Link from "@/components/SiteLink";
 import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import ServicesUsed from "@/components/ServicesUsed";
@@ -172,7 +173,7 @@ export default function UnifiedAccountingClient() {
                 Finance and product teams were juggling CSV exports, fragile custom scripts, and expensive third-party connectors just to keep vendors, invoices, and payments consistent across QuickBooks, Xero, Sage, NetSuite, Business Central, and a long tail of regional ledgers.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed">
-                Each platform had its own auth model, rate limits, and entity shapes — so "sync" usually meant partial updates, silent failures, and month-end fire drills. The business needed an owned integration layer: one sync engine, modular adapters, and credentials kept off clients and out of logs.
+                Each platform had its own auth model, rate limits, and entity shapes — so &quot;sync&quot; usually meant partial updates, silent failures, and month-end fire drills. The business needed an owned integration layer: one sync engine, modular adapters, and credentials kept off clients and out of logs.
               </p>
             </div>
 
@@ -237,7 +238,7 @@ export default function UnifiedAccountingClient() {
           <div className="max-w-3xl mb-16">
             <div className="text-sm font-bold text-[#A78BFA] uppercase tracking-widest mb-4">03b. Platforms we support</div>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-6">One unified API surface across accounting and ERP.</h2>
-            <p className="text-lg text-slate-400">Need a platform not listed here? This build connected 12+ accounting and ERP platforms — <a href="/contact" className="text-blue-400 hover:underline">talk to us</a> about your stack.</p>
+            <p className="text-lg text-slate-400">Need a platform not listed here? This build connected 12+ accounting and ERP platforms — <a href="/contact" className="text-blue-400 hover:underline">talk to us</a> about your stack. To connect or extend one you already run, see <Link href="/services/erp-systems" className="text-blue-400 hover:underline">ERP integration</Link>.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">

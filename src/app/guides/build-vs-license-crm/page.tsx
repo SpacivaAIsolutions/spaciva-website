@@ -70,9 +70,9 @@ const DATA: GuideData = {
       heading: "The four situations where building wins",
       body: (
         <ul className="list-disc pl-6 space-y-3 mb-5">
-          <li><strong>Your core object isn&apos;t a contact or a deal.</strong> If your business revolves around properties, shipments, cases, or projects, you spend your time bending a contact-centred tool around something it wasn&apos;t built for.</li>
+          <li><strong>Your core object isn&apos;t a contact or a deal.</strong> If your business revolves around properties, shipments, cases, or projects, you spend your time bending a contact-centred tool around something it wasn&apos;t built for. If properties are your core object, see <Link href="/industries/real-estate">what we build for real estate teams</Link>.</li>
           <li><strong>Your process has real structural complexity.</strong> Not &quot;lots of steps&quot;, which workflow builders handle, but several parties to a transaction each needing their own view, records that must stay consistent with each other, or rules that vary by contract or jurisdiction.</li>
-          <li><strong>Per-seat licensing has stopped making sense.</strong> Giving a hundred field staff, a contractor network, or your own clients access is where per-seat pricing scales against you fastest. This is the most common reason teams build, and it&apos;s a spreadsheet question rather than a technical one.</li>
+          <li><strong>Per-seat licensing has stopped making sense.</strong> Giving a hundred field staff, a contractor network, or your own clients access is where per-seat pricing scales against you fastest. This is the most common reason teams build, and it&apos;s a spreadsheet question rather than a technical one. If those people only need a screen or two, a small <Link href="/services/web-applications">web application</Link> beside the CRM you keep may be enough.</li>
           <li><strong>The CRM is part of your product.</strong> If clients log in to it, or it&apos;s white-labelled as part of what you sell, it can&apos;t live on someone else&apos;s platform and pricing.</li>
         </ul>
       ),
@@ -82,7 +82,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>The reason to build rather than license is ownership, and ownership you can&apos;t exercise isn&apos;t ownership. A build is only cheaper over five years if you receive the source code, the database, and the documentation in your own accounts, with no proprietary framework or runtime licence that stops working if the agency does.</p>
-          <p>If your problem is that the CRM you have is messy or disconnected rather than wrong for your business, you probably don&apos;t need a new one: <Link href="/services/crm-automation">CRM automation and cleanup</Link> fixes that for a fraction of the cost.</p>
+          <p>If your problem is that the CRM you have is messy or disconnected rather than wrong for your business, you probably don&apos;t need a new one: <Link href="/services/crm-automation">CRM automation and cleanup</Link> fixes that for a fraction of the cost. If the records are simply out of date, start with <Link href="/guides/keep-crm-up-to-date">keeping your CRM current automatically</Link>.</p>
         </>
       ),
     },

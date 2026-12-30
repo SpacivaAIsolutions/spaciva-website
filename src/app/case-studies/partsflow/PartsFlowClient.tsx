@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { PackageOpen, LayoutGrid, Server, ShieldCheck, Database, Cloud } from "lucide-react";
+import Link from "@/components/SiteLink";
 import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import ServicesUsed from "@/components/ServicesUsed";
@@ -157,7 +158,7 @@ export default function PartsFlowClient() {
                 Spare-parts operations were stuck between warehouse reality and accounting fiction. SKUs sprawled across Excel files; receipts and issues were typed twice — once for inventory, again for QuickBooks. Month-end meant reconciling thousands of rows by hand while stockouts and overstock hid in the gaps.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed">
-                Bulk updates were risky: a bad CSV could corrupt master data with no field-level validation. Role access was informal. The team needed a single system of record for parts that still spoke fluent QuickBooks at close.
+                Bulk updates were risky: a bad CSV could corrupt master data with no field-level validation. Role access was informal. The team needed a single system of record for parts that still spoke fluent QuickBooks at close. If you sell through Shopify, our guide explains <Link href="/guides/shopify-quickbooks-inventory-sync" className="font-bold text-[#7C3AED] hover:underline">why Shopify and QuickBooks stock numbers drift apart</Link>.
               </p>
             </div>
 
@@ -194,7 +195,7 @@ export default function PartsFlowClient() {
               Spaciva built PartsFlow — a full-stack spare-parts inventory platform on React, Node.js, Express, and PostgreSQL. Operators manage 5,000+ SKUs with stock movements, role-based JWT access, and bulk Excel/CSV import-export that processes 10,000+ records per batch with field-level validation before anything hits the database.
             </p>
             <p className="text-xl text-slate-600 leading-relaxed">
-              A QuickBooks API adapter keeps inventory movements and accounting entities aligned in near real time, cutting reconciliation time by 65% and data entry time by 80%. Warehouse and finance finally share the same numbers.
+              A QuickBooks API adapter keeps inventory movements and accounting entities aligned in near real time, cutting reconciliation time by 65% and data entry time by 80%. Warehouse and finance finally share the same numbers. If you run a similar operation, see <Link href="/industries/manufacturing" className="font-bold text-[#7C3AED] hover:underline">what we build for manufacturers and distributors</Link>.
             </p>
           </div>
 

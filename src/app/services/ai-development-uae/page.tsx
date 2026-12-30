@@ -75,7 +75,7 @@ const DATA: AiDevelopmentData = {
       body: (
         <ul className="list-disc pl-6 space-y-3">
           <li><strong>Property companies:</strong> enquiries answered, sorted, and passed to the right agent. See <Link href="/industries/real-estate">real estate</Link>.</li>
-          <li><strong>Sales and support by message:</strong> <Link href="/services/whatsapp-automation">WhatsApp automation</Link> on the official Business API.</li>
+          <li><strong>Sales and support by message:</strong> <Link href="/services/whatsapp-automation">WhatsApp automation</Link> on the official Business API. Check <Link href="/guides/whatsapp-business-api-cost">what the WhatsApp API costs to run</Link> before you plan around it.</li>
           <li><strong>Trading and distribution:</strong> stock, orders, and accounts kept in step. See <Link href="/services/inventory-management">inventory management</Link>.</li>
           <li><strong>Finance teams:</strong> several company ledgers kept in step. See <Link href="/industries/fintech">finance and accounting</Link>.</li>
         </ul>
