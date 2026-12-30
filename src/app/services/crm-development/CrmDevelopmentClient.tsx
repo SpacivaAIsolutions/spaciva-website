@@ -413,7 +413,7 @@ export default function CrmDevelopmentClient() {
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">The stage that decides whether anyone uses it</h2>
               <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
-                More custom CRM projects fail at migration and adoption than at engineering. The software works; the rollout doesn&apos;t.
+                More custom CRM projects fail at migration and adoption than at engineering. The software works; the rollout doesn&apos;t. Our guide to <Link href="/guides/ux-for-internal-software" className="font-bold text-[#7C3AED] hover:underline">designing software your team will actually use</Link> covers the design side.
               </p>
 
               <div className="grid sm:grid-cols-2 gap-x-8 gap-y-8">
@@ -545,7 +545,7 @@ export default function CrmDevelopmentClient() {
                     <Link href="/services/crm-automation" className="font-bold text-[#7C3AED] hover:underline">CRM automation</Link>, weeks rather than months, a fraction of the cost, and it keeps you on a platform someone else maintains.
                   </p>
                   <p className="text-slate-600 leading-relaxed">
-                    <span className="font-bold text-slate-900">Come back here when</span> you&apos;ve done that and you&apos;re still fighting the platform rather than the process. That&apos;s a real signal, and it&apos;s a much better basis for a build decision than frustration.
+                    <span className="font-bold text-slate-900">Come back here when</span> you&apos;ve done that and you&apos;re still fighting the platform rather than the process. That&apos;s a real signal, and it&apos;s a much better basis for a build decision than frustration. If stale records are the main complaint, <Link href="/guides/keep-crm-up-to-date" className="font-bold text-[#7C3AED] hover:underline">decide which CRM updates to automate first</Link>.
                   </p>
                 </div>
               </div>

@@ -589,7 +589,7 @@ export default function CustomSoftwareDevelopmentClient() {
                 How we ship custom software without budget blowouts
               </h2>
               <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
-                The biggest risk in bespoke software is the &ldquo;big reveal&rdquo; trap: scoping for months, disappearing into development, and handing over something nobody wants to use. We prevent this by shipping working software every two weeks.
+                The biggest risk in bespoke software is the &ldquo;big reveal&rdquo; trap: scoping for months, disappearing into development, and handing over something nobody wants to use. We prevent this by shipping working software every two weeks. Design matters as well: here&apos;s <Link href="/guides/ux-for-internal-software" className="font-bold text-[#7C3AED] hover:underline">why staff avoid internal software, and how to fix it</Link>.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -617,7 +617,7 @@ export default function CustomSoftwareDevelopmentClient() {
                 100% code ownership. Zero vendor lock-in.
               </h2>
               <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
-                Every line of custom software we write belongs to you. We believe clients should stay with us because the engineering is exceptional, not because their codebase is held hostage behind proprietary tools.
+                Every line of custom software we write belongs to you. We believe clients should stay with us because the engineering is exceptional, not because their codebase is held hostage behind proprietary tools. It can run in your own cloud account too. See <Link href="/services/cloud-devops" className="font-bold text-[#7C3AED] hover:underline">how we set up hosting and releases</Link>.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">

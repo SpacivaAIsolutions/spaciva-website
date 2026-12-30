@@ -472,7 +472,7 @@ export default function ClientPortalsClient() {
                   What We Build
                 </div>
                 <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Five portals, five very different audiences</h2>
-                <p className="text-lg text-slate-600">Same engineering. What changes completely is who&apos;s on the other side and what they&apos;re allowed to see.</p>
+                <p className="text-lg text-slate-600">Same engineering. What changes completely is who&apos;s on the other side and what they&apos;re allowed to see. For two examples, see what we build for <Link href="/industries/agencies" className="font-bold text-[#7C3AED] hover:underline">marketing agencies and their clients</Link>, and <Link href="/industries/real-estate" className="font-bold text-[#7C3AED] hover:underline">property owners and tenants</Link>.</p>
               </div>
               <AudienceExplorer />
               <p className="mt-10 text-slate-600 max-w-[680px]">

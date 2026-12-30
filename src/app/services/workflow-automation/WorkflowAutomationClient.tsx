@@ -677,7 +677,7 @@ export default function WorkflowAutomationClient() {
                 <span className="font-bold text-slate-900">Honest answer:</span> we start most clients on automation. It&apos;s cheaper, it works immediately, and it usually reveals which one or two steps genuinely need an agent, a much better basis for that decision than guessing upfront.
               </p>
               <p className="text-slate-600 leading-relaxed max-w-[680px] mt-3">
-                Still deciding? <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">How to choose between automation and an AI agent</Link> has a short test and three worked examples.
+                Still deciding? <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">How to choose between automation and an AI agent</Link> has a short test and three worked examples. Know what you want automated? <Link href="/guides/scope-automation-project" className="font-bold text-[#7C3AED] hover:underline">Turn it into a one-page scope</Link> before you ask anyone for a price.
               </p>
               <p className="text-slate-600 leading-relaxed max-w-[680px] mt-3">
                 Need it to answer questions instead of run a process? That&apos;s a{" "}
@@ -731,7 +731,7 @@ export default function WorkflowAutomationClient() {
                 ))}
               </div>
               <p className="mt-8 text-slate-500 text-sm max-w-[680px]">
-                <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">See what the monthly plan actually covers</Link>, the tuning work that keeps automations from quietly breaking as your process changes.
+                <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">See what the monthly plan actually covers</Link>, the tuning work that keeps automations from quietly breaking as your process changes. You may not need one: our guide covers <Link href="/guides/automation-maintenance" className="font-bold text-[#7C3AED] hover:underline">why automations break and when a plan is worth paying for</Link>.
               </p>
             </section>
           </div>

@@ -559,7 +559,7 @@ export default function WhatsAppAutomationClient() {
           </div>
 
           <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-lg font-bold text-slate-900 leading-snug">
-            We model this with you before you commit. On the discovery call we take your realistic monthly volumes by category and destination country and produce a running-cost estimate alongside the build quote. If the numbers don&apos;t work, that&apos;s worth knowing in week one rather than month four.
+            We model this with you before you commit. On the discovery call we take your realistic monthly volumes by category and destination country and produce a running-cost estimate alongside the build quote. If the numbers don&apos;t work, that&apos;s worth knowing in week one rather than month four. To estimate it yourself first, use our guide to <Link href="/guides/whatsapp-business-api-cost" className="font-bold text-[#7C3AED] hover:underline">WhatsApp Business API costs</Link>.
           </blockquote>
         </div>
       </section>
@@ -701,7 +701,7 @@ export default function WhatsAppAutomationClient() {
           <div className="grid sm:grid-cols-2 gap-5 mb-10">
             <div className="bg-white rounded-2xl border border-[#E2E8F0] p-6">
               <h3 className="font-bold text-slate-900 mb-2">WhatsApp is right when</h3>
-              <p className="text-slate-600 text-sm leading-relaxed">Your customers already message you there, you&apos;re selling into markets where it&apos;s the default channel (the UAE, India, Latin America, much of MEA and Southeast Asia), and the conversations are transactional enough to survive Meta&apos;s rules.</p>
+              <p className="text-slate-600 text-sm leading-relaxed">Your customers already message you there, you&apos;re selling into markets where it&apos;s the default channel (the UAE, India, Latin America, much of MEA and Southeast Asia), and the conversations are transactional enough to survive Meta&apos;s rules. Property enquiries and viewing bookings are one example. See <Link href="/industries/real-estate" className="font-bold text-[#7C3AED] hover:underline">lead handling for real estate teams</Link>.</p>
             </div>
             <div className="bg-white rounded-2xl border border-[#E2E8F0] p-6">
               <h3 className="font-bold text-slate-900 mb-2">WhatsApp is questionable when</h3>

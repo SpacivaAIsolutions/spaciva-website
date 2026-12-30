@@ -94,7 +94,7 @@ const DATA: GuideData = {
       heading: "3. Tool use: when the answer lives in a live system",
       body: (
         <>
-          <p>Some answers aren&apos;t in any document. &quot;Where is order 4471?&quot; lives in your order system; &quot;book me a slot on Thursday&quot; needs a calendar. Tool use lets the model call your systems, read the result, and act on it. This is the step where a chatbot becomes an <Link href="/services/ai-agent-development">AI agent</Link>, and where guardrails and permissions start to matter as much as the model.</p>
+          <p>Some answers aren&apos;t in any document. &quot;Where is order 4471?&quot; lives in your order system; &quot;book me a slot on Thursday&quot; needs a calendar. Tool use lets the model call your systems, read the result, and act on it. This is the step where a chatbot becomes an <Link href="/services/ai-agent-development">AI agent</Link>, and where guardrails and permissions start to matter as much as the model. If a person will still do the acting, an <Link href="/services/ai-assistants">AI assistant inside Slack or Teams</Link> is a simpler place to start.</p>
         </>
       ),
     },

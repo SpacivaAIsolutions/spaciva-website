@@ -30,7 +30,7 @@ const DATA: AiDevelopmentData = {
               ["A model tuned, tested, or run on your own servers", <Link key="l" href="/services/generative-ai-custom-llms">Generative AI and custom LLM engineering</Link>],
             ]}
           />
-          <p>AI rarely works alone. It needs somewhere to read from and write to, so we also build the <Link href="/services/custom-software-development">custom software</Link> around it.</p>
+          <p>AI rarely works alone. It needs somewhere to read from and write to, so we also build the <Link href="/services/custom-software-development">custom software</Link> around it. That can be a <Link href="/services/web-applications">web application your team signs in to</Link>, or a connection to <Link href="/services/erp-systems">the ERP you already run</Link>.</p>
         </>
       ),
     },

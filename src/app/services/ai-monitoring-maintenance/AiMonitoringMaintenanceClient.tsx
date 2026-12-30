@@ -429,7 +429,7 @@ export default function AiMonitoringMaintenanceClient() {
                 ))}
               </ul>
 
-              <p className="mt-6 text-slate-600 max-w-[680px]">Nothing on that list would have been an emergency this month. Two or three of them would have become one within a quarter, usually noticed by a customer, or by a number that was wrong for longer than anyone realised.</p>
+              <p className="mt-6 text-slate-600 max-w-[680px]">Nothing on that list would have been an emergency this month. Two or three of them would have become one within a quarter, usually noticed by a customer, or by a number that was wrong for longer than anyone realised. If you&apos;d rather handle it in-house, read <Link href="/guides/automation-maintenance" className="font-bold text-[#7C3AED] hover:underline">what automation maintenance should cover</Link> first.</p>
 
               <blockquote className="mt-6 border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-lg font-bold text-slate-900 leading-snug">
                 You&apos;re not buying incident response. You&apos;re buying the month where the incident didn&apos;t happen.
@@ -518,7 +518,7 @@ export default function AiMonitoringMaintenanceClient() {
                 </div>
 
                 <p className="text-slate-600 text-sm leading-relaxed mb-8 max-w-[700px]">
-                  <strong className="font-bold text-slate-900">What we&apos;ll need:</strong> repository access or the code itself, credentials or a path to reissuing them, and hosting access. If nobody has any of those, say so on the call, it&apos;s recoverable more often than you&apos;d expect, but it changes the shape of the first two weeks and we&apos;d rather plan for it than discover it.
+                  <strong className="font-bold text-slate-900">What we&apos;ll need:</strong> repository access or the code itself, credentials or a path to reissuing them, and hosting access. If nobody has any of those, say so on the call, it&apos;s recoverable more often than you&apos;d expect, but it changes the shape of the first two weeks and we&apos;d rather plan for it than discover it. If the trouble is the servers and deploys rather than the software, start with <Link href="/services/cloud-devops" className="font-bold text-[#7C3AED] hover:underline">cloud and DevOps work</Link> instead.
                 </p>
 
                 <AnimatedCtaButton href="/contact" label="Book an audit call" hoverLabel="Let's Talk" size="lg" />
