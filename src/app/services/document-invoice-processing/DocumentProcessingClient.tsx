@@ -518,7 +518,8 @@ export default function DocumentProcessingClient() {
             <Link href="/case-studies/unified-accounting" className="font-bold text-[#7C3AED] hover:underline">
               the accounting-sync side of this
             </Link>{" "}
-            before, across QuickBooks, Xero, NetSuite, and a dozen other ledgers, and it cut the client&apos;s manual data entry by 70%.
+            before, across QuickBooks, Xero, NetSuite, and a dozen other ledgers, and it cut the client&apos;s manual data entry by 70%. If you process documents for your own clients, see{" "}
+            <Link href="/industries/accounting-firms" className="font-bold text-[#7C3AED] hover:underline">what we build for accounting firms</Link>.
           </p>
         </div>
       </section>

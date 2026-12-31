@@ -52,6 +52,7 @@ const DATA: IndustryData = {
     { title: "Inbox triage", desc: "Shared client inboxes sorted and routed, with replies drafted for review rather than sent on their own.", href: "/services/email-inbox-automation" },
   ],
   guide: { lead: "Still keying in invoices by hand?", label: "See what it costs with the invoice automation calculator", href: "/guides/invoice-automation-calculator" },
+  seeAlso: { lead: "Run an accounting or bookkeeping practice?", label: "See what we build for accounting firms", href: "/industries/accounting-firms" },
   proof: {
     heading: "The closest work we've published",
     intro: "A sync layer that keeps vendors, invoices, and payments aligned across 12+ accounting platforms, the same plumbing a firm needs to stop rekeying client data.",

@@ -71,6 +71,10 @@ const DATA: GuideData = {
             And it assumes the freed hours go to other work. If they don&apos;t, you&apos;ve saved time and not money. The care plan
             prices are the ones on our <Link href="/services/ai-monitoring-maintenance">maintenance page</Link>.
           </p>
+          <p>
+            If you enter invoices for clients rather than your own company, see{" "}
+            <Link href="/industries/accounting-firms">what to buy and what to build at an accounting firm</Link>.
+          </p>
         </>
       ),
     },

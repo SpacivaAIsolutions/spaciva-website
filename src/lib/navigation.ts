@@ -71,6 +71,7 @@ export const INDUSTRY_LINKS: NavLink[] = [
   { label: "Professional Services", href: "/industries/professional-services", desc: "Document processing, intake, and client portals for accounting, legal, and consulting firms." },
   { label: "E-commerce & DTC", href: "/industries/retail-ecommerce", desc: "Inventory sync, order and support automation, and reporting for DTC brands." },
   { label: "Startups & SaaS", href: "/industries/startups", desc: "MVPs and SaaS platforms for founders, scoped before you commit." },
+  { label: "Accounting Firms", href: "/industries/accounting-firms", desc: "Client documents, ledger sync, and document chasing for accounting and bookkeeping firms." },
   { label: "Finance & Accounting", href: "/industries/fintech", desc: "Ledger sync, invoice processing, and ERP integration for finance teams." },
   { label: "Manufacturing", href: "/industries/manufacturing", desc: "Inventory, ERP integration, and document automation for manufacturers." },
   { label: "Real Estate", href: "/industries/real-estate", desc: "Lead routing, CRM automation, and client portals for real-estate teams." },
