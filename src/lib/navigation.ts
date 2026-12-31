@@ -83,6 +83,10 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "Hiring AI Developers in India From the UK", href: "/guides/hire-ai-developers-in-india-from-uk", desc: "UK GDPR, VAT, R&D tax relief, and code ownership when your AI team is overseas, with questions to send any supplier.", published: "2026-12-31" },
+  { title: "Offshore Software Development and Section 174", href: "/guides/section-174-offshore-software-development", desc: "How US tax rules treat software built abroad, worked through on a small project, and what to ask your CPA.", published: "2026-12-31" },
+  { title: "Hiring an AI Company in India From the UAE", href: "/guides/hire-ai-company-in-india-from-uae", desc: "VAT, contracts, data law, and working hours, and when a UAE-licensed firm is the better choice.", published: "2026-12-31" },
+  { title: "UAE E-Invoicing With Custom Software", href: "/guides/uae-e-invoicing-custom-software", desc: "What your own system has to supply, what the accredited provider does, and the dates to plan around.", published: "2026-12-31" },
   { title: "AI Automation Agency vs Freelancer vs In-House", href: "/guides/ai-automation-agency-vs-freelancer-vs-in-house", desc: "Who should build it, worked out from the hours you lose each week and official pay figures.", published: "2026-12-30" },
   { title: "Zapier vs n8n vs Custom Code", href: "/guides/zapier-vs-n8n-vs-custom-code", desc: "The same month of work priced on Zapier, Make, and n8n, and a clear rule for when to move.", published: "2026-12-30" },
   { title: "How to Automate Client Reporting at an Agency", href: "/guides/automate-client-reporting-agency", desc: "What to automate, what a person should still write, which tool to buy, and how to check the numbers.", published: "2026-12-30" },

@@ -84,9 +84,9 @@ const DATA: AiDevelopmentData = {
         <>
           <p>We don&apos;t have offices in those countries. Everything happens by video call and in writing, which suits some companies and not others.</p>
           <ul className="list-disc pl-6 space-y-3 mb-6">
-            <li><strong>United States:</strong> we keep 2 to 3 hours of overlap with US working hours each day, and prices are in US dollars.</li>
-            <li><strong>United Kingdom:</strong> the same daily overlap, plus UK data rules to plan for. See <Link href="/services/ai-development-uk">AI development for UK businesses</Link>.</li>
-            <li><strong>United Arab Emirates:</strong> we&apos;re an hour and a half ahead of Dubai. See <Link href="/services/ai-development-uae">AI development for UAE businesses</Link>.</li>
+            <li><strong>United States:</strong> we keep 2 to 3 hours of overlap with US working hours each day, and prices are in US dollars. See <Link href="/services/ai-development-us">AI development for US businesses</Link>, and ask your CPA about <Link href="/guides/section-174-offshore-software-development">how Section 174 treats software built abroad</Link>.</li>
+            <li><strong>United Kingdom:</strong> the same daily overlap, plus UK data rules to plan for. See <Link href="/services/ai-development-uk">AI development for UK businesses</Link>, and our guide to <Link href="/guides/hire-ai-developers-in-india-from-uk">hiring AI developers in India from the UK</Link>.</li>
+            <li><strong>United Arab Emirates:</strong> we&apos;re an hour and a half ahead of Dubai. See <Link href="/services/ai-development-uae">AI development for UAE businesses</Link>, and our guide to <Link href="/guides/hire-ai-company-in-india-from-uae">hiring an AI company in India from the UAE</Link>.</li>
           </ul>
         </>
       ),

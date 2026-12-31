@@ -629,7 +629,9 @@ export default function DocumentProcessingClient() {
             <Link href="/services/quickbooks-xero-integration" className="font-bold text-[#7C3AED] hover:underline">
               QuickBooks and Xero integration
             </Link>{" "}
-            if that&apos;s where your books are.
+            if that&apos;s where your books are. In the UAE, read{" "}
+            <Link href="/guides/uae-e-invoicing-custom-software" className="font-bold text-[#7C3AED] hover:underline">what e-invoicing asks of your own software</Link>{" "}
+            first.
           </p>
         </div>
       </section>
