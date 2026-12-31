@@ -145,7 +145,7 @@ const DATA: GuideData = {
               ["Custom code", "There's no connector, the matching rules are unusual, or errors are expensive", "Higher upfront cost, and it needs an owner"],
             ]}
           />
-          <p>The three tools count usage differently, so price them on your real monthly volume. As of December 2026, <a href="https://zapier.com/pricing" target="_blank" rel="noreferrer">Zapier counts tasks</a>, and almost every action it completes in one of your apps uses one. <a href="https://help.make.com/credits" target="_blank" rel="noreferrer">Make uses credits</a>, with one credit per operation for apps that don&apos;t use AI. <a href="https://n8n.io/pricing/" target="_blank" rel="noreferrer">n8n counts each run</a> of a whole workflow, however many steps it has.</p>
+          <p>The three tools count usage differently, so price them on your real monthly volume. Our <Link href="/guides/zapier-vs-n8n-vs-custom-code">Zapier vs n8n guide</Link> prices one month of work on each. As of December 2026, <a href="https://zapier.com/pricing" target="_blank" rel="noreferrer">Zapier counts tasks</a>, and almost every action it completes in one of your apps uses one. <a href="https://help.make.com/credits" target="_blank" rel="noreferrer">Make uses credits</a>, with one credit per operation for apps that don&apos;t use AI. <a href="https://n8n.io/pricing/" target="_blank" rel="noreferrer">n8n counts each run</a> of a whole workflow, however many steps it has.</p>
           <p>Custom code earns its cost when many systems have to agree. Our <Link href="/case-studies/unified-accounting">unified accounting project</Link> connected 12+ accounting platforms through one system and cut manual data entry by 70%. For two popular apps, that would be far too much.</p>
         </>
       ),
@@ -162,7 +162,7 @@ const DATA: GuideData = {
       heading: "When not to automate, and when not to hire us",
       body: (
         <>
-          <p>Don&apos;t automate if the typing takes a few minutes a week, if your process is about to change, or if nobody will own the CRM afterwards. Don&apos;t hire us if a built-in connection already covers your fields. Turn it on and keep the money. We&apos;re also the wrong choice if you need someone on site, because our team of eight is in Ahmedabad, India.</p>
+          <p>Don&apos;t automate if the typing takes a few minutes a week, if your process is about to change, or if nobody will own the CRM afterwards. Don&apos;t hire us if a built-in connection already covers your fields. Turn it on and keep the money. We&apos;re also the wrong choice if you need someone on site, because our small team is in Ahmedabad, India.</p>
           <p>If you do need a build, we quote a fixed price in writing before work starts, and you own the code on final payment. Most automations go live in 2 to 4 weeks. The first month of monitoring is included, then plans start at $249 a month.</p>
         </>
       ),

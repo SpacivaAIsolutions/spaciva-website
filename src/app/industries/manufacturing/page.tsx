@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import IndustryPage, { type IndustryData } from "@/components/IndustryPage";
 
-const TITLE = "Manufacturing Inventory, ERP & Document Automation | Spaciva AI";
+const TITLE = "Manufacturing Inventory & ERP Automation | Spaciva AI";
 const DESCRIPTION =
   "Inventory systems, ERP integration, and document automation for manufacturers and distributors. Proven on a 5,000+ SKU catalogue with 80% faster data entry.";
 

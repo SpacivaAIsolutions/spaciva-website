@@ -35,7 +35,7 @@ export default function Home() {
             "name": "Spaciva AI",
             "url": "https://www.spaciva.tech",
             "logo": "https://www.spaciva.tech/logos/darklogo.svg",
-            "description": "AI automation and software engineering for agencies, professional-services firms, and DTC brands. Custom AI agents, internal tools, and automations, with the first month of monitoring included. Based in Ahmedabad, India.",
+            "description": "Spaciva AI is a small team in Ahmedabad, India, founded in 2023. It builds AI agents, automations, and custom software at a fixed price for firms in the US, UK, UAE, and India. Clients own the code after final payment.",
             "email": "connect@spaciva.tech",
             "address": {
               "@type": "PostalAddress",
@@ -46,10 +46,10 @@ export default function Home() {
             "areaServed": ["IN", "AE", "GB", "US"],
             "sameAs": [
               "https://www.linkedin.com/company/spaciva-ai/",
-              "https://www.instagram.com/spaciva.tech/"
+              "https://www.instagram.com/spaciva.tech/",
+              "https://clutch.co/profile/spaciva-ai"
             ],
-            "foundingDate": "2023",
-            "numberOfEmployees": { "@type": "QuantitativeValue", "value": 8 }
+            "foundingDate": "2023"
           }),
         }}
       />

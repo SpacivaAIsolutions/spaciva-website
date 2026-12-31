@@ -97,7 +97,7 @@ const DATA: GuideData = {
             <li><strong>The test.</strong> Four past reports. The new version should match them, or you should be able to explain why it doesn&apos;t.</li>
             <li><strong>Who decides.</strong> One name for questions about the rules, and one for access to each system.</li>
           </ol>
-          <p>Before you send it, ask who reads the report and what they do with it. If nobody acts on it, stop making it. If they only want to look up late orders, a <Link href="/services/custom-dashboards">live dashboard</Link> may suit them better than a weekly file.</p>
+          <p>Before you send it, ask who reads the report and what they do with it. If nobody acts on it, stop making it. If they only want to look up late orders, a <Link href="/services/custom-dashboards">live dashboard</Link> may suit them better than a weekly file. If it goes to clients of a marketing agency, see our guide to <Link href="/guides/automate-client-reporting-agency">automating client reporting</Link>.</p>
         </>
       ),
     },
@@ -144,7 +144,7 @@ const DATA: GuideData = {
         <>
           <p>We sell discovery on its own, as a <Link href="/services/discovery-sprint">discovery sprint</Link>. It costs a fixed $1,200, takes one to two weeks, and ends in a written specification you own. If you build with us, the fee comes off the price. Hold it up against the table above, as you would with any other firm.</p>
           <p>If your map is already clear, skip the sprint and send it to us. We&apos;ll quote a fixed price in writing before work starts. Most automations go live in 2 to 4 weeks, and our <Link href="/services/workflow-automation">workflow automation page</Link> shows what that work covers.</p>
-          <p>We&apos;re eight people in Ahmedabad, India, with 2 to 3 hours of daily overlap with US Eastern and UK working hours. If you want someone in the room watching the process, hire locally. We&apos;re also the wrong choice if you want an adviser on call every month with no set result.</p>
+          <p>We&apos;re a small team in Ahmedabad, India, with 2 to 3 hours of daily overlap with US Eastern and UK working hours. If you want someone in the room watching the process, hire locally. We&apos;re also the wrong choice if you want an adviser on call every month with no set result.</p>
         </>
       ),
     },

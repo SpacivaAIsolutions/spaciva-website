@@ -154,7 +154,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>Two of our case studies are close to this work, though neither mentions Shopify. <Link href="/case-studies/partsflow">PartsFlow</Link> covers more than 5,000 SKUs, with 80% faster data entry and 65% less reconciliation. <Link href="/case-studies/unified-accounting">Unified Accounting</Link> connects more than 12 accounting platforms through one system, with 70% less manual data entry.</p>
-          <p>Don&apos;t hire us if the official connector passes your checks, or if you need someone on site. We&apos;re eight people in Ahmedabad, India, with no office in the US, UK, or UAE. If you do need a build, you get a fixed price in writing first, and you own the code on final payment.</p>
+          <p>Don&apos;t hire us if the official connector passes your checks, or if you need someone on site. We&apos;re a small team in Ahmedabad, India, with no office in the US, UK, or UAE. If you do need a build, you get a fixed price in writing first, and you own the code on final payment.</p>
         </>
       ),
     },

@@ -31,6 +31,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
       { label: "CRM Development", href: "/services/crm-development", desc: "A CRM built around your data model and workflow when HubSpot or Salesforce don't fit." },
       { label: "Custom Dashboards", href: "/services/custom-dashboards", desc: "Ops and client-reporting dashboards on a real, auto-refreshing data layer." },
       { label: "Internal Business Tools", href: "/services/internal-business-tools", desc: "Admin panels, trackers, approval systems, and internal portals." },
+      { label: "Excel to Web App", href: "/services/spreadsheet-to-web-app", desc: "Your Excel or Google Sheets file rebuilt as an app with logins and checks." },
       { label: "ERP Systems", href: "/services/erp-systems", desc: "Integrations and custom modules for NetSuite, Sage, Business Central, and other ERPs." },
       { label: "QuickBooks & Xero Integration", href: "/services/quickbooks-xero-integration", desc: "Custom accounting connections for when the app store connector falls short." },
       { label: "Inventory Management", href: "/services/inventory-management", desc: "One accurate stock number across every channel and location." },
@@ -46,6 +47,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
       { label: "SaaS Platforms", href: "/services/saas-platforms", desc: "Multi-tenant B2B SaaS with billing and onboarding, without giving up equity." },
       { label: "Client Portals", href: "/services/client-portals", desc: "Portals where clients, vendors, and partners self-serve instead of emailing you." },
       { label: "Discovery Sprint", href: "/services/discovery-sprint", desc: "A fixed-fee scoping sprint that ends in a specification you own." },
+      { label: "Software Project Rescue", href: "/services/software-project-rescue", desc: "We take over software when the developer who built it is gone." },
       { label: "Progressive Web Apps", href: "/guides/pwa-vs-native-app", desc: "Guide: when a PWA is enough and when you really need a native app." },
       { label: "UI/UX Design", href: "/guides/ux-for-internal-software", desc: "Guide: UX design for internal tools and B2B software." },
     ],
@@ -81,6 +83,9 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "AI Automation Agency vs Freelancer vs In-House", href: "/guides/ai-automation-agency-vs-freelancer-vs-in-house", desc: "Who should build it, worked out from the hours you lose each week and official pay figures.", published: "2026-12-30" },
+  { title: "Zapier vs n8n vs Custom Code", href: "/guides/zapier-vs-n8n-vs-custom-code", desc: "The same month of work priced on Zapier, Make, and n8n, and a clear rule for when to move.", published: "2026-12-30" },
+  { title: "How to Automate Client Reporting at an Agency", href: "/guides/automate-client-reporting-agency", desc: "What to automate, what a person should still write, which tool to buy, and how to check the numbers.", published: "2026-12-30" },
   { title: "What the WhatsApp Business API Costs", href: "/guides/whatsapp-business-api-cost", desc: "What Meta charges per message in the US, UK, UAE, and India, plus provider fees and a worked monthly bill.", published: "2026-12-30" },
   { title: "How to Scope an Automation Project", href: "/guides/scope-automation-project", desc: "Map one process before you ask for a quote, with a worked example and what paid discovery should include.", published: "2026-12-30" },
   { title: "Why Automations Break, and What Maintenance Covers", href: "/guides/automation-maintenance", desc: "Five common causes, what to do in the first hour, and when you can skip a maintenance plan.", published: "2026-12-30" },

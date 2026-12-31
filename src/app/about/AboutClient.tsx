@@ -83,7 +83,7 @@ const HOW_WE_WORK = [
 
 const WHY_CHOOSE_US = [
   {
-    title: "Senior engineers only",
+    title: "You talk to the engineers",
     desc: "You work directly with the people writing the code. No account manager relaying requirements to a junior team you never meet.",
     icon: Users,
   },
@@ -117,7 +117,7 @@ const WHY_CHOOSE_US = [
 const FAQS = [
   {
     q: "How big is Spaciva?",
-    a: "We're a team of 8 based in Ahmedabad, India. We deliberately stay small and senior rather than scaling headcount. It's why you work directly with the engineers building your system.",
+    a: "Spaciva AI is a small team based in Ahmedabad, India, founded in 2023. You work directly with the engineers building your system. We don't have offices in the US, UK, or UAE.",
   },
   {
     q: "Do you work with companies outside India?",
@@ -187,7 +187,7 @@ export default function AboutClient() {
             </h1>
 
             <p className="text-lg md:text-xl text-[#334155] mb-10 leading-relaxed font-medium">
-              Spaciva is an 8-person AI automation and software engineering team based in Ahmedabad, India, working with agencies, professional-services firms, and e-commerce brands across the US, UK, UAE, and India. We build the AI agents, internal tools, and automated workflows that take repetitive work off your team, and then we stay on to run them.
+              Spaciva AI is a small AI automation and software engineering team in Ahmedabad, India, founded in 2023, working with agencies, professional-services firms, and e-commerce brands across the US, UK, UAE, and India. We build the AI agents, internal tools, and automated workflows that take repetitive work off your team, and then we stay on to run them.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
@@ -346,7 +346,7 @@ export default function AboutClient() {
           <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-8 text-[#0F172A]">The people you&apos;ll actually work with</h2>
           <div className="bg-white border border-[#E2E8F0] rounded-3xl p-8 md:p-12 shadow-sm">
             <p className="text-lg md:text-xl text-[#334155] leading-relaxed font-medium">
-              Spaciva is a small, senior team of 8 engineers working out of Ahmedabad, India. Every project has a named lead who stays with it from discovery through to the monthly maintenance plan. You&apos;ll know exactly who is building your system and how to reach them.
+              Spaciva AI is a small team of engineers in Ahmedabad, India. Every project has a named lead who stays with it from discovery through to the monthly maintenance plan. You&apos;ll know exactly who is building your system and how to reach them.
             </p>
           </div>
           {/*

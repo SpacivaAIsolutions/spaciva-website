@@ -102,7 +102,7 @@ const DATA: GuideData = {
       heading: "4. Fine-tuning: a behaviour, not a body of facts",
       body: (
         <>
-          <p><strong>Fine-tuning does not teach a model your facts.</strong> It teaches a behaviour, a style, or a narrow task. Fine-tuning your refund policy into a model makes it harder to update, not easier, and the model can still state it wrongly. This single misunderstanding is behind most wasted fine-tuning budgets.</p>
+          <p><strong>Fine-tuning does not teach a model your facts.</strong> It teaches a behaviour, a style, or a narrow task. Fine-tuning your refund policy into a model makes it harder to update, not easier, and the model can still state it wrongly. This single misunderstanding is behind most wasted fine-tuning budgets. The options also changed in December 2026: see <Link href="/services/generative-ai-custom-llms">what custom LLM development covers now</Link>.</p>
           <p><strong>Fine-tuning is often the cost answer, not the capability answer.</strong> The strongest real case for it is taking a task a large model already does well and moving it onto a smaller, cheaper, faster model tuned for exactly that task. That&apos;s an economics decision, and it only pays once you have volume.</p>
         </>
       ),

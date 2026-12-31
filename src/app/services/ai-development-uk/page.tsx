@@ -21,7 +21,7 @@ const DATA: AiDevelopmentData = {
           head={["You might ask", "The answer"]}
           rows={[
             ["When can we talk?", "Ahmedabad is 5½ hours ahead of the UK in winter and 4½ in summer. We keep 2 to 3 hours of overlap a day, so calls are best in your morning."],
-            ["Who do we speak to?", "The engineers building it. There are eight of us."],
+            ["Who do we speak to?", "The engineers building it. We're a small team."],
             ["How do we know it's on track?", "You get a written update every week."],
             ["Will you sign an NDA?", "Yes, before discovery if you'd like."],
             ["What if we stop working with you?", "You keep the code and documentation. They transfer to you on final payment, and the system runs in your accounts."],
@@ -70,7 +70,7 @@ const DATA: AiDevelopmentData = {
         <ul className="list-disc pl-6 space-y-3">
           <li><strong>Accountants, solicitors, and consultants:</strong> client documents collected, read, and filed, with a person checking. See <Link href="/industries/professional-services">professional services</Link>.</li>
           <li><strong>Agencies:</strong> client reports, onboarding, and lead routing. See <Link href="/industries/agencies">agencies</Link>.</li>
-          <li><strong>Online shops:</strong> order questions, returns, and stock across channels. See <Link href="/industries/retail-ecommerce">e-commerce</Link>.</li>
+          <li><strong>Online shops:</strong> order questions, returns, and stock across channels. See <Link href="/industries/retail-ecommerce">e-commerce</Link> and <Link href="/services/whatsapp-automation">WhatsApp automation</Link>.</li>
           <li><strong>Anyone with a long help folder:</strong> a <Link href="/services/rag-chatbot-development">chatbot that answers from it</Link> and shows where each answer came from.</li>
         </ul>
       ),

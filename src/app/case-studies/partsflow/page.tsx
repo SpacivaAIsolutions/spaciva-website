@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import PartsFlowClient from "./PartsFlowClient";
 
-const TITLE = "PartsFlow: Inventory Platform with QuickBooks Sync | Spaciva AI";
+const TITLE = "PartsFlow: Inventory App with QuickBooks Sync | Spaciva AI";
 const DESCRIPTION =
   "How Spaciva built PartsFlow: a spare-parts inventory platform managing 5,000+ SKUs with bulk Excel/CSV imports and real-time QuickBooks reconciliation.";
 

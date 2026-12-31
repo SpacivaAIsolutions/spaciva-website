@@ -39,7 +39,7 @@ const DATA: GuideData = {
       heading: "Before you contact anyone",
       body: (
         <>
-          <p>Write one page with four things on it. It will do more for your quotes than any list of features. Our guide to <Link href="/guides/scope-automation-project">mapping a process before you ask for a quote</Link> works through an example.</p>
+          <p>Write one page with four things on it. It will do more for your quotes than any list of features. Our guide to <Link href="/guides/scope-automation-project">mapping a process before you ask for a quote</Link> works through an example. Not sure you need a company at all? Compare <Link href="/guides/ai-automation-agency-vs-freelancer-vs-in-house">an agency, a freelancer, and an in-house hire</Link> first.</p>
           <ul className="list-disc pl-6 space-y-2 mb-5">
             <li>The job, as it&apos;s done today, step by step.</li>
             <li>How often it happens and how long it takes.</li>
@@ -100,7 +100,7 @@ const DATA: GuideData = {
       heading: "Our own answers",
       body: (
         <>
-          <p>We&apos;re eight people in India without a UK, US, or UAE office. We work to a fixed price, you own the code on final payment, model providers are used with training switched off, and the first month of monitoring is included. We&apos;re the wrong choice if you need people on site or a very large team.</p>
+          <p>We&apos;re a small team in India without a UK, US, or UAE office. We work to a fixed price, you own the code on final payment, model providers are used with training switched off, and the first month of monitoring is included. We&apos;re the wrong choice if you need people on site or a very large team.</p>
         </>
       ),
     },

@@ -53,7 +53,7 @@ const DATA: GuideData = {
           <p><strong>1. A login expired.</strong> Your automation signs in to other tools on your behalf, and that permission can end. <a href="https://developers.google.com/identity/protocols/oauth2" target="_blank" rel="noreferrer">Google&apos;s documentation</a> lists several reasons. The access may have gone unused for six months. Someone may have changed their password on an account where the automation can use Gmail. If the Google connection was set up for outside users and left in &quot;testing&quot; mode, access usually ends after seven days.</p>
           <p><strong>2. A supplier changed or closed its connection.</strong> Tools talk to each other through a connection called an API, and vendors replace old versions. Calendly says it <a href="https://developer.calendly.com/how-to-migrate-from-api-v1-to-api-v2" target="_blank" rel="noreferrer">retired version 1 on 27 August 2025</a>, and that version 2 sends data in a different layout. A booking workflow built on the old one needed rework. AI models get retired too. Anthropic <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" target="_blank" rel="noreferrer">gives at least 60 days&apos; notice</a> for its public models, and after the date, requests to the old model fail.</p>
           <p><strong>3. Someone changed a form or spreadsheet.</strong> This one can come from your own team. Zapier warns that <a href="https://help.zapier.com/hc/en-us/articles/8496276985101-Work-with-Google-Sheets-in-Zaps" target="_blank" rel="noreferrer">renaming, adding, or moving columns</a> in a connected Google Sheet can break the link. A new question on a booking form can cause the same sort of trouble.</p>
-          <p><strong>4. An account reached its limit.</strong> Plans cap how much you can run. On Zapier, if paying for extra tasks is switched off, <a href="https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier" target="_blank" rel="noreferrer">new runs are held</a> until the billing cycle resets, unless you upgrade or switch it on. You may then need to replay the held runs. Zapier emails you at 80% and 100% of the limit, so check who gets those emails.</p>
+          <p><strong>4. An account reached its limit.</strong> Plans cap how much you can run. On Zapier, if paying for extra tasks is switched off, <a href="https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier" target="_blank" rel="noreferrer">new runs are held</a> until the billing cycle resets, unless you upgrade or switch it on. You may then need to replay the held runs. Zapier emails you at 80% and 100% of the limit, so check who gets those emails. If you keep hitting the limit, see <Link href="/guides/zapier-vs-n8n-vs-custom-code">when to move off Zapier</Link>.</p>
           <p><strong>5. It failed quietly.</strong> This is the expensive kind, because everything looks fine. Zapier describes what happens when a spreadsheet column is added, deleted, or moved: the automation can <a href="https://help.zapier.com/hc/en-us/articles/21637256849677-Google-Sheets-values-sent-to-the-incorrect-columns" target="_blank" rel="noreferrer">keep sending data to the old position</a>. The run can look normal while the wrong column fills up.</p>
         </>
       ),
@@ -112,7 +112,7 @@ const DATA: GuideData = {
             <li>Who will do the work, and who covers when they&apos;re away?</li>
           </ul>
           <p>Ask one more question if it keeps breaking: why? If the same step fails every month, paying someone to restart it is poor value. Get a price for rebuilding that step. A sound <Link href="/services/workflow-automation">workflow automation build</Link> should retry failed steps, block duplicates, and tell someone when it gives up.</p>
-          <p>If you&apos;re also choosing who builds it, these <Link href="/guides/choosing-ai-development-company">nine questions for an AI development company</Link> cover ownership and data.</p>
+          <p>If you&apos;re also choosing who builds it, these <Link href="/guides/choosing-ai-development-company">nine questions for an AI development company</Link> cover ownership and data. We also compare <Link href="/guides/ai-automation-agency-vs-freelancer-vs-in-house">who maintains it if you use an agency, a freelancer, or your own hire</Link>.</p>
         </>
       ),
     },
@@ -135,7 +135,7 @@ const DATA: GuideData = {
       heading: "How we do it, and when to choose someone else",
       body: (
         <>
-          <p>We&apos;re eight people in Ahmedabad, India. The first month of monitoring is included with what we build, and plans start at $249 a month after that. You own the code on final payment.</p>
+          <p>We&apos;re a small team in Ahmedabad, India. The first month of monitoring is included with what we build, and plans start at $249 a month after that. You own the code on final payment.</p>
           <p>We share two to three hours a day with US Eastern and UK working hours. If you need someone on site, or a person answering the phone through your whole working day, a local company will suit you better.</p>
         </>
       ),

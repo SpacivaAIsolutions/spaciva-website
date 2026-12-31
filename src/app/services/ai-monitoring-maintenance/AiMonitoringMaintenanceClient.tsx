@@ -118,7 +118,7 @@ const WHEN_NOT = [
 
 const FAQS = [
   { q: "Do we have to keep paying to keep the system?", a: "No. You own the code, models, and documentation outright from final payment. The plan buys monitoring and maintenance, not access. Cancel any time with thirty days' notice and everything stays yours, documented." },
-  { q: "Can you maintain something you didn't build?", a: "Yes, it's roughly a third of our maintenance work. It starts with a fixed-price two-week audit so we both know what we're taking on. The written assessment is yours regardless of what you decide next." },
+  { q: "Can you maintain something you didn't build?", a: "Yes. It starts with a fixed-price two-week audit so we both know what we're taking on. The written assessment is yours regardless of what you decide next." },
   { q: "What actually happens when a model gets deprecated?", a: "We track announced retirement dates for every model in your systems. Before the deadline we migrate to the replacement, re-test against your real cases, adjust prompts where behaviour has shifted, and check outputs against real cases before calling it done. It's included on Standard and Partner plans." },
   { q: "How is this different from a normal software support contract?", a: "Traditional maintenance is mostly about keeping something running. AI maintenance adds keeping it correct, accuracy review, tuning, and model migrations. A system can be running perfectly and producing worse answers than it did in March, and only the second kind of attention catches that." },
   { q: "Who do we contact, and how fast will you respond?", a: "A named engineer who knows your setup, reachable on email and a shared Slack or WhatsApp channel. Response commitments are in the table above and they're in the contract, not just on this page." },
@@ -500,9 +500,9 @@ export default function AiMonitoringMaintenanceClient() {
                 <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-4">
                   Rescue &amp; Takeover
                 </div>
-                <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">We take on other people&apos;s systems, and it&apos;s a third of what we do</h2>
+                <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">We take on systems other people built</h2>
                 <p className="text-slate-600 leading-relaxed mb-8 max-w-[700px]">
-                  Your developer went quiet. The agency that built it doesn&apos;t do maintenance. The person who owned it left and took the context with them. The automation has been broken for two weeks and nobody can find where it runs. That&apos;s a normal Monday and it&apos;s a normal engagement. Here&apos;s how it goes.
+                  Your developer went quiet. The agency that built it doesn&apos;t do maintenance. The person who owned it left and took the context with them. The automation has been broken for two weeks and nobody can find where it runs. Here&apos;s how a takeover goes. If your developer has just gone quiet, work through our <Link href="/services/software-project-rescue" className="font-bold text-[#7C3AED] hover:underline">first-48-hours checklist</Link> first.
                 </p>
 
                 <div className="flex flex-col gap-5 mb-8">
