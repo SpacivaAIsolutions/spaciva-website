@@ -100,7 +100,7 @@ const DATA: GuideData = {
       heading: "A worked example, where the freelancer wins",
       body: (
         <>
-          <p>This example is made up, and the quotes aren&apos;t our prices. A wholesaler spends 12 hours a week copying orders from email into its stock system. Automation should save 8 of those hours, because someone still checks the odd ones. That&apos;s 8 × 50 × $37, or $14,800 a year.</p>
+          <p>This example is made up, and the quotes aren&apos;t our prices. For real ones, see <Link href="/guides/ai-automation-cost">what 14 firms charge</Link>. A wholesaler spends 12 hours a week copying orders from email into its stock system. Automation should save 8 of those hours, because someone still checks the odd ones. That&apos;s 8 × 50 × $37, or $14,800 a year.</p>
           <PlainTable
             head={["First-year cost", "Freelancer", "Agency", "In-house hire"]}
             rows={[
