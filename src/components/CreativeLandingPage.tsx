@@ -7,6 +7,7 @@ import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import FaqAccordion from "@/components/FaqAccordion";
 import TrustStrip from "@/components/TrustStrip";
 import CaseStudyCards from "@/components/CaseStudyCards";
+import { GUIDES } from "@/lib/navigation";
 import {
   ArrowRight, Sparkles, Code2, Cpu, ShieldCheck,
   CheckCircle2, Building2, Factory,
@@ -441,6 +442,35 @@ function IndustriesSection() {
   );
 }
 
+// Links the newest guides from the homepage, the page search engines revisit most, so a new
+// guide is found without waiting for the /guides index to be crawled again.
+function GuidesSection() {
+  return (
+    <section id="guides" className="px-6 md:px-12 max-w-7xl mx-auto pb-16 md:pb-24">
+      <div className="text-center mb-12">
+        <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-4 text-[#0F172A]">Latest Guides</h2>
+        <p className="text-[#334155] font-medium">What things cost, and how to choose, before you talk to anyone.</p>
+      </div>
+      <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {GUIDES.slice(0, 6).map((g) => (
+          <li key={g.href}>
+            <Link
+              href={g.href}
+              className="group flex flex-col h-full bg-white p-6 rounded-3xl border border-[#E2E8F0] shadow-sm hover:shadow-lg hover:border-[#C4B5FD] transition-all"
+            >
+              <h3 className="text-lg font-bold text-[#0F172A] mb-2 group-hover:text-[#7C3AED] transition-colors">{g.title}</h3>
+              <p className="text-[#334155] leading-relaxed">{g.desc}</p>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p className="text-center mt-10">
+        <Link href="/guides" className="font-bold text-[#7C3AED] hover:underline">See all {GUIDES.length} guides</Link>
+      </p>
+    </section>
+  );
+}
+
 const FAQ_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -531,6 +561,7 @@ export default function CreativeLandingPage() {
         <PartnersSection />
         <WhyChooseUsSection />
         <IndustriesSection />
+        <GuidesSection />
         <FAQSection />
         <CTASection />
       </div>
