@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import Footer from "@/components/Footer";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
+import { PlainTable } from "@/components/AiDevelopmentPage";
 
 function cn(...c: (string | undefined | false)[]) {
   return c.filter(Boolean).join(" ");
@@ -17,7 +18,8 @@ function Source({ href, children }: { href: string; children: ReactNode }) {
   return <a href={href} target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">{children}</a>;
 }
 
-// Every platform claim on this page was checked against these pages on 30 December 2026.
+// Platform claims were checked against these pages on 30 December 2026. Browser support,
+// the middle options, private app rules, and company results were checked on 1 January 2027.
 const SRC = {
   webPush: "https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/",
   safari26: "https://webkit.org/blog/17333/webkit-features-in-safari-26-0/",
@@ -37,7 +39,12 @@ const SRC = {
   install: "https://web.dev/learn/pwa/installation",
   bubblewrap: "https://developer.chrome.com/docs/android/trusted-web-activity/quick-start",
   reactNative: "https://reactnative.dev/",
-  flutter: "https://flutter.dev/development",
+  flutter: "https://flutter.dev/multi-platform",
+  capacitor: "https://capacitorjs.com/docs/web/progressive-web-apps",
+  appleCustom: "https://support.apple.com/guide/deployment/distribute-custom-apps-dep0113f6e18/web",
+  googlePrivate: "https://support.google.com/googleplay/work/answer/6145139?hl=en",
+  rakuten: "https://web.dev/case-studies/rakuten-24",
+  twitter: "https://web.dev/case-studies/twitter",
 };
 
 type Bucket = "native" | "pwa";
@@ -89,10 +96,18 @@ const COMPARISON: { label: string; pwa: ReactNode; native: ReactNode; nativeWins
   { label: "Notifications", pwa: <>Yes on Android. On iPhone, <Source href={SRC.push}>only once it&apos;s on the Home Screen</Source></>, native: "Yes, on both", nativeWins: true },
   { label: "Device access", pwa: "Camera, photos, and location while it's open", native: "Those plus Bluetooth, NFC, and location in the background", nativeWins: true },
   { label: "App store presence", pwa: "None by default. Google Play is possible with packaging; Apple is hard", native: "Yes, on both stores", nativeWins: true },
+  { label: "Found through Google", pwa: "Yes, for any page that doesn't need a login", native: "The store listing can be found, but usually not the screens inside the app", nativeWins: false },
   { label: "iPhone limits", pwa: "Installed by hand; no Bluetooth, NFC, or background sync", native: "Few, but Apple must approve the app", nativeWins: true },
   { label: "Speed", pwa: "Fast enough for forms, lists, and dashboards", native: "Better for games, video editing, and heavy graphics", nativeWins: true },
   { label: "Works on desktop", pwa: "Yes, same build", native: "Usually separate work", nativeWins: false },
   { label: "Installation", pwa: "Open a link, then add to Home Screen", native: "Store download, which everyone knows", nativeWins: true },
+];
+
+const FOUR_ROUTES: ReactNode[][] = [
+  ["PWA", "A website people can install. No store listing unless you package it for Google Play", "Staff tools, portals, and field forms used on phones and computers"],
+  ["Web app in a native wrapper", <>A web app packaged for both stores with a tool such as <Source href={SRC.capacitor}>Capacitor</Source>, which can also run it as a PWA. Apple may turn it down</>, "A web app that needs a store listing or a few extra phone features"],
+  ["Cross-platform app", <>One project that makes an iPhone and an Android app, built with <Source href={SRC.reactNative}>React Native</Source> or <Source href={SRC.flutter}>Flutter</Source>. Can go in both stores</>, "A public app that needs the phone's hardware, without paying for two separate builds"],
+  ["Fully native app", "Separate iPhone and Android apps. Can go in both stores", "Games, heavy graphics, and products that depend on the newest phone features"],
 ];
 
 const PROS_CONS: { title: string; pros: string[]; cons: string[] }[] = [
@@ -137,6 +152,7 @@ const FAQS: { q: string; a: string; link?: { href: string; label: string }; link
   { q: "Can it work with no internet?", a: "Yes, when it's designed for it from the start. Data is cached for reading and changes queue locally until there's signal. Decide what works offline screen by screen at the start, because adding it later can mean rebuilding much of the app." },
   { q: "Can it use the camera and scan barcodes?", a: "Yes. A PWA can scan barcodes and QR codes with the phone's camera on both iPhone and Android. A separate Bluetooth scanner is different: Safari doesn't support Web Bluetooth, so if your team uses one with iPhones, say so early." },
   { q: "Can we get a PWA into the App Store or Google Play?", a: "Google Play, yes: Google has a tool called Bubblewrap that packages a PWA as an Android app. Apple's App Store is harder. Its guidelines say an app should offer more than a repackaged website, so a thin wrapper can be rejected. If being in Apple's store matters to your business, plan for a native app." },
+  { q: "Does a staff app have to be in a public app store?", a: "No. A PWA only needs a link and a login. A native app can also be private: Apple and Google both let a company share an app with its own staff without a public listing. Apple still reviews each version of a private app, and says that usually takes one to two days." },
   { q: "How much cheaper is it than a native app?", a: "It depends on the app, so be wary of a fixed percentage. The saving comes from having one build instead of two, no store releases to manage, and one version to maintain. Native apps can also share code between iPhone and Android with tools such as React Native or Flutter, which narrows the gap. Ask for both quotes on the same written scope." },
   { q: "What if we need a native app later?", a: "Building the PWA first can be a cheap way to find out whether you do. You'll see which features people use, and a native app can often reuse the same server and data. The screens themselves will need building again. If you already know you need Bluetooth on iPhone or tracking in the background, skip this step and go native." },
   { q: "Do you build native apps?", a: "No. We build progressive web apps and web applications, and we'll tell you if you need native so you can find a specialist." },
@@ -152,7 +168,7 @@ const ARTICLE_SCHEMA = {
   author: { "@type": "Organization", name: "Spaciva AI", url: "https://www.spaciva.tech" },
   publisher: { "@type": "Organization", name: "Spaciva AI", url: "https://www.spaciva.tech" },
   datePublished: "2026-08-25",
-  dateModified: "2026-12-30",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://www.spaciva.tech/guides/pwa-vs-native-app",
 };
 
@@ -284,7 +300,7 @@ function FAQItem({ faq }: { faq: typeof FAQS[0] }) {
 
 export default function PwaVsNativeClient() {
   return (
-    <div className="min-h-screen bg-white text-[#0F172A] overflow-x-clip selection:bg-[#7C3AED]/20 selection:text-[#7C3AED] font-sans">
+    <div className="min-h-screen bg-white text-[#0F172A] overflow-x-clip selection:bg-[#7C3AED]/20 selection:text-[#7C3AED]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ARTICLE_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
@@ -317,7 +333,7 @@ export default function PwaVsNativeClient() {
             We build progressive web apps. We don&apos;t build native apps. That&apos;s why the first three questions send you elsewhere. We&apos;d rather you knew now.
           </p>
           <p className="mt-4 text-sm text-slate-500">
-            By the Spaciva AI team · Published <time dateTime="2026-08-25">25 August 2026</time> · Last reviewed <time dateTime="2026-12-30">30 December 2026</time>
+            By the Spaciva AI team · Published <time dateTime="2026-08-25">25 August 2026</time> · Last reviewed <time dateTime="2027-01-01">1 January 2027</time>
           </p>
         </div>
       </section>
@@ -327,7 +343,7 @@ export default function PwaVsNativeClient() {
         <div className="max-w-5xl mx-auto px-5 lg:px-10">
           <div className="max-w-2xl mb-12">
             <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">PWA vs native app: the main differences</h2>
-            <p className="text-lg text-slate-600">Bold marks the rows where native is better. Platform details were checked on 30 December 2026 and can change with each phone update.</p>
+            <p className="text-lg text-slate-600">Bold marks the rows where native is better. Platform details were last checked on 1 January 2027 and can change with each phone update.</p>
           </div>
 
           <div className="overflow-x-auto rounded-2xl border border-[#E2E8F0]">
@@ -382,12 +398,41 @@ export default function PwaVsNativeClient() {
       {/* What a PWA actually is — short, prose, three paragraphs */}
       <section className="py-16 md:py-20 border-t border-[#E2E8F0]">
         <div className="max-w-[720px] mx-auto px-5 lg:px-10 text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-8 text-slate-900">The plain version</h2>
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-8 text-slate-900">What is a PWA?</h2>
           <div className="text-slate-600 text-lg leading-relaxed text-left space-y-5">
             <p>A progressive web app is a website built so it behaves like an app. Your team opens a link once, taps &quot;add to home screen,&quot; and from then on it has an icon, opens full-screen without the browser&apos;s address bar, can work when there&apos;s no signal, and can send notifications.</p>
             <p>There&apos;s no store approval and no separate build for iPhone and Android. When you publish a change, people get it the next time they open or reload the app, so you don&apos;t have old versions to support for months.</p>
             <p>It isn&apos;t an easy way into Apple&apos;s App Store, and it can&apos;t reach every part of the phone. Those two limits are where the five questions above come from.</p>
           </div>
+        </div>
+      </section>
+
+      {/* The middle options — most ranking guides cover these, and some readers need one */}
+      <section className="py-16 md:py-20 bg-slate-50 border-t border-[#E2E8F0]">
+        <div className="max-w-5xl mx-auto px-5 lg:px-10">
+          <div className="max-w-2xl mb-10">
+            <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Is there something between a PWA and a native app?</h2>
+            <p className="text-lg text-slate-600">Yes, two things. If someone quotes you for a &quot;hybrid&quot; or &quot;cross-platform&quot; app, it&apos;s one of the middle rows here.</p>
+          </div>
+          <PlainTable head={["Option", "What it is", "Good for"]} rows={FOUR_ROUTES} />
+          <div className="text-slate-600 leading-relaxed max-w-[720px] space-y-4">
+            <p>A wrapper won&apos;t rescue a weak website. Apple&apos;s <Source href={SRC.guidelines}>review guidelines</Source> say an app should be more than a repackaged website, so it needs to do something useful that the site doesn&apos;t.</p>
+            <p>You can also use two of these together. Start with a PWA, see what people use, and add a store app later if they ask for one. We build the first row only. For the other three, hire a mobile specialist.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Private apps and real companies — answers the staff-app search directly */}
+      <section className="py-16 md:py-20 border-t border-[#E2E8F0]">
+        <div className="max-w-[720px] mx-auto px-5 lg:px-10 text-slate-600 text-lg leading-relaxed space-y-5">
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-8 text-slate-900">Do you need a native app for your own staff?</h2>
+          <p>Usually not. If the job is filling in forms, checking stock, approving requests, or looking up a customer, a PWA covers it, and all you have to send people is a link.</p>
+          <p>Choose native for staff if they need location tracking with the phone locked, or if iPhone users have to connect Bluetooth equipment or read NFC tags. You won&apos;t have to put it in the public store. Apple lets companies <Source href={SRC.appleCustom}>share custom apps privately</Source> through Apple Business, and Google offers <Source href={SRC.googlePrivate}>private apps</Source> for organisations. Apple still reviews every version, so updates aren&apos;t instant.</p>
+
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight pt-10 mb-8 text-slate-900">Which companies have used a PWA?</h2>
+          <p><span className="font-bold text-slate-900">Rakuten 24</span>, an online store, couldn&apos;t justify the time and cost of separate iPhone and Android apps, so it made its website installable. Customers who installed it <Source href={SRC.rakuten}>bought 150% more each</Source> than those who didn&apos;t. Keen customers are also more likely to install an app, so the PWA can&apos;t take all the credit.</p>
+          <p><span className="font-bold text-slate-900">Twitter</span>, now X, made its PWA the standard mobile website in 2017 and kept its native apps. The PWA was a <Source href={SRC.twitter}>600KB download, against 23.5MB</Source> for the Android app. That&apos;s using both: a light version for everyone, and a full app for people who want one.</p>
+          <p>Both stories come from Google, which promotes PWAs. Both are also much larger than most businesses reading this, so use them as proof that it works and not as a forecast.</p>
         </div>
       </section>
 

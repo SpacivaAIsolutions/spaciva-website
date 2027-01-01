@@ -463,6 +463,9 @@ export default function InventoryManagementClient() {
                 <Link href="/services/workflow-automation" className="font-bold text-[#7C3AED] hover:underline">workflow automation</Link>{" "}
                 and is often cheaper as its own scope. If your problem is entirely &quot;these two systems don&apos;t talk,&quot; say so on the call, that&apos;s a smaller project than anything on this page and we&apos;ll price it that way. If the two are Shopify and QuickBooks, start with <Link href="/guides/shopify-quickbooks-inventory-sync" className="font-bold text-[#7C3AED] hover:underline">our Shopify and QuickBooks stock sync guide</Link>.
               </p>
+              <p className="mt-4 text-slate-600 max-w-[680px]">
+                Counting or picking on phones? Our guide to <Link href="/guides/pwa-vs-native-app" className="font-bold text-[#7C3AED] hover:underline">PWAs and native apps</Link> shows which one a warehouse team needs.
+              </p>
             </section>
 
             {/* Before and after — light throughout, a week day by day */}
