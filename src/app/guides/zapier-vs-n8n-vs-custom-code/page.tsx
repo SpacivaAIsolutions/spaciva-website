@@ -159,6 +159,7 @@ const DATA: GuideData = {
           <p>Custom code has no charge per step, but you pay more at the start and you still need hosting and an owner. It makes sense when you have to match messy records by unusual rules or keep many systems in agreement.</p>
           <p>Our <Link href="/case-studies/unified-accounting">unified accounting project</Link> is an example. It connects 12+ accounting and ERP platforms through one layer, and it cut manual data entry by 70%.</p>
           <p>On cost alone, custom code loses at small volumes. Our own monitoring plans start at $249 a month after the first month, which is more than the whole Zapier bill in the 2,000-order example.</p>
+          <p>If people need screens to work in, not only steps running in the background, compare <Link href="/guides/retool-vs-custom-internal-tools">Retool and custom internal tools</Link> instead.</p>
         </>
       ),
     },
