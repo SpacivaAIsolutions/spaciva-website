@@ -738,7 +738,7 @@ export default function ClientPortalsClient() {
             <p className="-mt-8 mb-16 text-slate-600 max-w-[680px]">
               Related guide:{" "}
               <Link href="/guides/ux-for-internal-software" className="font-bold text-[#7C3AED] hover:underline">UX design for internal tools</Link>
-              , why software people have to use gets avoided, and how to design portals clients actually adopt.
+              , why software people have to use gets avoided, and how to design portals clients actually adopt. If clients will mostly use it on their phones, see whether you need <Link href="/guides/pwa-vs-native-app" className="font-bold text-[#7C3AED] hover:underline">a PWA or a native app</Link>.
             </p>
 
             {/* FAQ — two-column plain list, no accordion, Template B's signature */}

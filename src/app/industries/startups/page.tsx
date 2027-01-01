@@ -54,6 +54,7 @@ const DATA: IndustryData = {
     { title: "After launch", desc: "A monthly plan with a named engineer for fixes, updates, and small features while you find product-market fit.", href: "/services/ai-monitoring-maintenance" },
   ],
   guide: { lead: "Adding AI to your product?", label: "Read how to choose between RAG, fine-tuning, and prompting", href: "/guides/rag-vs-fine-tuning-vs-prompting" },
+  seeAlso: { lead: "Deciding between a web app and an app store app?", label: "Compare a PWA with a native app", href: "/guides/pwa-vs-native-app" },
   proof: {
     intro: "Two production platforms we designed and built end to end, with the numbers our clients measured.",
     studies: ["unified-accounting", "partsflow"],
