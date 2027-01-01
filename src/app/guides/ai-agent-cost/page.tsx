@@ -183,7 +183,7 @@ const DATA: GuideData = {
             <li>Do we own the code, the instructions, and the test cases?</li>
             <li>Could we rent something that does this?</li>
           </ol>
-          <p>If you don&apos;t know what to build yet, paid scoping can help. Our <Link href="/services/discovery-sprint">discovery sprint</Link> is $1,200, and it comes off the price if you build with us.</p>
+          <p>If you don&apos;t know what to build yet, paid scoping can help. Our <Link href="/services/discovery-sprint">discovery sprint</Link> is $1,200, and it comes off the price if you build with us. You can compare that with <Link href="/guides/discovery-sprint-cost">21 other firms&apos; discovery prices</Link>.</p>
         </>
       ),
     },

@@ -84,6 +84,7 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "What a Discovery Sprint Costs", href: "/guides/discovery-sprint-cost", desc: "Published prices from 21 firms, whether the fee comes off the build, and when you can skip it.", published: "2027-01-01" },
   { title: "Retool or Custom Internal Tools", href: "/guides/retool-vs-custom-internal-tools", desc: "What Retool costs at 10 to 100 people, when a custom build costs less, and what you can take if you leave.", published: "2027-01-01" },
   { title: "What UK Public Bodies Pay for AI and Chatbots", href: "/guides/uk-public-sector-ai-costs", desc: "140 published contracts for chatbots and AI note-taking tools, with the price and supplier of each.", published: "2027-01-01" },
   { title: "What to Automate First in a Small Business", href: "/guides/what-to-automate-first", desc: "Four questions for choosing, what your software may already do, and six everyday jobs ranked.", published: "2027-01-01" },
