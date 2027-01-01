@@ -77,7 +77,7 @@ const DATA: GuideData = {
               [<Ext key="f" href="https://quickdrawsw.com/pricing">Quick Draw</Ext>, "$400", "$4,800", "2"],
               [<Ext key="f" href="https://thefrontkit.com/services/product-studio">thefrontkit</Ext>, "$490", "$5,880", "Up to 5"],
               [<Ext key="f" href="https://swyftdev.com/care-plans">SwyftDev</Ext>, "From $750", "$9,000", "Up to 2"],
-              [<Ext key="f" href="https://programmingagency.com/maintenance">ProgrammingAgency</Ext>, "$990", "$11,880", "10"],
+              [<Ext key="f" href="https://programmingagency.com/maintenance">Programming<wbr />Agency</Ext>, "$990", "$11,880", "10"],
               [<Ext key="f" href="https://squadload.com/en/services/care-plans">Squadload</Ext>, "From $1,300", "$15,600", "Not stated"],
               [<Ext key="f" href="https://sociilabs.com/care-plan">SociiLabs</Ext>, "$2,000", "$24,000", "Up to 30"],
             ]}
