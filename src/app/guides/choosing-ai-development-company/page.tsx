@@ -34,6 +34,7 @@ const DATA: GuideData = {
   intro:
     "Almost any company can show you an AI demo that works. The hard part is what happens with your messy data, six months later. These questions help you find out before you sign. We sell this work, so ask us the same ones.",
   published: "2026-12-29",
+  updated: "2026-12-31",
   sections: [
     {
       heading: "Before you contact anyone",
@@ -83,6 +84,19 @@ const DATA: GuideData = {
         <>
           <p><strong>8. Who will do the work?</strong> Ask to meet them before you sign. Also ask what hours they work, and how you&apos;ll hear about problems.</p>
           <p><strong>9. Can we see something similar, and what went wrong on it?</strong> Someone who has run a system for real can tell you what broke and how they fixed it. If everything went perfectly, ask again.</p>
+        </>
+      ),
+    },
+    {
+      heading: "If the company is in another country",
+      body: (
+        <>
+          <p>Tax, data, and ownership rules can change what an overseas quote really costs you, and they depend on where you are. Read the guide for your country before you compare prices:</p>
+          <ul className="list-disc pl-6 space-y-2 mb-5">
+            <li><strong>United Kingdom:</strong> <Link href="/guides/hire-ai-developers-in-india-from-uk">hiring AI developers in India from the UK</Link>.</li>
+            <li><strong>United States:</strong> <Link href="/guides/section-174-offshore-software-development">how Section 174 treats software built abroad</Link>, and <Link href="/services/ai-development-us">what working with us is like from the US</Link>.</li>
+            <li><strong>United Arab Emirates:</strong> <Link href="/guides/hire-ai-company-in-india-from-uae">hiring an AI company in India from the UAE</Link>.</li>
+          </ul>
         </>
       ),
     },

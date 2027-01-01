@@ -19,7 +19,7 @@ export type AiDevelopmentData = {
   headline: string;
   intro: ReactNode;
   areaServed: string[];
-  // Set on the UK and UAE pages, which sit under the main AI development page.
+  // Set on the US, UK, and UAE pages, which sit under the main AI development page.
   parent?: { name: string; slug: string };
   sections: { heading: string; body: ReactNode }[];
   faqs: { q: string; a: string }[];

@@ -593,7 +593,8 @@ export default function ErpSystemsClient() {
           </p>
           <p className="mt-4 text-slate-600 max-w-[720px]">
             Only need QuickBooks or Xero connected to something else? See{" "}
-            <Link href="/services/quickbooks-xero-integration" className="font-bold text-[#7C3AED] hover:underline">QuickBooks and Xero integration</Link>.
+            <Link href="/services/quickbooks-xero-integration" className="font-bold text-[#7C3AED] hover:underline">QuickBooks and Xero integration</Link>. Invoicing in the UAE? Read{" "}
+            <Link href="/guides/uae-e-invoicing-custom-software" className="font-bold text-[#7C3AED] hover:underline">what e-invoicing asks of your own software</Link>.
           </p>
         </div>
       </section>

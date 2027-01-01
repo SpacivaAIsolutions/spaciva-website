@@ -16,6 +16,7 @@ const FOOTER_LINKS: Record<string, { name: string; href?: string }[]> = {
     { name: "All Services", href: "/services" },
     { name: "Case Studies", href: "/case-studies" },
     { name: "Guides", href: "/guides" },
+    { name: "AI Development US", href: "/services/ai-development-us" },
     { name: "AI Development UK", href: "/services/ai-development-uk" },
     { name: "AI Development UAE", href: "/services/ai-development-uae" },
     { name: "Contact", href: "/contact" },
