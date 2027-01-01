@@ -62,7 +62,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>Automation is cheaper to build and close to free to run: a workflow that fires a thousand times a month costs much the same as one that fires ten. When it breaks, it breaks loudly and in the same place, which makes it easy to fix.</p>
-          <p>An agent costs more on both counts. Each run calls a model, so running cost scales with volume. Behaviour can drift as inputs change or models update, so it needs a test set, monitoring, and periodic tuning. None of that is a reason to avoid agents; it&apos;s a reason to use them only where the judgment is worth paying for. Plain automations need some care too. Here are <Link href="/guides/automation-maintenance">five common reasons they stop working</Link>.</p>
+          <p>An agent costs more on both counts. Each run calls a model, so running cost scales with volume. Behaviour can drift as inputs change or models update, so it needs a test set, monitoring, and periodic tuning. None of that is a reason to avoid agents; it&apos;s a reason to use them only where the judgment is worth paying for. We&apos;ve compared <Link href="/guides/ai-agent-cost">what an AI agent costs to build, run, or rent</Link>. Plain automations need some care too. Here are <Link href="/guides/automation-maintenance">five common reasons they stop working</Link>.</p>
         </>
       ),
     },

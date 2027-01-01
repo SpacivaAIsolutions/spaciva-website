@@ -84,6 +84,7 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "What an AI Agent Costs to Build and Run", href: "/guides/ai-agent-cost", desc: "Nine firms' published prices, a worked monthly bill, and when renting an agent is cheaper than building one.", published: "2027-01-01" },
   { title: "What AI Automation Costs a Small Business", href: "/guides/ai-automation-cost", desc: "Published prices from 14 firms, what you'll pay every month, and the sums that show when it isn't worth it.", published: "2026-12-31" },
   { title: "Hiring AI Developers in India From the UK", href: "/guides/hire-ai-developers-in-india-from-uk", desc: "UK GDPR, VAT, R&D tax relief, and code ownership when your AI team is overseas, with questions to send any supplier.", published: "2026-12-31" },
   { title: "Offshore Software Development and Section 174", href: "/guides/section-174-offshore-software-development", desc: "How US tax rules treat software built abroad, worked through on a small project, and what to ask your CPA.", published: "2026-12-31" },
