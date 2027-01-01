@@ -84,6 +84,7 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "What UK Public Bodies Pay for AI and Chatbots", href: "/guides/uk-public-sector-ai-costs", desc: "140 published contracts for chatbots and AI note-taking tools, with the price and supplier of each.", published: "2027-01-01" },
   { title: "What to Automate First in a Small Business", href: "/guides/what-to-automate-first", desc: "Four questions for choosing, what your software may already do, and six everyday jobs ranked.", published: "2027-01-01" },
   { title: "What an AI Agent Costs to Build and Run", href: "/guides/ai-agent-cost", desc: "Nine firms' published prices, a worked monthly bill, and when renting an agent is cheaper than building one.", published: "2027-01-01" },
   { title: "What AI Automation Costs a Small Business", href: "/guides/ai-automation-cost", desc: "Published prices from 14 firms, what you'll pay every month, and the sums that show when it isn't worth it.", published: "2026-12-31" },

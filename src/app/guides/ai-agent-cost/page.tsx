@@ -80,6 +80,7 @@ const DATA: GuideData = {
             ]}
           />
           <p>The word &quot;agent&quot; covers very different things here. At one end it&apos;s a chatbot with a link to your CRM. At the other, it&apos;s software trusted to act alone, with a record of every decision. Before you compare two prices, compare what each agent is allowed to do.</p>
+          <p>Large organisations pay far more. We also collected <Link href="/guides/uk-public-sector-ai-costs">140 UK public sector contracts</Link> for chatbots and AI note-taking tools, with the price of each.</p>
         </>
       ),
     },
