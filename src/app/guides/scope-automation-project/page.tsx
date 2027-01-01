@@ -105,7 +105,7 @@ const DATA: GuideData = {
       heading: "What paid discovery should include",
       body: (
         <>
-          <p>Some agencies sell discovery as a separate first step, so you can stop when it ends. Ours, for example, is a fixed $1,200 and takes one to two weeks.</p>
+          <p>Some agencies sell discovery as a separate first step, so you can stop when it ends. Ours, for example, is a fixed $1,200 and takes one to two weeks. We also compared <Link href="/guides/discovery-sprint-cost">what 21 firms charge for discovery</Link>.</p>
           <p>Whoever you ask, get these points in writing first:</p>
           <PlainTable
             head={["Ask about", "What you want to hear"]}

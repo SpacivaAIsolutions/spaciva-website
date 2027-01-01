@@ -119,7 +119,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>For one clear process, usually not. A short call and a <Link href="/guides/scope-automation-project">one-page description of the job</Link> should be enough for a quote. For anything that crosses several systems, paid scoping can stop you buying the wrong thing.</p>
-          <p>Prices run from £499 at HeyBRB and $500 at <Ext href="https://automatenexus.com/pilot">AutomateNexus</Ext> to $4,000 at 2V Automation for a team of 21 to 50, and £6,000 at Augustova. Check whether the fee comes off the build. At AutomateNexus, Tenaxity, AI Agency Plus, and Augustova it does, though most set a time limit. At HeyBRB it doesn&apos;t. Our <Link href="/services/discovery-sprint">discovery sprint</Link> is $1,200, and it comes off the price if you build with us.</p>
+          <p>Prices run from £499 at HeyBRB and $500 at <Ext href="https://automatenexus.com/pilot">AutomateNexus</Ext> to $4,000 at 2V Automation for a team of 21 to 50, and £6,000 at Augustova. Check whether the fee comes off the build. At AutomateNexus, Tenaxity, AI Agency Plus, and Augustova it does, though most set a time limit. At HeyBRB it doesn&apos;t. Our <Link href="/services/discovery-sprint">discovery sprint</Link> is $1,200, and it comes off the price if you build with us. For software projects in general, see <Link href="/guides/discovery-sprint-cost">what 21 firms charge for discovery</Link>.</p>
         </>
       ),
     },

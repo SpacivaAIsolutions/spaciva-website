@@ -280,7 +280,7 @@ export default function DiscoverySprintClient() {
             <div className="pt-2">
               <AnimatedCtaButton href="/contact" label="Book a discovery sprint" hoverLabel="Let's Talk" size="lg" />
             </div>
-            <p className="mt-4 text-sm text-slate-500">If you build with us, the sprint fee comes off the build.</p>
+            <p className="mt-4 text-sm text-slate-500">If you build with us, the sprint fee comes off the build. See <Link href="/guides/discovery-sprint-cost" className="font-bold text-[#7C3AED] hover:underline">what 21 other firms charge for discovery</Link>.</p>
           </div>
         </div>
       </section>
