@@ -41,7 +41,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>Hire a freelancer for one small, clear job that you can check yourself. Hire an AI automation agency when the work crosses several systems, or when a breakdown would hurt and you need someone on call to fix it. Hire in-house when you have a steady flow of automation work, enough to fill a full-time job for years.</p>
-          <p>If the task takes less than about three hours a week, you may not need any of them. Check whether the software you already pay for can do it first.</p>
+          <p>If the task takes less than about three hours a week, you may not need any of them. Check whether <Link href="/guides/what-to-automate-first">the software you already pay for can do it</Link> first.</p>
         </>
       ),
     },

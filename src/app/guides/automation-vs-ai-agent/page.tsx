@@ -70,7 +70,7 @@ const DATA: GuideData = {
       heading: "Why we usually start with automation",
       body: (
         <>
-          <p>Automating the predictable steps first is cheaper, it works immediately, and it shows exactly which one or two steps genuinely need an agent. That&apos;s a far better basis for the decision than guessing upfront, and it means the agent, if you need one, is built around a process that already runs.</p>
+          <p>Automating the predictable steps first is cheaper, it works immediately, and it shows exactly which one or two steps genuinely need an agent. That&apos;s a far better basis for the decision than guessing upfront, and it means the agent, if you need one, is built around a process that already runs. If you have several processes to choose from, here&apos;s <Link href="/guides/what-to-automate-first">how to pick the first one</Link>.</p>
           <p>Two adjacent cases are often mistaken for either. If you need a system to <em>answer questions</em> rather than run a process, that&apos;s a <Link href="/services/rag-chatbot-development">RAG chatbot</Link>. If what you need is invoices and contracts read and posted into your systems, that&apos;s <Link href="/services/document-invoice-processing">document processing</Link>. And if your team wants help looking things up and drafting while a person stays in charge, that&apos;s an <Link href="/services/ai-assistants">AI assistant</Link>.</p>
         </>
       ),

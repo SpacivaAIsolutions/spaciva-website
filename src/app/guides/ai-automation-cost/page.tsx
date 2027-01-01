@@ -159,7 +159,7 @@ const DATA: GuideData = {
             <li>The process changes every few weeks. Settle it, then automate it.</li>
             <li>Nobody can write the steps down. Software can&apos;t follow rules that only exist in someone&apos;s head.</li>
           </ul>
-          <p>If the job is simple, try building it yourself in Zapier, Make, or n8n before you pay anyone.</p>
+          <p>If the job is simple, try building it yourself in Zapier, Make, or n8n before you pay anyone. Our guide to <Link href="/guides/what-to-automate-first">what to automate first</Link> lists jobs your software may already do.</p>
         </>
       ),
     },
