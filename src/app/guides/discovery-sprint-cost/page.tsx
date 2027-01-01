@@ -83,7 +83,7 @@ const DATA: GuideData = {
               [<Ext key="f" href="https://somniotech.com/pricing">Somnio Tech</Ext>, "$5,000", "Not stated", "Yes, within 30 days"],
               [<Ext key="f" href="https://www.bolderapps.com/offers/discovery-sprint">Bolder Apps</Ext>, "From $5,000", "2 to 4 weeks", "Not stated"],
               [<Ext key="f" href="https://frenchydigital.com/blog/app-development-consulting-los-angeles-discovery-phase-2026">Frenchy Digital</Ext>, "$9,000 to $22,000", "2 to 4 weeks", "Not stated"],
-              [<Ext key="f" href="https://7linternational.com/blog/the-discovery-phase-for-enterprise-software">7L International</Ext>, "$15,000 to $60,000, for large companies", "3 to 8 weeks", "Not stated"],
+              [<Ext key="f" href="https://7linternational.com/blog/the-discovery-phase-for-enterprise-software">7L International</Ext>, "$15,000 to $60,000, for big systems", "3 to 8 weeks", "Not stated"],
             ]}
           />
           <p>&quot;Not stated&quot; means the page we read doesn&apos;t say. Ask, because the answer may still be yes.</p>
@@ -98,7 +98,7 @@ const DATA: GuideData = {
           <PlainTable
             head={["Firm", "Price", "Time", "Fee off the build?"]}
             rows={[
-              [<Ext key="f" href="https://codeleap.co.uk/services/product-discovery/">CodeLeap</Ext>, "From £1,500. From £5,000 with a clickable prototype", "1 to 2 weeks", "Yes, on a build of £5,000 or more started within 60 days"],
+              [<Ext key="f" href="https://codeleap.co.uk/services/product-discovery/">CodeLeap</Ext>, "From £1,500. From £5,000 with a clickable prototype", "1 to 2 weeks", "Yes, within 60 days, on a build of £5,000 or more"],
               [<Ext key="f" href="https://magora-systems.com/discovery-phase/">Magora</Ext>, "From £3,000", "2 to 4 weeks", "Not stated"],
               [<Ext key="f" href="https://customsoftwaredevelopmentfirm.co.uk/pricing/">Custom Software Development Firm</Ext>, "£3,000 to £8,000. £6,000 to £15,000 for an ERP system", "1 to 2 weeks. 2 to 4 for ERP", "Not stated"],
               [<Ext key="f" href="https://pixelfield.co.uk/custom-software/">Pixelfield</Ext>, "£3,000 to £10,000", "1 to 3 weeks", "Not stated"],
