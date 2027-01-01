@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme inline {
+  /* font-sans is Tailwind's default body font. Without this line, pages using it
+     showed the system font instead of Geist. */
+  --font-sans: var(--font-geist), sans-serif;
   --color-navy: #0B1F3A;
   --color-navy-mid: #153252;
   --color-sky: #EEF4FF;
