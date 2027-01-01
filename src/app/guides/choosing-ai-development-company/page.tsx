@@ -73,7 +73,7 @@ const DATA: GuideData = {
       heading: "Questions about money and ownership",
       body: (
         <>
-          <p><strong>6. What&apos;s in the price, and what isn&apos;t?</strong> Ask about model usage, hosting, fixes after launch, and changes to the scope. Two quotes that look far apart often include different things.</p>
+          <p><strong>6. What&apos;s in the price, and what isn&apos;t?</strong> Ask about model usage, hosting, fixes after launch, and changes to the scope. Two quotes that look far apart often include different things. For real examples, see <Link href="/guides/uk-public-sector-ai-costs">what UK public bodies agreed to pay</Link> in 140 contracts.</p>
           <p><strong>7. What do we own at the end?</strong> You want the code, the prompts, the test cases, and the documentation, running in accounts you control. Ask when ownership passes to you.</p>
         </>
       ),

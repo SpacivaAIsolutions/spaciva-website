@@ -90,7 +90,7 @@ const DATA: AiDevelopmentData = {
       body: (
         <>
           <p>Choose a UK company if you need people in the room, if your contracts or insurers require a UK supplier, or if personal data can&apos;t be seen from outside the country.</p>
-          <p>A remote team like ours fits when the work can be described and tested in writing, you want a fixed price, and calls in the morning are fine. Whoever you&apos;re considering, ask them the <Link href="/guides/choosing-ai-development-company">nine questions in our guide</Link>. If you&apos;re leaning towards an overseas team, read <Link href="/guides/hire-ai-developers-in-india-from-uk">what to check before hiring AI developers in India</Link>.</p>
+          <p>A remote team like ours fits when the work can be described and tested in writing, you want a fixed price, and calls in the morning are fine. Whoever you&apos;re considering, ask them the <Link href="/guides/choosing-ai-development-company">nine questions in our guide</Link>. To see what UK councils and NHS trusts agreed to pay other suppliers, read our <Link href="/guides/uk-public-sector-ai-costs">list of 140 public contracts</Link>. If you&apos;re leaning towards an overseas team, read <Link href="/guides/hire-ai-developers-in-india-from-uk">what to check before hiring AI developers in India</Link>.</p>
         </>
       ),
     },
