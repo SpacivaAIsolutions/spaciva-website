@@ -19,14 +19,19 @@ function cn(...c: (string | undefined | false)[]) {
   return c.filter(Boolean).join(" ");
 }
 
-const LAST_REVIEWED = "29 December 2026";
+const LAST_REVIEWED = "1 January 2027";
 
-// Meta pages opened on 30 December 2026. Recheck the claims that cite them when these pages change.
-const META_CHECKED = "30 December 2026";
+// Meta, HubSpot, and Shopify pages and the published agency prices were opened on 1 January 2027.
+// Recheck the claims that cite them when these pages change.
+const META_CHECKED = "1 January 2027";
 const META_US_MARKETING = "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits";
 const META_ACCOUNT_MODEL = "https://developers.facebook.com/documentation/business-messaging/whatsapp/account-model-evolution/";
 const META_LIMITS = "https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits";
 const META_POLICY = "https://whatsappbusiness.com/policy/";
+const META_AGENT_PRICING = "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/";
+const META_AGENT_LAUNCH = "https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/";
+const SHOPIFY_WHATSAPP_APP = "https://apps.shopify.com/whatsapp";
+const HUBSPOT_WHATSAPP = "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox";
 
 const WHAT_WE_BUILD = [
   { title: "Order and delivery updates", desc: "Confirmations, dispatch notices, and tracking sent automatically from your store, with the customer able to reply in the same thread and reach a person if something's wrong.", icon: Truck },
@@ -41,7 +46,7 @@ const WHAT_WE_BUILD = [
 
 const RULES = [
   { title: "Opt-in is mandatory", desc: "You need documented consent before messaging someone. It can be collected at checkout, on a form, via a QR code, or through a Click-to-WhatsApp ad, but it has to exist and it has to be recorded. We build the capture and the audit trail as part of the project, not as an afterthought." },
-  { title: "The 24-hour customer service window", desc: "When a customer messages you, a 24-hour window opens in which you can reply freely. Outside it, you can only reach them with a pre-approved template. This single rule shapes the entire design of a WhatsApp automation, and any vendor who hasn't mentioned it hasn't designed one." },
+  { title: "The 24-hour customer service window", desc: "When a customer messages you, a 24-hour window opens in which you can reply freely. Outside it, you can only reach them with a pre-approved template. This one rule shapes how every WhatsApp automation is designed, so ask any supplier how they'll handle it." },
   { title: "Templates need approval, and category matters", desc: "Outbound messages use templates that Meta reviews. They fall into marketing, utility, and authentication categories, and the category drives both what's permitted and what it costs. Getting an order update classified as marketing rather than utility is an expensive mistake, repeated at volume." },
   { title: "Quality rating and messaging limits", desc: "Meta sets one messaging limit across all your business numbers, and raises it partly on message quality. Each template is rated too, and one that people block, report, or ignore can be paused or disabled. A campaign that annoys people doesn't just underperform, it holds back what you can send later." },
   { title: "Business verification and display name", desc: "A new business can start conversations with up to 250 people in any 24 hours. Verifying your business with Meta is one way to raise that to 2,000. Your display name has to meet Meta's rules too. The verified badge, now a blue checkmark, is separate again, discretionary, and not something any vendor can promise you." },
@@ -64,16 +69,16 @@ const COST_LEVERS = [
 
 const PROCESS = [
   { step: "01", title: "Feasibility and cost model", duration: "2–3 days", desc: "We map the conversations you want to automate, check them against Meta's category and policy rules, and build the running-cost estimate. You get that model whether or not you hire us." },
-  { step: "02", title: "Account, number, and verification", duration: "Depends on Meta", desc: "Business verification, choosing and migrating the number, and BSP setup. We handle the submissions; the review timeline belongs to Meta and we won't pretend otherwise." },
+  { step: "02", title: "Account, number, and verification", duration: "Depends on Meta", desc: "Business verification, choosing and migrating the number, and setting up your WhatsApp provider. We handle the submissions. Meta decides how long its reviews take." },
   { step: "03", title: "Templates and opt-in", duration: "3–4 days", desc: "Templates written, categorised correctly, and submitted for approval. Opt-in capture built into your checkout, forms, or ads, with the consent record stored properly." },
   { step: "04", title: "Build and integrate", duration: "1–2 weeks", desc: "The conversation flows, the routing logic, the escalation rules, and the connections to your store, CRM, and helpdesk. Tested against real scenarios in a sandbox before a customer ever sees it." },
   { step: "05", title: "Launch on a limited audience", duration: "3–5 days", desc: "Live to a small segment first, watching quality rating, delivery, and how people actually reply. Problems at 200 recipients are cheap. The same problems at 20,000 can get your templates paused." },
-  { step: "06", title: "Monitor, tune, and re-cost", duration: "Ongoing", desc: "Delivery and read rates, quality rating, escalation rates, and spend per category tracked monthly. Templates revised as they underperform, and the cost model revisited when Meta changes its rates, which it does roughly quarterly." },
+  { step: "06", title: "Monitor, tune, and re-cost", duration: "Ongoing", desc: "Delivery and read rates, quality rating, escalation rates, and spend per category tracked monthly. Templates revised as they underperform, and the cost model checked each quarter, because Meta can change its rates on the first day of one." },
 ];
 
 const TOOL_GROUPS = [
   {
-    category: "Business Solution Providers", icon: Server, items: [
+    category: "WhatsApp API providers (BSPs)", icon: Server, items: [
       { name: "Twilio", icon: Server },
       { name: "360dialog", icon: Globe },
       { name: "Gupshup", icon: MessageSquare },
@@ -130,10 +135,10 @@ const TOOL_GROUPS = [
 ];
 
 const WHERE_WRONG = [
-  { title: "Building on an unofficial library", desc: "It's cheaper, it works, and then the number is banned with no appeal. Every contact who saved that number now has a dead line to your business. The saving is real until the day it isn't." },
+  { title: "Building on an unofficial library", desc: "It can be cheaper, but it breaks WhatsApp's terms. Meta can remove your access and bar your business from its WhatsApp products. You can appeal, but until you win, everyone who saved that number has no way to reach you on it." },
   { title: "Treating it as a broadcast channel", desc: "WhatsApp reaches people in a way email doesn't, which is exactly why misusing it is punished. Blocks and spam reports lower your template quality, and Meta can pause or disable the template. The channel gets less useful the more you abuse it." },
   { title: "Automating the conversations that need a person", desc: "A polished automated reply to an angry customer is worse than a slow human one. We'll tell you which categories to leave alone, and we'd rather leave them alone than automate them badly." },
-  { title: "Costing the build and not the run", desc: "A project quoted without a per-message model is a project whose real cost you'll discover in month three. That mattered less when every reply was free. Since October 2026, busy support numbers pay for theirs." },
+  { title: "Costing the build and not the run", desc: "If a quote leaves out Meta's message fees, you won't know the real cost until the bills arrive. That mattered less when every reply was free. Since October 2026, busy support numbers pay for theirs." },
 ];
 
 const FAQS = [
@@ -146,8 +151,20 @@ const FAQS = [
     a: "A platform is enough if you need a shared inbox, broadcasts, and simple menus, and someone on your team can run it. You need an agency when replies depend on live data in your store, CRM, or booking system, or when a wrong answer would be costly. If a platform covers you, we'll say so on the call.",
   },
   {
+    q: "How much does a WhatsApp automation agency charge?",
+    a: "Published setup prices run from about $1,000 for a simple build to £5,000 or more for a custom one, before Meta's message fees. We checked five firms' own price pages on 1 January 2027. Connecting a CRM is a common reason for a higher price. We quote a fixed price in writing once we know which messages and systems are involved.",
+  },
+  {
+    q: "Should we use Meta's own AI agent instead of hiring an agency?",
+    a: "Try it first if most of your questions are about products, prices, and opening hours. Meta says its Business Agent can answer questions, recommend products, book appointments, and pass a chat to a person. On the Business API it costs about 4 to 5 US cents a message, with no free monthly allowance. Consider a custom build when replies depend on your own systems or rules.",
+  },
+  {
+    q: "Can you connect WhatsApp to HubSpot or Shopify?",
+    a: "Yes, but check the built-in options first. HubSpot's own connection comes with Professional and Enterprise plans of Marketing Hub or Service Hub, and shares 1,000 template messages a month across your numbers. Meta has an official Shopify app for order updates and cart reminders that's free to install. We build the connection when those don't cover what you need.",
+  },
+  {
     q: "Can we send WhatsApp marketing messages to US customers?",
-    a: "Not at the moment. Meta's documentation says WhatsApp doesn't currently deliver marketing templates to US phone numbers, as checked on 30 December 2026. You can still reply to US customers who message you, and send approved order updates and reminders to those who opted in. For US promotions, use email or another channel.",
+    a: "Not at the moment. Meta's documentation says WhatsApp doesn't currently deliver marketing templates to US phone numbers, as checked on 1 January 2027. You can still reply to US customers who message you, and send approved order updates and reminders to those who opted in. For US promotions, use email or another channel.",
   },
   {
     q: "Can customers still reach a person?",
@@ -171,7 +188,7 @@ const FAQS = [
   },
   {
     q: "Do we need the official Business API?",
-    a: "For anything at scale, yes. Unofficial libraries and browser-automation tools breach Meta's terms and risk a permanent ban on your number with no appeal. We don't build on them at any price.",
+    a: "For anything at scale, yes. Unofficial libraries and browser-automation tools break WhatsApp's terms, and Meta can remove your access for using them. We don't build on them at any price.",
   },
   {
     q: "Can we message anyone, or do we need permission?",
@@ -187,15 +204,15 @@ const FAQS = [
   },
   {
     q: "Can you get us the verified badge?",
-    a: "We'll prepare and submit the application. The badge is now a blue checkmark, and it is at Meta's discretion and no vendor can promise it. Anyone who does is telling you something they can't deliver.",
+    a: "We'll prepare and submit the application, but Meta decides. The badge is now a blue checkmark, and no agency can promise it.",
   },
   {
-    q: "Which BSP should we use?",
-    a: "It depends on your volume, your destination countries, and how much markup you're willing to pay over Meta's base rate. We'll recommend one and explain why. You contract with them directly, so you're never locked into a provider through us.",
+    q: "Which WhatsApp API provider (BSP) should we use?",
+    a: "It depends on your volume, your destination countries, and what each provider adds to Meta's rates. We'll recommend one and explain why. You contract with them directly, so you're never locked into a provider through us.",
   },
   {
     q: "Who owns what you build?",
-    a: "You do. Code, flows, and documentation transfer to you on final payment. It runs in your accounts, on your BSP contract. If you stop working with us, it keeps running. Your message templates sit in a Messaging account, which Meta lets either you or a provider own, so we agree that with you before setup.",
+    a: "You do. Code, flows, and documentation transfer to you on final payment. It runs in your accounts, on your own provider contract. If you stop working with us, it keeps running. Your message templates sit in a Messaging account, which Meta lets either you or a provider own, so we agree that with you before setup.",
   },
   {
     q: "How do you work with clients abroad?",
@@ -206,7 +223,7 @@ const FAQS = [
 const SERVICE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "WhatsApp Automation",
+  name: "WhatsApp Automation and Business API Integration",
   provider: {
     "@type": "Organization",
     name: "Spaciva AI",
@@ -377,7 +394,7 @@ export default function WhatsAppAutomationClient() {
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What does a WhatsApp automation agency do?</h2>
           <p className="text-lg text-slate-700 leading-relaxed mb-4">
-            A WhatsApp automation agency connects your business number to your store, CRM, or booking system through Meta&apos;s official Business API. It then sets up automatic updates, replies, and handovers to your staff. You pay the agency for the work. Meta&apos;s message fees are separate.
+            A WhatsApp automation agency connects your business number to your store, CRM, or booking system through Meta&apos;s official Business API. It then sets up automatic updates, replies, and handovers to your staff. You pay the agency for the work, and <a href="#agency-prices" className="font-bold text-[#7C3AED] hover:underline">published setup prices</a> run from about $1,000 to £5,000 or more. Meta&apos;s message fees are separate.
           </p>
           <p className="text-slate-600 leading-relaxed">
             You may not need one. If one or two people can answer every message by hand, the WhatsApp Business app is probably enough. If you need a shared inbox and simple menus, <a href="#agency-or-platform" className="font-bold text-[#7C3AED] hover:underline">a ready-made platform</a> will usually do. For the message fees, see <Link href="/guides/whatsapp-business-api-cost" className="font-bold text-[#7C3AED] hover:underline">what the WhatsApp Business API costs</Link> in the US, UK, UAE, and India.
@@ -400,7 +417,7 @@ export default function WhatsAppAutomationClient() {
           </div>
 
           <div className="text-white/70 text-lg leading-relaxed space-y-5 mb-10 max-w-[720px] mx-auto">
-            <p>In October 2025 Meta updated the WhatsApp Business Solution terms to prohibit AI providers from using the platform where an open-ended AI assistant is the primary thing being offered. The clause took effect on <span className="font-bold text-white">15 January 2026</span>, and ChatGPT, Copilot, and Perplexity all left the platform on that date.</p>
+            <p>In October 2025 Meta updated the WhatsApp Business Solution terms to prohibit AI providers from using the platform where an open-ended AI assistant is the primary thing being offered. The clause took effect on <span className="font-bold text-white">15 January 2026</span>, and ChatGPT and Copilot left the platform.</p>
             <p>Here&apos;s what got lost in the headlines: the restriction targets standalone assistants distributed through WhatsApp as a product. It does not touch a business automating its own customer conversations.</p>
           </div>
 
@@ -416,7 +433,7 @@ export default function WhatsAppAutomationClient() {
           </div>
 
           <p className="text-white/60 leading-relaxed mb-10 max-w-[720px] mx-auto">
-            And the unofficial route was never allowed, either. Reverse-engineered libraries and browser automation that drive a personal WhatsApp account have always breached Meta&apos;s terms. They&apos;re cheaper right up until the number is permanently banned, and you can&apos;t appeal your way back to a number your customers have saved. <span className="font-bold text-white">We only build on the official Business API.</span> If a cheaper quote you&apos;ve received doesn&apos;t say which BSP it runs through, that&apos;s the question to ask.
+            And the unofficial route was never allowed, either. Reverse-engineered libraries and browser automation that drive a personal WhatsApp account break WhatsApp&apos;s terms. <a href={META_POLICY} target="_blank" rel="noreferrer" className="font-bold text-[#C4B5FD] hover:underline">Meta&apos;s policy</a> says it can remove your access and bar your business from its WhatsApp products. You can appeal, but meanwhile customers can&apos;t reach you on the number they saved. <span className="font-bold text-white">We only build on the official Business API.</span> If a cheaper quote doesn&apos;t say how it connects to WhatsApp, ask.
           </p>
 
           <blockquote className="border-l-4 border-[#7C3AED] bg-white/5 rounded-r-2xl px-6 py-6 md:px-8 md:py-8 text-lg md:text-xl font-bold text-white leading-snug max-w-[720px] mx-auto">
@@ -463,8 +480,8 @@ export default function WhatsAppAutomationClient() {
       {/* The rules that actually govern this — muted, plain 2-col list, no icons */}
       <section className="py-16 md:py-24 bg-slate-50 border-y border-[#E2E8F0]">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
-          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Six constraints most vendors don&apos;t mention until after you&apos;ve signed</h2>
-          <p className="text-lg text-slate-600 mb-10">WhatsApp is not an open channel you can broadcast on. Meta enforces these, and a build that ignores them gets rate-limited or banned rather than politely warned.</p>
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Six WhatsApp rules to know before you sign</h2>
+          <p className="text-lg text-slate-600 mb-10">WhatsApp is not an open channel you can broadcast on. Meta enforces these, and can limit or remove your access if you ignore them.</p>
 
           <div className="grid md:grid-cols-2 gap-x-10 gap-y-8">
             {RULES.map((item) => (
@@ -481,7 +498,7 @@ export default function WhatsAppAutomationClient() {
       </section>
 
       {/* Customer service, then agency or platform: the two searches this page is shown for most */}
-      <section className="py-16 md:py-24 bg-slate-50 border-y border-[#E2E8F0]">
+      <section className="py-16 md:py-24 bg-white">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">How WhatsApp customer service automation works</h2>
           <p className="text-lg text-slate-600 leading-relaxed mb-6">Every message lands in one shared inbox and takes one of three routes.</p>
@@ -506,6 +523,20 @@ export default function WhatsAppAutomationClient() {
               ["Answers where a mistake would cost you a customer", "An agency, with testing and a clear handover to people"],
             ]}
           />
+          <h3 className="font-bold text-slate-900 text-xl mt-10 mb-3">Four built-in tools to try before hiring anyone</h3>
+          <p className="text-slate-600 leading-relaxed mb-6">Checked on {META_CHECKED}. If one of these covers what you need, you don&apos;t need us.</p>
+          <PlainTable
+            head={["Tool", "What it does", "What to know"]}
+            rows={[
+              ["WhatsApp Business app", "Replies by hand, with simple greetings and saved replies", "Free. Suits one or two people"],
+              [<a key="a" href={META_AGENT_LAUNCH} target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">Meta Business Agent</a>, "Meta's own AI. Answers questions, recommends products, books appointments, and passes chats to a person", <>On the Business API, <a key="p" href={META_AGENT_PRICING} target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">about 4 to 5 US cents a message</a>, with none free</>],
+              [<a key="s" href={SHOPIFY_WHATSAPP_APP} target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">Meta&apos;s Shopify app</a>, "Order updates and cart reminders to shoppers who opt in", "Free to install. Other charges may apply"],
+              [<a key="h" href={HUBSPOT_WHATSAPP} target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">HubSpot&apos;s WhatsApp inbox</a>, "Sends and receives messages in HubSpot, logged to the contact", "Professional or Enterprise plans of Marketing or Service Hub. 1,000 template messages a month, shared by all your numbers"],
+            ]}
+          />
+          <p className="text-slate-600 leading-relaxed mb-6">
+            An agency is worth paying for when a reply needs data from more than one system, when you have rules these tools can&apos;t follow, or when your volume goes past their limits.
+          </p>
           <p className="text-slate-600 leading-relaxed">
             We can build on a platform you already pay for rather than replacing it. Not sure whether you need fixed rules or AI? Read <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">automation versus an AI agent</Link>. If most of your messages arrive by email instead, start with <Link key="l" href="/services/email-inbox-automation" className="font-bold text-[#7C3AED] hover:underline">email and inbox automation</Link>.
           </p>
@@ -513,7 +544,7 @@ export default function WhatsAppAutomationClient() {
       </section>
 
       {/* Two things buyers need before hiring and rarely get told: what works per country, and who owns what */}
-      <section className="py-16 md:py-24 bg-white">
+      <section className="py-16 md:py-24 bg-slate-50 border-y border-[#E2E8F0]">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Does it work for customers in the US, UK, and UAE?</h2>
           <p className="text-lg text-slate-600 leading-relaxed mb-8">
@@ -553,7 +584,7 @@ export default function WhatsAppAutomationClient() {
       </section>
 
       {/* What it costs to run — the second heavy section */}
-      <section id="cost-to-run" className="py-16 md:py-28 bg-white border-t border-[#E2E8F0] scroll-mt-24">
+      <section id="cost-to-run" className="py-16 md:py-28 bg-white scroll-mt-24">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <div className="text-center mb-4">
             <LastReviewed />
@@ -562,7 +593,7 @@ export default function WhatsAppAutomationClient() {
             Meta charges you separately, and busy numbers now pay for replies too
           </h2>
           <p className="text-lg text-slate-600 text-center mb-12 max-w-2xl mx-auto">
-            Two bills run alongside each other: what Meta charges to deliver messages, and what we charge to build and run the automation. Most vendors quote the second and stay quiet about the first, which is how a project comes in on budget and then costs three times what anyone expected to operate.
+            Two bills run alongside each other: what Meta charges to deliver messages, and what we charge to build and run the automation. Ask for both before you sign. A quote that covers only the build leaves out a cost you&apos;ll pay every month.
           </p>
 
           <h3 className="font-bold text-slate-900 text-lg mb-2">How Meta bills today</h3>
@@ -577,8 +608,8 @@ export default function WhatsAppAutomationClient() {
             ))}
           </div>
           <p className="text-sm text-slate-500 mb-12">
-            Rates are set per country by the recipient&apos;s number, not your location, and Meta revises them roughly quarterly. Your Business Solution Provider adds a markup on top of Meta&apos;s rate. Current rates are published on{" "}
-            <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Meta&apos;s own pricing page</a>, which is where we check them rather than repeating figures here that would go stale.
+            Rates are set per country by the recipient&apos;s number, not your location, and Meta can change them on the first day of each quarter. Some providers add their own fee on top. Current rates are published on{" "}
+            <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Meta&apos;s own pricing page</a>, and our <Link href="/guides/whatsapp-business-api-cost" className="font-bold text-[#7C3AED] hover:underline">cost guide</Link> has the US, UK, UAE, and India figures, checked on {META_CHECKED}.
           </p>
 
           {/* 24-hour window diagram */}
@@ -682,8 +713,8 @@ export default function WhatsAppAutomationClient() {
       <section className="py-16 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-5 lg:px-10">
           <div className="max-w-2xl mb-12">
-            <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">WhatsApp is the front door. Your systems are behind it.</h2>
-            <p className="text-lg text-slate-600">A WhatsApp automation that can&apos;t see your order data is a chatbot with nothing to say. Everything we build is wired into what you already run.</p>
+            <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">WhatsApp Business API integration with your CRM, store, and helpdesk</h2>
+            <p className="text-lg text-slate-600">The API only sends and receives messages. The useful part is the link to your own systems. When a customer asks about an order, the automation looks it up, replies, and saves the conversation to the right record. These are the tools we can connect.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -717,7 +748,7 @@ export default function WhatsAppAutomationClient() {
           </div>
 
           <p className="mt-10 text-slate-600 max-w-[680px]">
-            No strong opinion on which BSP to use? We&apos;ll recommend one based on your volume, your destination countries, and your markup tolerance, and we&apos;ll tell you what each one adds on top of Meta&apos;s rate. You contract with them directly, not through us.
+            A BSP is a company Meta approves to connect businesses to the API. Not sure which to use? We&apos;ll recommend one based on your volume and your customers&apos; countries, and tell you what each adds to Meta&apos;s rates. You contract with them directly, not through us.
           </p>
         </div>
       </section>
@@ -737,11 +768,27 @@ export default function WhatsAppAutomationClient() {
         </div>
       </section>
 
-      {/* Pricing — two blocks. What Meta charges (factual, kept) and what we charge (omitted:
-          no confirmed figures to publish). */}
-      <section className="py-16 md:py-24 bg-white">
+      {/* Pricing: other firms' published prices, then what Meta charges, then how we charge. We have no
+          confirmed WhatsApp build price to publish yet. TODO: client to confirm one, then add it here. */}
+      <section id="agency-prices" className="py-16 md:py-24 bg-white scroll-mt-24">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
-          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-10 text-slate-900 text-center">What we charge, and what Meta charges</h2>
+          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4 text-slate-900 text-center">How much does a WhatsApp automation agency charge?</h2>
+          <p className="text-lg text-slate-600 leading-relaxed mb-8 text-center max-w-2xl mx-auto">
+            Few agencies publish a price. These five do. We read each one on the firm&apos;s own page on {META_CHECKED}. Meta&apos;s message fees come on top.
+          </p>
+          <PlainTable
+            head={["Firm", "Published price", "What it covers"]}
+            rows={[
+              [<a key="k" href="https://kawlodev.com/service/whatsapp-chatbot-pricing/" target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">Kawlo Dev</a>, "From $1,000. Most projects $2,000 to $5,000", "A simple WhatsApp chatbot at the low end. Complex builds from $12,000"],
+              [<a key="a" href="https://arboraistudio.com/pricing" target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">Arbor AI Studio, Bangladesh</a>, "$2,400", "Qualifies leads on WhatsApp or web, with CRM or spreadsheet sync and handover to a person"],
+              [<a key="i" href="https://automation.ai.in/services/whatsapp-automation" target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">automation.ai.in, India</a>, "From ₹55,000", "API setup, templates, order updates, lead replies, and a shared inbox"],
+              [<a key="s" href="https://www.softomatesolutions.com/blog/whatsapp-ai-chatbot-uk-businesses-2026/" target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">Softomate Solutions, UK</a>, "From £2,500, plus £99 a month. Custom from £5,000", "The lower price uses an existing platform with one CRM or calendar connection"],
+              [<a key="z" href="https://automaziot.ai/en/pricing" target="_blank" rel="noreferrer" className="text-[#7C3AED] hover:underline">Automaziot AI, Israel</a>, "From ILS 10,200, or ILS 18,200 with a CRM", "A WhatsApp AI agent. Prices exclude VAT"],
+            ]}
+          />
+          <p className="text-slate-600 leading-relaxed mb-10">
+            These are asking prices, not an average, and each firm includes different work. Three things usually move a quote: how many kinds of message it handles, how many of your systems it connects to, and whether it follows fixed rules or uses AI. Compare quotes on those before you compare the totals.
+          </p>
 
           <div className="bg-slate-50 border border-[#E2E8F0] rounded-3xl p-6 md:p-8 mb-6">
             <div className="flex items-center gap-2 mb-3">
@@ -749,23 +796,18 @@ export default function WhatsAppAutomationClient() {
               <h3 className="font-bold text-slate-900">What Meta charges</h3>
             </div>
             <p className="text-slate-600 leading-relaxed">
-              Meta&apos;s message fees are separate and go directly to your BSP, based on your volumes and destination countries. See{" "}
+              Meta&apos;s message fees are separate from any agency&apos;s price. You pay them to your WhatsApp provider, or to Meta if you connect directly. See{" "}
               <a href="#cost-to-run" className="font-bold text-[#7C3AED] hover:underline">
                 what it costs to run
               </a>{" "}
-              above for the categories, and we model your real numbers with you before you commit.
+              above. We work out your own numbers with you before you commit.
             </p>
           </div>
 
-          {/*
-            "What we charge" block intentionally omitted: the source spec explicitly says to
-            delete it rather than publish figures that aren't confirmed yet. TODO: client to
-            confirm starter, full-build, and monthly-partner pricing, then restore this block
-            and the matching FAQ figure.
-          */}
-          <div className="rounded-3xl border-2 border-dashed border-slate-200 p-6 md:p-8 text-center">
-            <p className="text-slate-500 text-sm">
-              Our own pricing is fixed and quoted in writing before we start, no hourly billing. The first month of monitoring is included, and monthly plans start at $249 after that.
+          <div className="bg-[#F5F3FF] border border-[#7C3AED]/20 rounded-3xl p-6 md:p-8">
+            <h3 className="font-bold text-slate-900 mb-3">How we charge</h3>
+            <p className="text-slate-600 leading-relaxed">
+              One fixed price, in writing, before work starts. There&apos;s no hourly billing. We don&apos;t list a standard WhatsApp price, because one order-update message and a full support setup are very different jobs. If you&apos;re not sure what to build, a <Link href="/services/discovery-sprint" className="font-bold text-[#7C3AED] hover:underline">discovery sprint</Link> is $1,200 and comes off the build price. The first month of monitoring is included, and monthly plans start at $249 after that.
             </p>
           </div>
         </div>
