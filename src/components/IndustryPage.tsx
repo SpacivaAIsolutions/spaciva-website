@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "@/components/SiteLink";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import Footer from "@/components/Footer";
@@ -21,6 +22,8 @@ export type IndustryData = {
   offers: { title: string; desc: string; href: string }[];
   // Optional: the one guide that answers this reader's next question.
   guide?: { lead: string; label: string; href: string };
+  // Optional: a closer industry page for part of this audience.
+  seeAlso?: { lead: string; label: string; href: string };
   proof: { heading?: string; intro: string; studies: CaseStudySlug[] };
   faqs: { q: string; a: string }[];
   ctaHeading: string;
@@ -37,7 +40,8 @@ const STEPS = [
 const serviceLabel = (href: string) =>
   SERVICE_GROUPS.flatMap((g) => g.items).find((item) => item.href === href)?.label.replace(/\s*\(.*\)$/, "") ?? href;
 
-export default function IndustryPage({ data }: { data: IndustryData }) {
+// children: optional extra sections for one industry, shown between the offers and the proof.
+export default function IndustryPage({ data, children }: { data: IndustryData; children?: ReactNode }) {
   const url = `https://www.spaciva.tech/industries/${data.slug}`;
   const schemas = [
     {
@@ -131,14 +135,16 @@ export default function IndustryPage({ data }: { data: IndustryData }) {
               </Link>
             ))}
           </div>
-          {data.guide && (
-            <p className="mt-8 text-slate-600">
-              {data.guide.lead}{" "}
-              <Link href={data.guide.href} className="font-bold text-[#7C3AED] hover:underline">{data.guide.label}</Link>.
+          {[data.guide, data.seeAlso].map((link) => link && (
+            <p key={link.href} className="mt-8 text-slate-600">
+              {link.lead}{" "}
+              <Link href={link.href} className="font-bold text-[#7C3AED] hover:underline">{link.label}</Link>.
             </p>
-          )}
+          ))}
         </div>
       </section>
+
+      {children}
 
       <CaseStudyCards
         studies={data.proof.studies}

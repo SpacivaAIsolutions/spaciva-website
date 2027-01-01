@@ -78,7 +78,7 @@ const DATA: AiDevelopmentData = {
       heading: "Where UK teams could start",
       body: (
         <ul className="list-disc pl-6 space-y-3">
-          <li><strong>Accountants, solicitors, and consultants:</strong> client documents collected, read, and filed, with a person checking. See <Link href="/industries/professional-services">professional services</Link>.</li>
+          <li><strong>Accountants, solicitors, and consultants:</strong> client documents collected, read, and filed, with a person checking. See <Link href="/industries/accounting-firms">accounting firms</Link> and <Link href="/industries/professional-services">professional services</Link>.</li>
           <li><strong>Agencies:</strong> client reports, onboarding, and lead routing. See <Link href="/industries/agencies">agencies</Link>.</li>
           <li><strong>Online shops:</strong> order questions, returns, and stock across channels. See <Link href="/industries/retail-ecommerce">e-commerce</Link> and <Link href="/services/whatsapp-automation">WhatsApp automation</Link>.</li>
           <li><strong>Anyone with a long help folder:</strong> a <Link href="/services/rag-chatbot-development">chatbot that answers from it</Link> and shows where each answer came from.</li>

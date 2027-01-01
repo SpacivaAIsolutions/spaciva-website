@@ -179,7 +179,7 @@ export default function QuickBooksXeroIntegrationPage() {
             check whether it would pay off with the{" "}
             <Link href="/guides/invoice-automation-calculator" className={INLINE_LINK}>invoice automation calculator</Link>. For
             NetSuite, Business Central, or custom modules, see{" "}
-            <Link href="/services/erp-systems" className={INLINE_LINK}>ERP systems</Link>. If your Shopify stock and QuickBooks don&apos;t match, find out <Link href="/guides/shopify-quickbooks-inventory-sync" className={INLINE_LINK}>why the two disagree and how to check</Link> before you pay for a build.
+            <Link href="/services/erp-systems" className={INLINE_LINK}>ERP systems</Link>. If your Shopify stock and QuickBooks don&apos;t match, find out <Link href="/guides/shopify-quickbooks-inventory-sync" className={INLINE_LINK}>why the two disagree and how to check</Link> before you pay for a build. If the books belong to your clients, see <Link href="/industries/accounting-firms" className={INLINE_LINK}>what we build for accounting firms</Link>.
           </p>
         </div>
       </section>

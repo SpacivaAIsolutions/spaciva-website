@@ -52,6 +52,7 @@ const DATA: IndustryData = {
     { title: "Approval workflows", desc: "Purchase and payment approvals routed by amount and owner, with a full audit trail of who approved what.", href: "/services/workflow-automation" },
   ],
   guide: { lead: "What does retyping invoices cost you?", label: "Work it out with the invoice automation calculator", href: "/guides/invoice-automation-calculator" },
+  seeAlso: { lead: "Doing this for clients rather than your own company?", label: "See what we build for accounting firms", href: "/industries/accounting-firms" },
   proof: {
     intro: "Our strongest proof sits here: a sync engine that cut manual data entry 70% across 12+ accounting and ERP platforms.",
     studies: ["unified-accounting"],
