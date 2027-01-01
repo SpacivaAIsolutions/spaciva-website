@@ -677,7 +677,8 @@ export default function CrmAutomationClient() {
               <p className="text-slate-600 leading-relaxed max-w-[680px] border-t border-[#E2E8F0] pt-8">
                 If the real problem is elsewhere: data moving between tools is{" "}
                 <Link href="/services/workflow-automation" className="font-bold text-[#7C3AED] hover:underline">workflow automation</Link>. Mail piling up is{" "}
-                <Link href="/services/email-inbox-automation" className="font-bold text-[#7C3AED] hover:underline">email and inbox automation</Link>. Conversations that need judgement rather than rules are{" "}
+                <Link href="/services/email-inbox-automation" className="font-bold text-[#7C3AED] hover:underline">email and inbox automation</Link>. Customer messages that never reach the CRM are{" "}
+                <Link href="/services/whatsapp-automation" className="font-bold text-[#7C3AED] hover:underline">WhatsApp automation</Link>. Conversations that need judgement rather than rules are{" "}
                 <Link href="/services/ai-agent-development" className="font-bold text-[#7C3AED] hover:underline">AI agent development</Link>.
               </p>
 

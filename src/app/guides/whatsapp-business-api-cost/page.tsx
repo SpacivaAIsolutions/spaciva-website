@@ -38,12 +38,13 @@ const DATA: GuideData = {
   intro:
     "Meta started charging for customer service replies again on 1 October 2026. Here's what each message costs now, how to work out your own monthly bill, and what other companies may add on top.",
   published: "2026-12-30",
+  updated: "2027-01-01",
   sections: [
     {
       heading: "How much does the WhatsApp Business API cost?",
       body: (
         <>
-          <p>Meta charges for each message your business delivers. The price depends on the type of message and the customer&apos;s country code. On 30 December 2026, a customer service reply cost $0.0034 to a US number, £0.0159 to a UK number, AED 0.0576 to a UAE number, and ₹0.115 to an Indian number. The first 1,000 replies a month are free for each business number.</p>
+          <p>Meta charges for each message your business delivers. The price depends on the type of message and the customer&apos;s country code. On 1 January 2027, a customer service reply cost $0.0034 to a US number, £0.0159 to a UK number, AED 0.0576 to a UAE number, and ₹0.115 to an Indian number. The first 1,000 replies a month are free for each business number.</p>
           <p>Messages from customers to you are free of Meta charges. You may also pay a provider for access, and someone to build and look after any automation. The rules here come from <a href={META_PRICING} target="_blank" rel="noreferrer">Meta&apos;s developer pricing page</a>.</p>
         </>
       ),
@@ -58,7 +59,7 @@ const DATA: GuideData = {
             <li><strong>You need a payment method on file.</strong> Without one, Meta stops delivering your replies once the free 1,000 are used.</li>
           </ul>
           <p>Eligible government bodies and non-profits keep free service messages until 31 December 2027.</p>
-          <p>Be careful with older articles. When we checked on 30 December 2026, even <a href={META_RATES} target="_blank" rel="noreferrer">Meta&apos;s own sales page</a> still said service messages were free. The rate selector on the same page shows a charge for them.</p>
+          <p>Be careful with older articles. When we checked on 1 January 2027, even <a href={META_RATES} target="_blank" rel="noreferrer">Meta&apos;s own sales page</a> still said service messages were free. The rate selector on the same page shows a charge for them.</p>
         </>
       ),
     },
@@ -66,7 +67,7 @@ const DATA: GuideData = {
       heading: "Meta's rates for the US, UK, UAE and India",
       body: (
         <>
-          <p>These are Meta&apos;s list prices for one delivered message, read from its <a href={META_RATES} target="_blank" rel="noreferrer">public rate selector</a> on 30 December 2026.</p>
+          <p>These are Meta&apos;s list prices for one delivered message, read from its <a href={META_RATES} target="_blank" rel="noreferrer">public rate selector</a> on 1 January 2027.</p>
           <PlainTable
             head={["Message type", "US", "UK", "UAE", "India"]}
             rows={[
@@ -82,16 +83,16 @@ const DATA: GuideData = {
       ),
     },
     {
-      heading: "What changes on 1 January 2027",
+      heading: "What changed on 1 January 2027",
       body: (
         <>
-          <p>Meta can change prices on the first day of each quarter, with at least a month&apos;s notice for a new rate. The next rate cards start on 1 January 2027. In the changes Meta lists for that date:</p>
+          <p>Meta can change prices on the first day of each quarter, with at least a month&apos;s notice for a new rate. New rate cards started on 1 January 2027. These are the changes Meta listed:</p>
           <ul className="list-disc pl-6 space-y-2 mb-5">
-            <li>Messages to India get cheaper on accounts billed in dollars. The rupee price for messages to India stays the same.</li>
+            <li>Messages to India got cheaper on accounts billed in dollars. The rupee price for messages to India stayed the same.</li>
             <li>Accounts billed in rupees pay more for messages to every other country.</li>
-            <li>No change is listed for US, UK, or UAE customers on accounts billed in dollars, pounds, or dirhams, so the table above should still apply.</li>
+            <li>Nothing changed in the table above. We checked all its prices again on the day.</li>
           </ul>
-          <p><strong>If Meta bills your business in India directly, check your billing currency.</strong> Meta says it will stop delivering messages from those customers&apos; accounts on 1 January 2027 if they haven&apos;t moved to rupees. If you use a provider, ask them to confirm yours.</p>
+          <p><strong>If Meta bills your business in India directly, check your billing currency.</strong> Meta said it would stop delivering messages from 1 January 2027 for those accounts that hadn&apos;t moved to rupees. If you use a provider, ask them to confirm yours.</p>
         </>
       ),
     },
@@ -170,7 +171,7 @@ const DATA: GuideData = {
     { q: "Is the WhatsApp Business API free?", a: "No. Each business number gets 1,000 free service messages a month, which are replies sent within 24 hours of a customer's last message. After that, Meta charges for each reply. Marketing, utility, and authentication messages are charged from the first one, unless they're sent in a free window opened by a click-to-WhatsApp ad." },
     { q: "Does Meta charge for messages customers send to me?", a: "No. Meta charges only for messages your business delivers. Some providers charge for incoming messages as well, so check their price list. Twilio, for example, charges $0.005 for each message in either direction, as checked on 30 December 2026." },
     { q: "Do chatbot replies cost more than replies from a person?", a: "Not in Meta's message fee, if you use your own chatbot. Both count as service messages. You'll also pay for the chatbot or AI model itself. Meta's own Business Agent is different: it's charged by usage and has no free monthly allowance." },
-    { q: "Where can I find the current WhatsApp rates for my country?", a: "Use the rate selector on Meta's WhatsApp Business pricing page, or the rate cards on its developer pricing page. Choose the customer's country, your billing currency, and the message type. Check again before 1 January, 1 April, 1 July, and 1 October, because those are the dates Meta can change prices." },
+    { q: "Where can I find the current WhatsApp rates for my country?", a: "Use the rate selector on Meta's WhatsApp Business pricing page, or the rate cards on its developer pricing page. Choose the customer's country, your billing currency, and the message type. Check again around 1 January, 1 April, 1 July, and 1 October, because those are the dates Meta can change prices." },
   ],
   ctaHeading: "Get your WhatsApp bill worked out first",
   ctaBody: "Bring last month's message counts to a 30-minute call. We'll estimate the running cost with you, and tell you if a ready-made tool would do the job.",

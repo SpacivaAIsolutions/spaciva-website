@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import WhatsAppAutomationClient from "./WhatsAppAutomationClient";
 
-const TITLE = "WhatsApp Automation Agency | Business API | Spaciva AI";
+const TITLE = "WhatsApp Automation Agency & API Integration | Spaciva AI";
 const DESCRIPTION =
-  "We build WhatsApp customer service, order updates, and lead capture on the official Business API, connected to your systems. Running costs agreed first.";
+  "We connect WhatsApp to your CRM, store, or booking system on the official Business API. See what agencies charge and which built-in tools to try first.";
 
 export const metadata: Metadata = {
   title: TITLE,
