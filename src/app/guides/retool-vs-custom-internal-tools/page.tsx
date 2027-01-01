@@ -155,7 +155,7 @@ const DATA: GuideData = {
       heading: "At what size does a custom build cost less?",
       body: (
         <>
-          <p>This table shows how many internal users you&apos;d need before Retool&apos;s Business plan costs as much as a custom build. The build prices are examples, not quotes. Each includes $100 a month for hosting, which is our assumption.</p>
+          <p>This table shows how many internal users you&apos;d need before Retool&apos;s Business plan, with two builders, costs as much as a custom build. The build prices are examples, not quotes. Each includes $100 a month for hosting, which is our assumption.</p>
           <PlainTable
             head={["Build price", "Over three years, $249 care plan", "Over five years, $249 care plan", "Over five years, $599 care plan"]}
             rows={BREAK_EVEN_ROWS}
