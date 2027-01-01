@@ -67,9 +67,9 @@ const bandRows = (rows: Contract[]) =>
 const length = (c: Contract) => (c.months === null ? "Not given" : c.months === 1 ? "1 month" : `${c.months} months`);
 
 const ContractList = ({ summary, rows }: { summary: string; rows: Contract[] }) => (
-  <details className="mb-6 rounded-3xl border border-[#E2E8F0] bg-white">
+  <details className="mb-6 overflow-hidden rounded-3xl border border-[#E2E8F0] bg-white">
     <summary className="cursor-pointer px-6 py-5 font-bold text-slate-900">{summary}</summary>
-    <div className="px-3 md:px-6">
+    <div className="[&>div]:mb-0 [&>div]:rounded-none [&>div]:border-x-0 [&>div]:border-b-0">
       <PlainTable
         head={["Buyer", "What for", "Value", "Length", "Supplier"]}
         rows={rows.map((c) => [
