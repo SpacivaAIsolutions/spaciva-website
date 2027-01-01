@@ -92,7 +92,7 @@ const DATA: GuideData = {
             ]}
           />
           <p>The plan matters as much as the number of people. If a $25 plan does the job, most small firms will never earn back a build. Big new features cost extra on a custom CRM too, so leave room for them.</p>
-          <p>For what firms charge to build one, see <Link href="/services/crm-development#cost">published custom CRM prices</Link>.</p>
+          <p>For what firms charge to build one, see <Link href="/services/crm-development#cost">published custom CRM prices</Link>. If you&apos;re in the US and the builder isn&apos;t, work out <Link href="/guides/section-174-offshore-software-development">the real cost after tax</Link> too.</p>
         </>
       ),
     },
