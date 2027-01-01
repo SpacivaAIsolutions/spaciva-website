@@ -811,7 +811,8 @@ export default function WebApplicationsClient() {
         </div>
         <p className="mt-4 text-white/60 text-sm max-w-[680px] mx-auto text-center">
           Still weighing a native app against a PWA?{" "}
-          <Link href="/guides/pwa-vs-native-app" className="font-bold text-[#C4B5FD] hover:underline">Five questions settle it</Link>.
+          <Link href="/guides/pwa-vs-native-app" className="font-bold text-[#C4B5FD] hover:underline">Five questions settle it</Link>. Thinking about Retool instead?{" "}
+          <Link href="/guides/retool-vs-custom-internal-tools" className="font-bold text-[#C4B5FD] hover:underline">Compare it with a custom build</Link>.
         </p>
       </section>
 

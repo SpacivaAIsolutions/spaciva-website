@@ -91,7 +91,7 @@ const DATA: GuideData = {
               ["$90,000", "$131,341", "22", "88"],
             ]}
           />
-          <p>The plan matters as much as the number of people. If a $25 plan does the job, most small firms will never earn back a build. Big new features cost extra on a custom CRM too, so leave room for them.</p>
+          <p>The plan matters as much as the number of people. If a $25 plan does the job, most small firms will never earn back a build. Big new features cost extra on a custom CRM too, so leave room for them. For other company software, we&apos;ve done the same sums for <Link href="/guides/retool-vs-custom-internal-tools">Retool and a custom build</Link>.</p>
           <p>For what firms charge to build one, see <Link href="/services/crm-development#cost">published custom CRM prices</Link>. If you&apos;re in the US and the builder isn&apos;t, work out <Link href="/guides/section-174-offshore-software-development">the real cost after tax</Link> too.</p>
         </>
       ),
