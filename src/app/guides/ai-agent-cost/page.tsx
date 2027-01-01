@@ -58,6 +58,7 @@ const DATA: GuideData = {
           />
           <p>All prices were read on 1 January 2027, and most UK ones exclude VAT. This isn&apos;t a survey of the whole market, because many firms don&apos;t show a price.</p>
           <p>That includes us. We quote each agent separately, so we don&apos;t have a starting price to show you. The nearest we publish is for custom software, with or without AI in it, which typically runs from $8,000 to $45,000 or more.</p>
+          <p>If you pay US tax, a quote from abroad isn&apos;t as cheap as it looks. Compare it with a US one in our <Link href="/guides/section-174-offshore-software-development">Section 174 calculator</Link>.</p>
         </>
       ),
     },

@@ -71,7 +71,7 @@ const DATA: AiDevelopmentData = {
       body: (
         <>
           <p>Software developed outside the US is generally deducted over 15 years, starting from the midpoint of the tax year. Software developed in the US can generally be deducted in the year you pay for it. On a $15,000 build, that could mean a $500 deduction in the first year, not $15,000 (<a href="https://www.law.cornell.edu/uscode/text/26/174" target="_blank" rel="noreferrer">Section 174</a> and <a href="https://www.law.cornell.edu/uscode/text/26/174A" target="_blank" rel="noreferrer">Section 174A</a>).</p>
-          <p>Don&apos;t assume a fixed price gets around this. Our guide to <Link href="/guides/section-174-offshore-software-development">Section 174 and offshore software</Link> shows the sums, how much cheaper an offshore quote needs to be, and what to ask your CPA.</p>
+          <p>Don&apos;t assume a fixed price gets around this. Our guide to <Link href="/guides/section-174-offshore-software-development">Section 174 and offshore software</Link> has a calculator that compares an offshore quote with a US one after tax, and a list of questions for your CPA.</p>
         </>
       ),
     },
