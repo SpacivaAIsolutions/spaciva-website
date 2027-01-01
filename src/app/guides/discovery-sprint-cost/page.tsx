@@ -67,7 +67,7 @@ const DATA: GuideData = {
       body: (
         <>
           <PlainTable
-            head={["Firm", "Published price", "Length", "Does the fee come off the build?"]}
+            head={["Firm", "Price", "Time", "Fee off the build?"]}
             rows={[
               [<Ext key="f" href="https://devsandlogics.com/discovery">Devs &amp; Logics</Ext>, "$499", "1 to 2 weeks", "Yes"],
               [<Ext key="f" href="https://nivalytics.com/services/discovery-sprint">Nivalytics</Ext>, "$600 to $1,200", "1 to 2 weeks", "Yes"],
@@ -96,7 +96,7 @@ const DATA: GuideData = {
       body: (
         <>
           <PlainTable
-            head={["Firm", "Published price", "Length", "Does the fee come off the build?"]}
+            head={["Firm", "Price", "Time", "Fee off the build?"]}
             rows={[
               [<Ext key="f" href="https://codeleap.co.uk/services/product-discovery/">CodeLeap</Ext>, "From £1,500. From £5,000 with a clickable prototype", "1 to 2 weeks", "Yes, on a build of £5,000 or more started within 60 days"],
               [<Ext key="f" href="https://magora-systems.com/discovery-phase/">Magora</Ext>, "From £3,000", "2 to 4 weeks", "Not stated"],
@@ -131,7 +131,7 @@ const DATA: GuideData = {
         <>
           <p>You&apos;ll often read that discovery costs 5% to 10% of the build. For small projects, published prices don&apos;t support that. We found nine firms with a clear starting price for both, and discovery was 8% to 30% of the smallest build.</p>
           <PlainTable
-            head={["Firm", "Discovery from", "Build from", "Share"]}
+            head={["Firm", "Sprint from", "Build from", "Share"]}
             rows={[
               ["Iron Forge", "$1,995", "About $25,000", "8%"],
               ["Nivalytics", "$600", "$6,000", "10%"],
