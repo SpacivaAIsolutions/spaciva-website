@@ -132,7 +132,7 @@ const DATA: GuideData = {
             <li><strong>A setting would fix it.</strong> Check whether your order system can already email a scheduled report.</li>
             <li><strong>The process is about to change.</strong> If you&apos;re replacing the order system in spring, wait.</li>
             <li><strong>Your team disagrees about the rules.</strong> Settle what counts as &quot;late&quot; first. You don&apos;t need to pay a supplier for that meeting.</li>
-            <li><strong>The sums don&apos;t work.</strong> If discovery and the build would cost more than the hours are worth over a year or two, leave it alone.</li>
+            <li><strong>The sums don&apos;t work.</strong> If discovery and the build would cost more than the hours are worth over a year or two, leave it alone. Our guide to <Link href="/guides/ai-automation-cost">AI automation costs</Link> has real prices to work with.</li>
           </ul>
           <p>It&apos;s worth paying when several systems are involved, nobody knows whether they can be connected, or the quotes you&apos;ve had are far apart.</p>
         </>

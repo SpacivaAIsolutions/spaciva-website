@@ -91,7 +91,8 @@ export default function AccountingFirmsPage() {
         <div className="max-w-5xl mx-auto px-5 lg:px-10">
           <h2 className={`${H2} mb-4`}>What to buy, what to build, and what to leave alone</h2>
           <p className="text-lg text-slate-600 mb-10 max-w-3xl">
-            Plenty of this work is already covered by software you can subscribe to. Custom work earns its price in the gaps.
+            Plenty of this work is already covered by software you can subscribe to. Custom work earns its price in the gaps, so check{" "}
+            <Link href="/guides/ai-automation-cost" className={INLINE_LINK}>what automation costs</Link> before you decide.
           </p>
           <div className="rounded-3xl border border-[#E2E8F0] overflow-hidden">
             <table className="w-full text-left text-sm md:text-base">

@@ -100,7 +100,7 @@ const DATA: AiDevelopmentData = {
             <li>You want a new foundation model trained from scratch.</li>
             <li>You need dozens of engineers at once.</li>
           </ul>
-          <p>Comparing several companies? Our <Link href="/guides/choosing-ai-development-company">guide to choosing an AI development company</Link> has nine questions to ask each one, including us.</p>
+          <p>Comparing several companies? Our <Link href="/guides/choosing-ai-development-company">guide to choosing an AI development company</Link> has nine questions to ask each one, including us. For smaller jobs, see <Link href="/guides/ai-automation-cost">what firms charge to automate one process</Link>.</p>
         </>
       ),
     },
