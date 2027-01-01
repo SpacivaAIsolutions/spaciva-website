@@ -18,7 +18,7 @@ function cn(...c: (string | undefined | false)[]) {
   return c.filter(Boolean).join(" ");
 }
 
-const LAST_REVIEWED = "24 August 2026";
+const LAST_REVIEWED = "1 January 2027";
 
 // Bottom to top, matching how the stack actually runs. "Application" is greyed and links down
 // to Section 9 — this page owns everything under it, not the application layer itself.
@@ -43,12 +43,15 @@ const SPEC_ITEMS = [
   { section: "Ownership", label: "Data", value: "Never used for model training" },
 ];
 
-const APPROACHES = [
-  { approach: "1. Prompt and context engineering", solves: "The model has the capability but not the instruction", cost: "Lowest", when: "Almost always try first. A surprising share of “we need a custom model” problems are solved here." },
-  { approach: "2. Retrieval (RAG)", solves: "The model doesn’t know your information", cost: "Low–moderate", when: "The default answer for anything involving your documents, policies, or records." },
-  { approach: "3. Tool use and orchestration", solves: "The model needs to look things up or take action", cost: "Moderate", when: "When the answer lives in a live system rather than a document." },
-  { approach: "4. Fine-tuning", solves: "The model knows the facts but not the form, your tone, format, or a specialised task", cost: "Moderate–high", when: "Consistency of output, narrow classification, or reducing cost by moving work to a smaller model." },
-  { approach: "5. Training from scratch", solves: "Almost nothing you will encounter", cost: "Very high", when: "Effectively never for a business application. If someone proposes it, ask what problem the previous four failed to solve." },
+// What a build looks like from the client's side, in order.
+const PROJECT_STEPS = [
+  { title: "Agree the task", desc: "We work out which job the AI should do, and whether it needs building at all. If that isn't clear yet, a discovery sprint settles it for $1,200, taken off the build price." },
+  { title: "Fix the scope and price", desc: "You get the scope, the price, and the delivery date in writing before work starts." },
+  { title: "Collect real cases", desc: "Your team gives us past examples and agrees what a right answer is. These become the test." },
+  { title: "Compare models on those cases", desc: "You see how each one scored, how fast it was, and what it would cost to run." },
+  { title: "Build and connect it", desc: "We connect your data and software. You get a written update every Friday, with a short video." },
+  { title: "Try it with a few people", desc: "A small group uses it on real work first. Their odd cases go into the test." },
+  { title: "Launch, then watch it", desc: "The first month of monitoring is included. The code, prompts, and documents are yours on final payment." },
 ];
 
 const STACK_TABS = [
@@ -97,7 +100,7 @@ const STACK_TABS = [
 
 const SELFHOST_REASONS = [
   { title: "Data residency and confidentiality", desc: "Some data legitimately cannot leave your infrastructure, regulated sectors, government work, contractual obligations to your own clients, or a jurisdiction with strict residency rules. This is the strongest reason and the one that decides it most often.", icon: Lock },
-  { title: "Cost at sustained volume", desc: "Above a certain steady throughput, dedicated inference becomes cheaper than per-token API pricing. That crossover point is much higher than most people assume, and it moves every time providers cut prices, which they keep doing.", icon: TrendingDown },
+  { title: "Cost at sustained volume", desc: "At a high, steady volume, renting the hardware costs less than paying for every request. That point is much higher than most people assume, as the example above shows, and it moves each time providers cut prices.", icon: TrendingDown },
   { title: "Control and stability", desc: "A self-hosted model doesn’t change underneath you. If you need output that’s identical in twelve months, you need a model that’s still there in twelve months.", icon: Anchor },
 ];
 
@@ -152,15 +155,15 @@ const FAQS = [
   },
   {
     q: "Should we fine-tune a model?",
-    a: "Probably not yet. Fine-tuning changes behaviour and form, not knowledge, if the model needs to know your information, that’s retrieval. The strongest real case for fine-tuning is moving a task you’ve already proven onto a smaller, cheaper model at volume. We’ll tell you if you’re in that position.",
-  },
-  {
-    q: "What’s the difference between RAG and fine-tuning?",
-    a: "Retrieval gives the model access to your information at the moment it answers, and updating it means updating a document. Fine-tuning adjusts how the model behaves, and updating it means retraining. Most business problems are the first kind, and a lot of expensive projects have been the second kind applied to the first problem.",
+    a: "Probably not yet. Fine-tuning changes how a model behaves, not what it knows. If it needs to know your information, connect it to your documents instead. The best case for fine-tuning is moving a task that already works onto a smaller, cheaper model once the volume is high.",
   },
   {
     q: "Can we run a model on our own infrastructure?",
-    a: "Yes, in your cloud, your region, or on-premise. It’s the right call when data genuinely can’t leave your environment, or when sustained volume makes dedicated inference cheaper than API pricing. We’ll model the crossover honestly, including the costs that don’t appear in a per-token comparison.",
+    a: "Yes, in your cloud, your region, or your own building. It’s the right call when data can’t go to any outside AI service, or when the volume is high and steady enough to beat paying per request. We’ll work out both costs with you, including the upkeep.",
+  },
+  {
+    q: "Can a small firm have a private LLM?",
+    a: "Yes, but you may not need to host one. A model used through your own AWS or Azure account keeps your data under a contract you already have, and you pay only for what you use. Hosting one yourself means renting a graphics card, at roughly $800 to $2,100 a month if it runs all the time, and having someone look after it.",
   },
   {
     q: "Is our data used to train models?",
@@ -180,11 +183,11 @@ const FAQS = [
   },
   {
     q: "How much does custom LLM development cost?",
-    a: "The build price depends on your data, the number of systems to connect, how costly a wrong answer is, and where the model runs. We look at those first, then give a fixed price in writing before work starts. Running costs are separate and are paid to your own providers.",
+    a: "Our custom software, with or without AI in it, typically runs from $8,000 to $45,000 or more, at a fixed price in writing before work starts. Seven other firms publish ranges from $10,000 to more than $150,000 for an AI system that answers from your own documents. Your data, the systems to connect, and how costly a wrong answer is decide where you land.",
   },
   {
     q: "How much does it cost to run?",
-    a: "It depends on volume, model choice, and how much context each request carries, and design decisions move it by an order of magnitude in either direction. We estimate it before you commit and flag the choices with big cost consequences.",
+    a: "Often less than people expect. In our example of 60 questions every working day, the model costs between about $1 and $84 a month, depending on which one you use. Upkeep usually costs more than that: our monthly plans start at $249 after the first month. We estimate both before you commit.",
   },
   {
     q: "Who owns what you build?",
@@ -237,6 +240,12 @@ const BREADCRUMB_SCHEMA = {
     { "@type": "ListItem", position: 3, name: "Generative AI & Custom LLMs", item: "https://www.spaciva.tech/services/generative-ai-custom-llms" },
   ],
 };
+
+function Ext({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">{children}</a>
+  );
+}
 
 function StackTabs() {
   const [active, setActive] = useState(0);
@@ -347,8 +356,8 @@ export default function GenerativeAIClient() {
 
               <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 mb-6">
                 <AnimatedCtaButton href="/contact" label="Book a technical call" hoverLabel="Let's Talk" />
-                <a href="#decision-framework" className="inline-flex items-center gap-1.5 font-bold text-white hover:text-[#C4B5FD] transition-colors">
-                  See the decision framework
+                <a href="#cost" className="inline-flex items-center gap-1.5 font-bold text-white hover:text-[#C4B5FD] transition-colors">
+                  See what it costs
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
@@ -407,8 +416,6 @@ export default function GenerativeAIClient() {
       <div className="max-w-7xl mx-auto px-5 lg:px-10 py-16 md:py-20">
         <div className="min-[1200px]:grid min-[1200px]:grid-cols-[1fr_300px] min-[1200px]:gap-14">
           <div className="flex flex-col gap-16 md:gap-24 min-w-0">
-            {/* Decision framework — the signature section, most linkable content on the page.
-                Real HTML table, plain text, no accordion. */}
             {/* Plain answer to "what is custom generative AI?", the search this page is shown for most */}
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What is custom generative AI?</h2>
@@ -470,201 +477,61 @@ export default function GenerativeAIClient() {
               </div>
             </section>
 
+            {/* The full comparison of the five approaches lives in the RAG vs fine-tuning guide. This
+                page gives the short answer and links out, so the two don't compete in search. */}
             <section id="decision-framework" className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Do you need a custom LLM at all?</h2>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Usually not. Most business needs are met by an existing model with good instructions and search over your own documents, which is called retrieval or RAG. When the answer sits in a live system, such as an order or a booking, the model also needs permission to look it up there.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Fine-tuning comes after those. It adjusts how a model behaves, so it suits a task that already works, runs often, and could move to a smaller, cheaper model. It&apos;s the wrong tool for facts that change. Training a model from nothing almost never makes sense for a business.
+              </p>
               <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
-                Almost every &quot;should we build a custom LLM?&quot; conversation is really this question, and it gets answered badly because most people answering it sell one specific option. There are five approaches. They&apos;re ordered by cost and complexity, and <span className="font-bold text-slate-900">the right answer is nearly always the first one that works.</span>
+                Start with the simplest option that passes your tests. <Link href="/guides/rag-vs-fine-tuning-vs-prompting" className="font-bold text-[#7C3AED] hover:underline">Our RAG, fine-tuning, and prompting guide</Link> compares all five and ends with a quick way to decide.
               </p>
 
-              <div className="overflow-x-auto rounded-2xl border border-[#E2E8F0] mb-10">
-                <table className="w-full text-left border-collapse min-w-[720px]">
-                  <thead>
-                    <tr className="bg-slate-100 border-b border-[#E2E8F0]">
-                      <th scope="col" className="sticky left-0 bg-slate-100 px-5 py-4 text-sm font-bold text-slate-900 whitespace-nowrap">Approach</th>
-                      <th scope="col" className="px-5 py-4 text-sm font-bold text-slate-900">Solves</th>
-                      <th scope="col" className="px-5 py-4 text-sm font-bold text-slate-900 whitespace-nowrap">Typical cost</th>
-                      <th scope="col" className="px-5 py-4 text-sm font-bold text-slate-900">When it&apos;s right</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {APPROACHES.map((row) => (
-                      <tr key={row.approach} className="border-b border-[#E2E8F0] last:border-0">
-                        <td className="sticky left-0 bg-white px-5 py-4 text-sm font-bold text-slate-900 align-top whitespace-nowrap">{row.approach}</td>
-                        <td className="px-5 py-4 text-sm text-slate-600 align-top">{row.solves}</td>
-                        <td className="px-5 py-4 text-sm text-slate-600 align-top whitespace-nowrap">{row.cost}</td>
-                        <td className="px-5 py-4 text-sm text-slate-600 align-top">{row.when}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-
-              <h3 className="text-lg font-bold text-slate-900 mb-5">The three things most people get wrong</h3>
-              <div className="flex flex-col gap-5 mb-8">
-                <p className="text-slate-600 leading-relaxed"><span className="font-bold text-slate-900">Fine-tuning does not teach a model your facts.</span> It teaches it a behaviour, a style, or a task. If the model needs to know your refund policy, retrieval is the answer, and fine-tuning it in makes the information harder to update rather than easier. This single misunderstanding is behind most wasted fine-tuning budgets.</p>
-                <p className="text-slate-600 leading-relaxed"><span className="font-bold text-slate-900">Fine-tuning is often the cost answer, not the capability answer.</span> The strongest real case for it is taking a task a large model already does well and moving it to a smaller, cheaper, faster model that&apos;s been tuned for exactly that task. That&apos;s an economics decision, and it only makes sense once you have volume.</p>
-                <p className="text-slate-600 leading-relaxed"><span className="font-bold text-slate-900">You need evaluation before you need any of them.</span> Without a test set, you can&apos;t tell whether the fine-tune helped, whether the retrieval change improved anything, or whether last month&apos;s model update broke something. Teams routinely skip this and then argue about whether the system is getting worse based on anecdotes.</p>
-              </div>
-
-              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-100 mb-8">
+              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-100">
                 <h3 className="font-bold text-slate-900 mb-3">Fine-tuning options changed in December 2026</h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-3">
                   OpenAI <a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">closed its self-serve fine-tuning service</a> on 15 December 2026. Models already tuned there keep working until the base model underneath them is retired. Other routes remain: Microsoft still <a href="https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/overview" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">lists models you can tune in Foundry</a>, including some of OpenAI&apos;s, and open-weight models can be tuned on hardware you control.
                 </p>
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  If a proposal in front of you includes fine-tuning, ask which model, where the tuning runs, and what happens when that model is retired. Checked 30 December 2026.
+                  If a proposal in front of you includes fine-tuning, ask which model, where the tuning runs, and what happens when that model is retired. Checked 1 January 2027.
                 </p>
               </div>
-
-              <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-lg font-bold text-slate-900 leading-snug">
-                Our default position: prompting and retrieval solve the large majority of business problems. We&apos;ll propose fine-tuning when there&apos;s a specific reason, and we&apos;ll tell you what that reason is.
-              </blockquote>
-
-              <p className="mt-6 text-slate-600 leading-relaxed">
-                Want to go through this with your team? <Link href="/guides/rag-vs-fine-tuning-vs-prompting" className="font-bold text-[#7C3AED] hover:underline">Our RAG, fine-tuning, and prompting guide</Link> takes each approach in turn and ends with a quick way to decide.
-              </p>
             </section>
 
-            {/* What we work with — tabbed stack breakdown, all panels in the DOM on load */}
-            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <div className="mb-10">
-                <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-4">
-                  The Stack
-                </div>
-                <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight text-slate-900">Layer by layer</h2>
-              </div>
-              <StackTabs />
-            </section>
-
-            {/* Self-hosting — two-column, reasons left, honest counterweight right */}
-            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">When running your own model is the right answer, and when it isn&apos;t</h2>
-              <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
-                Self-hosting an open-weight model is a serious commitment. There are three good reasons for it and a lot of bad ones.
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">How does a custom LLM project run?</h2>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
+                The test comes before the build. That way, you judge the system on your own cases, not on a demo.
               </p>
-
-              <div className="grid md:grid-cols-2 gap-10">
-                <div className="flex flex-col gap-7">
-                  {SELFHOST_REASONS.map((item) => (
-                    <div key={item.title}>
-                      <div className="flex items-center gap-2.5 mb-2">
-                        <span className="w-8 h-8 rounded-lg bg-[#7C3AED]/10 flex items-center justify-center shrink-0">
-                          <item.icon className="w-4 h-4 text-[#7C3AED]" />
-                        </span>
-                        <h3 className="font-bold text-slate-900">{item.title}</h3>
-                      </div>
-                      <p className="text-slate-600 text-sm leading-relaxed">{item.desc}</p>
+              <ol className="grid sm:grid-cols-2 gap-x-10 gap-y-7">
+                {PROJECT_STEPS.map((step, i) => (
+                  <li key={step.title} className="flex gap-4">
+                    <span aria-hidden="true" className="w-8 h-8 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+                    <div>
+                      <h3 className="font-bold text-slate-900 mb-1">{step.title}</h3>
+                      <p className="text-slate-600 text-sm leading-relaxed">{step.desc}</p>
                     </div>
-                  ))}
-                </div>
-
-                <div className="bg-slate-50 rounded-2xl p-6 border border-slate-100">
-                  <h3 className="font-bold text-slate-900 mb-3">The honest counterweight</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed mb-5">
-                    Self-hosting means you own the GPU bill whether the system is busy or idle, you own the upgrade path, and you own the operational burden. The frontier commercial models generally remain more capable than what you can practically self-host, so on the hardest reasoning tasks you may be trading capability for control.
-                  </p>
-                  <p className="text-slate-700 text-sm leading-relaxed font-semibold border-t border-slate-200 pt-5">
-                    Often only one specific thing needs to stay in-house, not everything. A hybrid, sensitive work on a self-hosted model, general work on an API, is usually cheaper and better than either extreme. That&apos;s a design decision worth making deliberately rather than defaulting to one side of it.
-                  </p>
-                </div>
-              </div>
-
-              <h3 className="text-lg font-bold text-slate-900 mt-10 mb-3">Does using an AI provider mean they train on your data?</h3>
-              <p className="text-slate-600 leading-relaxed max-w-[720px]">
-                Not by default on the business services we&apos;d use. OpenAI says <a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">data sent to its API isn&apos;t used for training</a> unless you opt in, and that it keeps abuse-monitoring logs for up to 30 days by default, or longer if the law requires it. Anthropic says the same about training for <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">its commercial products</a>. Both checked 30 December 2026. If your contracts don&apos;t allow those logs, ask OpenAI about zero data retention, which needs its approval, or look at self-hosting.
-              </p>
-            </section>
-
-            {/* How you know it works — tight, four short blocks, between two heavy sections */}
-            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-3 text-slate-900">Evaluation is the part everyone skips</h2>
-              <p className="text-slate-600 leading-relaxed mb-8 max-w-[680px]">Ask a vendor how they&apos;ll know the system is working and listen carefully to the answer. If it&apos;s a demo, that isn&apos;t an answer.</p>
-
-              <div className="grid sm:grid-cols-2 gap-x-8 gap-y-6">
-                {ACCURACY_BLOCKS.map((item) => (
-                  <div key={item.title}>
-                    <h3 className="font-bold text-slate-900 mb-1.5 text-sm">{item.title}</h3>
-                    <p className="text-slate-600 text-sm leading-relaxed">{item.desc}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
-
-            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What do you need to have ready?</h2>
-              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
-                Less than most people expect. You don&apos;t need a data team or a huge dataset. You need one clear task, real examples of it done well, and a person who can say what a right answer looks like.
-              </p>
-              <ul className="flex flex-col gap-3 mb-8 max-w-[720px]">
-                <li className="text-slate-600 leading-relaxed flex gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
-                  <span><span className="font-bold text-slate-900">One task to start with.</span> &quot;Draft replies to policy questions&quot; can be built and tested. &quot;Use AI in customer service&quot; can&apos;t.</span>
-                </li>
-                <li className="text-slate-600 leading-relaxed flex gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
-                  <span><span className="font-bold text-slate-900">Real examples.</span> Around 50 past cases with the correct result is a useful start for a test set. Include the awkward ones.</span>
-                </li>
-                <li className="text-slate-600 leading-relaxed flex gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
-                  <span><span className="font-bold text-slate-900">Access to the source.</span> The documents, database, or software the answers come from, and a note of which version is current.</span>
-                </li>
-                <li className="text-slate-600 leading-relaxed flex gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
-                  <span><span className="font-bold text-slate-900">A decision maker.</span> Someone on your side who settles disagreements about what counts as correct.</span>
-                </li>
-                <li className="text-slate-600 leading-relaxed flex gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
-                  <span><span className="font-bold text-slate-900">Your rules on data.</span> What can&apos;t leave your systems, and any promises you&apos;ve made to your own clients.</span>
-                </li>
-              </ul>
-              <p className="text-slate-600 leading-relaxed max-w-[720px]">
-                Missing most of these? A <Link href="/services/discovery-sprint" className="font-bold text-[#7C3AED] hover:underline">discovery sprint</Link> works them out first and leaves you with a written scope you can take to any developer.
-              </p>
-            </section>
-
-            {/* Compliance — EU AI Act. Verified against multiple independent sources on
-                2026-08-24 (Gibson Dunn, DLA Piper, praxikon.com/aiactblog.nl, and the European
-                Commission's own digital-strategy pages) before publishing. Visible "last
-                reviewed" stamp per the source spec's build notes. */}
-            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold uppercase tracking-widest mb-6">
-                <Info className="w-3.5 h-3.5 mr-1.5 -ml-0.5" /> Last reviewed {LAST_REVIEWED} · not legal advice
-              </div>
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-6 text-slate-900">What the EU AI Act means for what we build</h2>
-              <p className="text-sm text-slate-500 italic mb-8 max-w-[720px]">This is a summary of the engineering implications, not legal advice, take your own.</p>
-
-              <div className="text-slate-600 leading-relaxed space-y-5 mb-8 max-w-[720px]">
-                <p>If you serve customers in the EU, this is live now rather than upcoming. It can apply to UK and US businesses too, when their system or its output is used in the EU.</p>
-                <p><span className="font-bold text-slate-900">Already in force.</span> Prohibited practices have applied since February 2025. Obligations on general-purpose AI model providers have applied since August 2025. The Act&apos;s general application, and the Article 50 transparency duties, took effect on <span className="font-bold text-slate-900">2 August 2026</span>. Article 50 is the one that catches ordinary business systems: it covers disclosure when a person is interacting with an AI, and the marking of synthetic content.</p>
-                <p><span className="font-bold text-slate-900">Deferred, not cancelled.</span> The Digital Omnibus on AI, adopted as Regulation (EU) 2026/1744 and in force from 27 July 2026, pushed the high-risk obligations back: stand-alone high-risk systems under Annex III to <span className="font-bold text-slate-900">2 December 2027</span>, and high-risk AI embedded in already-regulated products under Annex I to <span className="font-bold text-slate-900">2 August 2028</span>. These are fixed dates, not conditional ones.</p>
-                <p><span className="font-bold text-slate-900">The trap in that deferral.</span> High-risk documentation describes design decisions being made now. Reconstructing it in 2027 from a system already in production costs several times more than recording it as you build. If there&apos;s any prospect your system lands in a high-risk category, the cheap moment to start documenting is the moment you start building.</p>
-              </div>
-
-              <h3 className="font-bold text-slate-900 mb-4">What we build to support it</h3>
-              <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3 mb-8">
-                {COMPLIANCE_BUILD.map((item) => (
-                  <li key={item} className="text-slate-600 text-sm leading-relaxed flex gap-2.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2 shrink-0" />
-                    {item}
                   </li>
                 ))}
-              </ul>
-
-              <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-slate-800 leading-relaxed">
-                Whether a specific system falls into a high-risk category is a legal question about your use case, not a technical one. We&apos;ll build to whatever standard your counsel sets, and we&apos;d rather build to the stricter interpretation from the start than retrofit.
-              </blockquote>
+              </ol>
             </section>
 
-            {/* How we work together — engagement-model table, distinct from Template A/B's
-                pricing tables since this describes how the relationship works, not a package
-                price. No fabricated figures: the "From" row states how pricing is set instead
-                of a number, since none is confirmed. */}
-            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+            {/* Cost. Our range is the one already published on the AI development and cost pages.
+                Other firms' ranges and the model and GPU prices were read from the linked pages on
+                1 January 2027. Example: 60 questions x 22 days = 1,320 a month, 6,000 tokens in and
+                400 out each, so 7.92M in and 0.528M out. GPU: $2.89 x 730 hours. */}
+            <section id="cost" className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What does custom generative AI cost?</h2>
-              <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
-                There are two bills. The first is the build, which we price in writing before work starts. The second is running it: the model, the hosting, and the upkeep, which carry on for as long as you use it. Ask every vendor for both.
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                There are two bills: building it, and running it for as long as you use it. Ask every company for both.
               </p>
-              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">We don&apos;t publish a build price here because these four things change it too much.</p>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Our custom software, with or without AI in it, typically runs from $8,000 to $45,000 or more. You get a fixed price in writing before work starts. These four things move it most:
+              </p>
               <PlainTable
                 head={["What decides it", "Keeps cost down", "Pushes cost up"]}
                 rows={[
@@ -674,8 +541,48 @@ export default function GenerativeAIClient() {
                   ["Hosting", "A provider's API", "A model on your own servers"],
                 ]}
               />
+
+              <h3 className="text-lg font-bold text-slate-900 mt-10 mb-3">What do other companies charge?</h3>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                These seven firms publish price ranges in their own cost guides. They all sell this work, and these are estimates, not quotes.
+              </p>
+              <PlainTable
+                head={["Company", "AI that answers from your documents", "With fine-tuning"]}
+                rows={[
+                  [<Ext key="l" href="https://www.raftlabs.com/blog/generative-ai-development-cost">RaftLabs</Ext>, "$10,000 to $20,000 for an internal tool", "Adds $15,000 to $20,000"],
+                  [<Ext key="l" href="https://zignuts.com/blog/llm-development-cost">Zignuts</Ext>, "$15,000 to $60,000", "Adds 30% to 60%"],
+                  [<Ext key="l" href="https://uvik.net/blog/ai-development-cost/">Uvik</Ext>, "$25,000 to $120,000", "$50 to $20,000 or more for the tuning itself"],
+                  [<Ext key="l" href="https://intelliarts.com/blog/custom-large-language-model-development-cost/">Intelliarts</Ext>, "$30,000 to $80,000", "$80,000 to $250,000"],
+                  [<Ext key="l" href="https://redwerk.com/blog/how-to-build-private-llm/">Redwerk</Ext>, "$40,000 to $100,000, hosted privately", "Same range"],
+                  [<Ext key="l" href="https://sfailabs.com/guides/custom-llm-application-cost">SFAI Labs</Ext>, "About $50,000", "Up to $120,000"],
+                  [<Ext key="l" href="https://ideausher.com/blog/generative-ai-development-cost/">Idea Usher</Ext>, "$50,000 to $150,000 or more", "Adds $20,000 to $70,000"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                If you only need a process automated, rather than a system built, prices are lower. <Link href="/guides/ai-automation-cost" className="font-bold text-[#7C3AED] hover:underline">Our AI automation cost guide</Link> covers those.
+              </p>
+
+              <h3 className="text-lg font-bold text-slate-900 mt-10 mb-3">What does it cost to run?</h3>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Take the insurance broker from the example above. At 60 questions every working day, that&apos;s 1,320 a month. Models charge by the token, a piece of a word. Say each question sends 6,000 tokens, mostly policy pages, and gets 400 back.
+              </p>
+              <PlainTable
+                head={["What runs it", "Price", "Per month"]}
+                rows={[
+                  ["A small model", "$0.10 in and $0.50 out, per million tokens", "About $1"],
+                  ["A mid-priced model", "$2 in and $10 out, per million tokens", "About $21"],
+                  ["A top model", "$8 in and $40 out, per million tokens", "About $84"],
+                  ["Your own model on one rented graphics card", "$2.89 an hour, running all the time", "About $2,110"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                <Ext href="https://developers.openai.com/api/docs/pricing">OpenAI</Ext> and <Ext href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic</Ext> both list models at these three prices. The graphics card is an 80 GB H100 from <Ext href="https://www.runpod.io/pricing">Runpod</Ext>. All checked 1 January 2027. Testing, search, and storage add a little more.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                At the mid price, this broker would need about 100 times as many questions, or 6,000 a day, before the model bill matched the rent on that card. That&apos;s before paying anyone to look after it.
+              </p>
               <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
-                The first month of monitoring is included. After that, <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">monthly plans</Link> start at $249, and a larger system may need a larger plan.
+                For most small firms, upkeep costs more than the model does. Our first month of monitoring is included. After that, <Link href="/services/ai-monitoring-maintenance" className="font-bold text-[#7C3AED] hover:underline">monthly plans</Link> start at $249, and a larger system may need a larger plan.
               </p>
               <h3 className="text-lg font-bold text-slate-900 mb-5">Three ways to engage</h3>
 
@@ -715,8 +622,163 @@ export default function GenerativeAIClient() {
               </div>
 
               <p className="mt-8 text-slate-600 leading-relaxed max-w-[720px]">
-                Model and infrastructure costs are yours and billed by your provider. We estimate them with you before you commit and we&apos;ll tell you when a design decision has a big cost consequence, because at this layer, most of them do.
+                Model and infrastructure costs are yours and billed by your provider. We estimate them with you before you commit and tell you when a choice would change them a lot.
               </p>
+            </section>
+
+            {/* What we work with — tabbed stack breakdown, all panels in the DOM on load */}
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <div className="mb-10">
+                <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold uppercase tracking-widest mb-4">
+                  The Stack
+                </div>
+                <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight text-slate-900">What goes into a custom LLM system?</h2>
+              </div>
+              <StackTabs />
+            </section>
+
+            {/* Private data. Provider statements read from the linked pages on 1 January 2027. */}
+            <section id="private-data" className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Can you use AI on confidential client data?</h2>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Often, yes. First check what your client contracts and your regulator allow. Then pick the simplest option that meets those rules. Each step down this table gives you more control and more work.
+              </p>
+              <PlainTable
+                head={["Option", "Where your data goes", "Suits"]}
+                rows={[
+                  ["A provider's business API", "To the provider, which may keep logs for a limited time", "Most projects"],
+                  ["The same API, with no logs kept", "To the provider, under terms you have to be approved for", "Contracts that forbid storage"],
+                  ["A model in your own cloud account", "To AWS or Microsoft, under your contract with them", "Firms already using AWS or Azure"],
+                  ["A model you host yourself", "Nowhere outside the servers you control", "Data that no outside AI service may see"],
+                ]}
+              />
+              <h3 className="text-lg font-bold text-slate-900 mt-10 mb-3">Will they train on your data?</h3>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Not by default on the business services we&apos;d use. OpenAI says <Ext href="https://developers.openai.com/api/docs/guides/your-data">data sent to its API isn&apos;t used for training</Ext> unless you opt in, and it keeps monitoring logs for up to 30 days, or longer if the law requires. Anthropic says the same about training for <Ext href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">its commercial products</Ext>, and that it <Ext href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">deletes API data within 30 days</Ext>, with some exceptions.
+              </p>
+              <h3 className="text-lg font-bold text-slate-900 mt-10 mb-3">What changes in your own cloud account?</h3>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                The company that made the model is kept out. AWS says <Ext href="https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html">model makers can&apos;t see prompts or answers on Amazon Bedrock</Ext>. Microsoft says the same for <Ext href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy">models sold by Azure</Ext>.
+              </p>
+              <p className="text-slate-600 leading-relaxed max-w-[720px]">
+                Two settings can undo that, so check them. On Azure, a &quot;Global&quot; deployment may process your data in any country where the model runs. On Bedrock, a gateway can be set to pass requests to an outside company. All checked 1 January 2027.
+              </p>
+            </section>
+
+            {/* Self-hosting — two-column, reasons left, what it takes on right */}
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Should you run your own private LLM?</h2>
+              <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
+                Only for a clear reason. Running your own model means renting or buying the hardware and keeping it working. There are three good reasons to take that on.
+              </p>
+
+              <div className="grid md:grid-cols-2 gap-10">
+                <div className="flex flex-col gap-7">
+                  {SELFHOST_REASONS.map((item) => (
+                    <div key={item.title}>
+                      <div className="flex items-center gap-2.5 mb-2">
+                        <span className="w-8 h-8 rounded-lg bg-[#7C3AED]/10 flex items-center justify-center shrink-0">
+                          <item.icon className="w-4 h-4 text-[#7C3AED]" />
+                        </span>
+                        <h3 className="font-bold text-slate-900">{item.title}</h3>
+                      </div>
+                      <p className="text-slate-600 text-sm leading-relaxed">{item.desc}</p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="bg-slate-50 rounded-2xl p-6 border border-slate-100">
+                  <h3 className="font-bold text-slate-900 mb-3">What you take on</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed mb-5">
+                    You pay for the hardware whether it&apos;s busy or idle, and you handle every upgrade and outage. The best commercial models are generally still more capable than what you can practically host, so on hard tasks you may give up quality for control. Check the licence too, because some downloadable models limit business use.
+                  </p>
+                  <p className="text-slate-700 text-sm leading-relaxed font-semibold border-t border-slate-200 pt-5">
+                    Often only one kind of data has to stay in-house. Sending that to your own model, and everything else to a provider, usually costs less than hosting it all.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* How you know it works — tight, four short blocks, between two heavy sections */}
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-3 text-slate-900">How do you know the answers are right?</h2>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[680px]">Ask a vendor how they&apos;ll know the system is working and listen carefully to the answer. If it&apos;s a demo, that isn&apos;t an answer.</p>
+
+              <div className="grid sm:grid-cols-2 gap-x-8 gap-y-6">
+                {ACCURACY_BLOCKS.map((item) => (
+                  <div key={item.title}>
+                    <h3 className="font-bold text-slate-900 mb-1.5 text-sm">{item.title}</h3>
+                    <p className="text-slate-600 text-sm leading-relaxed">{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="text-slate-600 leading-relaxed mt-8 max-w-[680px]">
+                Keep the test set in your own files, not only in a provider&apos;s tool. OpenAI, for example, <Ext href="https://developers.openai.com/api/docs/deprecations">set 30 November 2026 as the closing date</Ext> for its testing dashboard.
+              </p>
+            </section>
+
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">What do you need to have ready?</h2>
+              <p className="text-slate-600 leading-relaxed mb-5 max-w-[720px]">
+                Less than most people expect. You don&apos;t need a data team or a huge dataset. You need one clear task, real examples of it done well, and a person who can say what a right answer looks like.
+              </p>
+              <ul className="flex flex-col gap-3 mb-8 max-w-[720px]">
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">One task to start with.</span> &quot;Draft replies to policy questions&quot; can be built and tested. &quot;Use AI in customer service&quot; can&apos;t.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">Real examples.</span> Around 50 past cases with the correct result is a useful start for a test set. Include the awkward ones.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">Access to the source.</span> The documents, database, or software the answers come from, and a note of which version is current.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">A decision maker.</span> Someone on your side who settles disagreements about what counts as correct.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">Your rules on data.</span> What can&apos;t leave your systems, and any promises you&apos;ve made to your own clients.</span>
+                </li>
+              </ul>
+              <p className="text-slate-600 leading-relaxed max-w-[720px]">
+                Missing most of these? A <Link href="/services/discovery-sprint" className="font-bold text-[#7C3AED] hover:underline">discovery sprint</Link> works them out first and leaves you with a written scope you can take to any developer.
+              </p>
+            </section>
+
+            {/* Compliance — EU AI Act. Verified against multiple independent sources on
+                2026-08-24, and dates rechecked on 2027-01-01 against the European Commission's AI
+                Act timeline. Visible "last reviewed" stamp per the source spec's build notes. */}
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold uppercase tracking-widest mb-6">
+                <Info className="w-3.5 h-3.5 mr-1.5 -ml-0.5" /> Last reviewed {LAST_REVIEWED} · not legal advice
+              </div>
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-6 text-slate-900">What the EU AI Act means for what we build</h2>
+              <p className="text-sm text-slate-500 italic mb-8 max-w-[720px]">This is a summary of the engineering implications, not legal advice, take your own.</p>
+
+              <div className="text-slate-600 leading-relaxed space-y-5 mb-8 max-w-[720px]">
+                <p>If you serve customers in the EU, this is live now rather than upcoming. It can apply to UK and US businesses too, when their system or its output is used in the EU.</p>
+                <p><span className="font-bold text-slate-900">Already in force.</span> Prohibited practices have applied since February 2025. Obligations on general-purpose AI model providers have applied since August 2025. The Act&apos;s general application, and the Article 50 transparency duties, took effect on <span className="font-bold text-slate-900">2 August 2026</span>. Article 50 is the one that catches ordinary business systems: it covers disclosure when a person is interacting with an AI, and the marking of AI-made content. Systems already on the market before that date had until <span className="font-bold text-slate-900">2 December 2026</span> to add the marking.</p>
+                <p><span className="font-bold text-slate-900">Deferred, not cancelled.</span> The Digital Omnibus on AI, adopted as Regulation (EU) 2026/1744 and in force from 27 July 2026, pushed the high-risk obligations back: stand-alone high-risk systems under Annex III to <span className="font-bold text-slate-900">2 December 2027</span>, and high-risk AI embedded in already-regulated products under Annex I to <span className="font-bold text-slate-900">2 August 2028</span>. These are fixed dates, not conditional ones. The Commission keeps <Ext href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act">an official timeline</Ext>.</p>
+                <p><span className="font-bold text-slate-900">The trap in that deferral.</span> High-risk documentation describes design decisions being made now. Writing it down as you build is far easier than piecing it together later from a live system. If there&apos;s any prospect your system lands in a high-risk category, the cheap moment to start documenting is the moment you start building.</p>
+              </div>
+
+              <h3 className="font-bold text-slate-900 mb-4">What we build to support it</h3>
+              <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3 mb-8">
+                {COMPLIANCE_BUILD.map((item) => (
+                  <li key={item} className="text-slate-600 text-sm leading-relaxed flex gap-2.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2 shrink-0" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+
+              <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-slate-800 leading-relaxed">
+                Whether a specific system falls into a high-risk category is a legal question about your use case, not a technical one. We&apos;ll build to whatever standard your counsel sets, and we&apos;d rather build to the stricter interpretation from the start than retrofit.
+              </blockquote>
             </section>
 
             {/* Mobile/tablet spec panel — collapses here (above the FAQ) below 1200px rather
@@ -800,7 +862,7 @@ export default function GenerativeAIClient() {
             Bring us the problem, not the architecture.
           </h2>
           <p className="text-lg text-slate-600 mb-10 max-w-xl mx-auto">
-            Book a technical call. Tell us what you&apos;re trying to build and we&apos;ll tell you which of the five approaches it actually needs, roughly what it costs to build and to run, and where the hard parts are. If prompting and retrieval solve it, we&apos;ll say so rather than proposing something larger.
+            Book a technical call. Tell us what you&apos;re trying to build and we&apos;ll tell you what it needs, roughly what it costs to build and to run, and where the hard parts are. If a ready-made tool would do, we&apos;ll say so.
           </p>
           <div className="flex justify-center">
             <AnimatedCtaButton href="/contact" label="Book a technical call" hoverLabel="Let's Talk" />

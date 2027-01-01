@@ -97,7 +97,7 @@ const DATA: GuideData = {
             <li><Ext href="https://www.enovate.co.uk/services/ai-for-business">Enovate</Ext>: from £10,000.</li>
             <li><Ext href="https://codeleapusa.com/services/ai-process-automation/">CodeLeap</Ext>: from $13,000 for a wider automation programme.</li>
           </ul>
-          <p>If you need screens, logins, and a database as well, that&apos;s custom software. Ours typically runs from $8,000 to $45,000 or more.</p>
+          <p>If you need screens, logins, and a database as well, that&apos;s custom software. Ours typically runs from $8,000 to $45,000 or more. For AI that answers from your own documents, see <Link href="/services/generative-ai-custom-llms#cost">what custom generative AI costs to build and run</Link>.</p>
         </>
       ),
     },

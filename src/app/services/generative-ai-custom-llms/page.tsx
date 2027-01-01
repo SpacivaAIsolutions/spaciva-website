@@ -3,7 +3,7 @@ import GenerativeAIClient from "./GenerativeAIClient";
 
 const TITLE = "Custom Generative AI & LLM Development Services | Spaciva AI";
 const DESCRIPTION =
-  "Custom generative AI built on your own data: model choice, retrieval, fine-tuning, testing, private hosting. Fixed price in writing, and you own the code.";
+  "What custom generative AI and LLM development includes, what it costs to build and run, and how to keep client data private. Fixed price, and you own the code.";
 
 export const metadata: Metadata = {
   title: TITLE,
