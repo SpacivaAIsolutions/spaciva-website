@@ -437,7 +437,7 @@ export default function AIAgentDevelopmentClient() {
             is cheaper and faster to build, and it&apos;s where we start most clients.
           </p>
           <p className="mt-3 text-slate-600">
-            Not sure which you need? <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">Our guide has a quick test</Link>: try writing the rules down.
+            Not sure which you need? <Link href="/guides/automation-vs-ai-agent" className="font-bold text-[#7C3AED] hover:underline">Our guide has a quick test</Link>: try writing the rules down. Working out a budget? See <Link href="/guides/ai-agent-cost" className="font-bold text-[#7C3AED] hover:underline">what an AI agent costs to build and run</Link>.
           </p>
           <p className="mt-3 text-slate-600">
             For everything we build with AI, and what it costs, see <Link href="/services/ai-development" className="font-bold text-[#7C3AED] hover:underline">AI development</Link>.
