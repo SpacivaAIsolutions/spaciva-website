@@ -329,7 +329,8 @@ export default function AiMonitoringMaintenanceClient() {
               </div>
 
               <p className="text-sm font-semibold text-slate-500">
-                From $249/month · Month-to-month, no lock-in · Documentation handed over whether you stay or go
+                From $249/month · Month-to-month, no lock-in · Documentation handed over whether you stay or go.{" "}
+                <Link href="/guides/software-maintenance-cost" className="font-bold text-[#7C3AED] hover:underline">Compare 19 firms&apos; prices</Link>
               </p>
             </div>
 

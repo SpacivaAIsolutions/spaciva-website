@@ -41,7 +41,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p>An automation breaks when something it relies on changes: a login expires, a supplier changes its system, someone edits a form, or an account reaches its limit. A good maintenance plan watches for those changes, alerts a named person, fixes the fault, and recovers the records that were missed. When you compare agencies, ask for all four in writing.</p>
-          <p>We offer <Link href="/services/ai-monitoring-maintenance">monitoring and maintenance plans</Link> from $249 a month. The rest of this guide works whoever you hire, including nobody.</p>
+          <p>We offer <Link href="/services/ai-monitoring-maintenance">monitoring and maintenance plans</Link> from $249 a month, and you can compare them with <Link href="/guides/software-maintenance-cost">what 19 firms charge for software maintenance</Link>. The rest of this guide works whoever you hire, including nobody.</p>
         </>
       ),
     },

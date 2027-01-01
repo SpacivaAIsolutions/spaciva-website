@@ -145,7 +145,7 @@ const DATA: GuideData = {
             ]}
           />
           <p>Ours works out at 15%, because our custom software typically starts at $8,000. The share falls as the build grows. 7L International, which works on large systems, puts it at 3% to 7%.</p>
-          <p>So if your project is small, a separate discovery can be a big part of the bill. That&apos;s a good reason to check whether you need one at all.</p>
+          <p>Remember to budget for <Link href="/guides/software-maintenance-cost">yearly maintenance</Link> as well. If your project is small, a separate discovery can be a big part of the bill. That&apos;s a good reason to check whether you need one at all.</p>
         </>
       ),
     },
