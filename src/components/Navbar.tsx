@@ -228,6 +228,15 @@ export default function Navbar() {
     <header
       className="animate-drop-in fixed top-4 left-0 right-0 z-50 transition-all duration-300 pointer-events-none"
     >
+      {/* Below desktop width the logo sits over the page text, so it needs a solid bar once you scroll. */}
+      <div
+        aria-hidden="true"
+        className={cn(
+          "lg:hidden absolute inset-x-0 -top-4 bottom-0 border-b backdrop-blur-md transition-all duration-300",
+          scrolled ? "opacity-100" : "opacity-0",
+          isDark ? "bg-[#0F172A]/95 border-white/10" : "bg-white/95 border-[#E2E8F0]"
+        )}
+      />
       <div className="max-w-7xl mx-auto px-5 lg:px-10 pointer-events-auto relative" onMouseLeave={() => setHoveredMenu(null)}>
         <div className="flex items-center justify-between h-[64px]">
           {/* Logo */}
