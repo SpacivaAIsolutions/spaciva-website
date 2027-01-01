@@ -176,12 +176,12 @@ const DATA: GuideData = {
       body: (
         <>
           <p>The 15-year rule is in the law itself, but the details could move. Notice 2023-63 is interim guidance written before the 2025 law, and <a href="https://www.irs.gov/pub/irs-drop/n-24-12.pdf" target="_blank" rel="noreferrer">Notice 2024-12</a> has already changed parts of it. It&apos;s still in use: the September 2026 procedure covers businesses that switch in order to rely on it. &quot;Regulations and other guidance&quot; on Sections 174 and 174A are on the Treasury and IRS <a href="https://www.irs.gov/pub/irs-counsel/2026-2027-initial-pgp.pdf" target="_blank" rel="noreferrer">to-do list for October 2026 to September 2027</a>, with no deadline.</p>
-          <p>Two bills in Congress would go further. Neither is law. Both cover payments to foreign persons for services that benefit US consumers:</p>
+          <p>Two bills introduced in 2025 and 2026 would go further. Neither is law. Both cover payments to foreign persons for services that benefit US consumers:</p>
           <ul className="list-disc pl-6 space-y-2 mb-5">
             <li><strong>The <a href="https://www.congress.gov/119/bills/s2976/BILLS-119s2976is.htm" target="_blank" rel="noreferrer">HIRE Act, S. 2976</a></strong> would tax those payments at 25% and stop businesses deducting them. The <a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2976.xml" target="_blank" rel="noreferrer">official record</a> shows it went to the Senate Finance Committee in October 2025, with nothing since.</li>
             <li><strong><a href="https://www.govinfo.gov/content/pkg/BILLS-119hr7559ih/html/BILLS-119hr7559ih.htm" target="_blank" rel="noreferrer">H.R. 7559</a></strong> would stop the deduction but add no new tax. Its <a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7559.xml" target="_blank" rel="noreferrer">official record</a> shows it went to the House Ways and Means Committee in February 2026, with nothing since.</li>
           </ul>
-          <p>This Congress <a href="https://www.everycrsreport.com/reports/IN11569.html" target="_blank" rel="noreferrer">ends by January 3, 2027</a>, and a bill that isn&apos;t law by then <a href="https://www.everycrsreport.com/reports/R41865.html" target="_blank" rel="noreferrer">has to be introduced again</a>. Check Congress.gov for new versions before you sign a long contract.</p>
+          <p>Both belong to the Congress that <a href="https://www.everycrsreport.com/reports/IN11569.html" target="_blank" rel="noreferrer">ends by January 3, 2027</a>, and a bill that isn&apos;t law by then <a href="https://www.everycrsreport.com/reports/R41865.html" target="_blank" rel="noreferrer">has to be introduced again</a>. Check Congress.gov for new versions before you sign a long contract.</p>
         </>
       ),
     },
