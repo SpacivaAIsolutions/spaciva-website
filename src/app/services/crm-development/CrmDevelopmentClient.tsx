@@ -67,11 +67,11 @@ const PROCESS = [
 ];
 
 const MIGRATION_PRINCIPLES = [
-  { title: "Migrate the data, not the mess", desc: "A migration is the one moment you can leave a decade of duplicates, dead fields, and inconsistent values behind. Cleaning during migration costs a fraction of cleaning afterwards, and importing dirty data into a clean system is just relocating the problem." },
+  { title: "Migrate the data, not the mess", desc: "A migration is the one moment you can leave a decade of duplicates, dead fields, and inconsistent values behind. It’s easier to clean records on the way in than to fix them once people are working on them." },
   { title: "Run in parallel before switching", desc: "The old system stays live while the new one is used alongside it for real work. It costs a few extra weeks and it’s the difference between a rollout and an incident." },
   { title: "Migrate history, not just current state", desc: "A CRM without last year’s context is a CRM your team doesn’t trust and quietly works around. Closed deals, old notes, and past correspondence matter more to adoption than any feature." },
   { title: "Train on the real thing", desc: "People learn a system on their own accounts and their own records, not on demo data. Sessions by role, plus written documentation they can actually search afterwards." },
-  { title: "Expect a dip", desc: "Productivity drops for a fortnight after any CRM change. Planning for it beats being surprised by it, and it’s why we don’t recommend going live in your busiest month." },
+  { title: "Expect a dip", desc: "Work slows down for a while after any CRM change. Plan for it, and don’t go live in your busiest month." },
 ];
 
 const OWNERSHIP_BLOCKS = [
@@ -102,11 +102,15 @@ const FAQS = [
   },
   {
     q: "What does custom CRM development cost?",
-    a: "It scales with the number of entities, integrations, and user roles, so we won’t quote a figure before seeing your data model, the gap between a four-entity CRM and a twelve-entity multi-party system is enormous. You get a fixed price in writing before any code is written. The number that matters more is the five-year comparison against licence costs at your projected headcount, we’ll run it with you.",
+    a: "Published prices start at about £10,000, or $25,000, for a small custom CRM and pass $100,000 for a large one. Our custom software typically runs from $8,000 to $45,000 or more. The price depends on how many record types, user roles, and connections you need. You get a fixed price in writing before any code is written.",
   },
   {
     q: "How long does it take?",
-    a: "It depends on entity count and integrations, the same variable that drives cost. Data model and discovery is the first one to two weeks regardless of size. We release core functionality early and add to it rather than disappearing for months.",
+    a: "Other firms publish 8 to 16 weeks for a first version. Ours depends on your record types, user roles, and connections, so we give you a date in writing after one to two weeks of discovery. You’ll see working software on your own data early, not only at the end.",
+  },
+  {
+    q: "Can HubSpot or Zoho hold our own record types?",
+    a: "Yes, on the right plan. HubSpot calls them custom objects and needs an Enterprise subscription. Zoho CRM calls them custom modules and includes them from its Standard plan. Try that first. A custom build makes sense when the links between those records, or who can see them, are the hard part.",
   },
   {
     q: "Is a custom CRM worth it for a small business?",
@@ -192,46 +196,6 @@ const BREADCRUMB_SCHEMA = {
   ],
 };
 
-// Five-year cost comparison, built as inline SVG per the source spec's performance note (no
-// charting library for one static graphic). Deliberately illustrative, not data-driven: the
-// source spec explicitly says not to publish competitor per-seat prices, so this shows the
-// shape of the crossover rather than invented dollar figures. The underlying claim is restated
-// as plain text immediately below for screen readers and search, per the accessibility note.
-function CostChart() {
-  const years = [1, 2, 3, 4, 5];
-  const licenceY = [172, 148, 118, 82, 40];
-  const buildY = [130, 108, 98, 92, 88];
-  const toPoints = (ys: number[]) => ys.map((y, i) => `${40 + i * 90},${y}`).join(" ");
-
-  return (
-    <div>
-      <svg
-        viewBox="0 0 480 200"
-        className="w-full h-auto"
-        role="img"
-        aria-label="Line chart, illustrative not measured: over five years, off-the-shelf per-seat licence cost climbs steadily as headcount grows, while custom build cost starts higher in year one, then flattens because additional users mainly affect hosting rather than licensing. The two lines cross partway through the five-year period, with the exact point depending on headcount."
-      >
-        <line x1="40" y1="10" x2="40" y2="180" stroke="#E2E8F0" strokeWidth="1" />
-        <line x1="40" y1="180" x2="460" y2="180" stroke="#E2E8F0" strokeWidth="1" />
-        <polyline points={toPoints(licenceY)} fill="none" stroke="#F59E0B" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-        <polyline points={toPoints(buildY)} fill="none" stroke="#7C3AED" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-        {years.map((yr, i) => (
-          <text key={yr} x={40 + i * 90} y="196" fontSize="11" fill="#94A3B8" textAnchor="middle">Yr {yr}</text>
-        ))}
-      </svg>
-      <div className="flex flex-wrap gap-5 mt-2">
-        <span className="inline-flex items-center gap-2 text-xs font-semibold text-slate-600">
-          <span className="w-3 h-3 rounded-full bg-amber-500 inline-block" /> Off-the-shelf, per-seat licence
-        </span>
-        <span className="inline-flex items-center gap-2 text-xs font-semibold text-slate-600">
-          <span className="w-3 h-3 rounded-full bg-[#7C3AED] inline-block" /> Custom build plus maintenance
-        </span>
-      </div>
-      <p className="text-xs text-slate-500 mt-2">Illustrative shape, not measured data. Run your own numbers with the method below.</p>
-    </div>
-  );
-}
-
 export default function CrmDevelopmentClient() {
   return (
     <div className="min-h-screen bg-[#0F172A] text-white selection:bg-[#7C3AED]/30 selection:text-white font-sans overflow-x-clip">
@@ -258,7 +222,7 @@ export default function CrmDevelopmentClient() {
               </h1>
 
               <p className="text-lg md:text-xl text-white/70 mb-8 leading-relaxed">
-                Some companies run a process no off-the-shelf CRM was designed for. We build bespoke CRMs on your actual data model, your entities, your stages, your rules, integrated with the systems you already run, and handed over as code you own outright.
+                Some companies work in a way no off-the-shelf CRM was designed for. We build bespoke CRMs around your own records, stages, and rules, connect them to the systems you already use, and hand over code you own outright.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 mb-6">
@@ -344,6 +308,24 @@ export default function CrmDevelopmentClient() {
               </p>
             </section>
 
+            <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Can a standard CRM do it instead?</h2>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
+                Often, yes. Standard CRMs have become more flexible, so check these three things before you pay anyone to build. We looked at each page on 1 January 2027.
+              </p>
+              <PlainTable
+                head={["What you need", "What a standard CRM may offer", "What to check"]}
+                rows={[
+                  ["Your own record types, such as homes or jobs", <><a href="https://www.zoho.com/crm/zohocrm-pricing.html" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Zoho CRM</a> includes custom modules from its Standard plan. HubSpot&apos;s <a href="https://knowledge.hubspot.com/object-settings/create-custom-objects" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">custom objects</a> need an Enterprise plan</>, "Whether reports and access rules cover them"],
+                  ["Many people who only look things up", <>HubSpot&apos;s <a href="https://knowledge.hubspot.com/account-management/manage-seats" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">view-only seats</a> are free and unlimited on paid plans</>, "They can't edit records, so they don't suit field staff who fill things in"],
+                  ["Clients or partners logging in", <><a href="https://www.zoho.com/crm/zohocrm-pricing.html" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Zoho CRM</a> lists custom portals from its Professional plan</>, "How many can log in, and what you can change"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed  max-w-[720px]">
+                If one of these covers it, use it. You&apos;ll start sooner and pay less. Look for a ready-made product for your trade as well, because recruitment, training, and property all have them.
+              </p>
+            </section>
+
             {/* Should you actually build one — the signature section, framed as a self-test */}
             <section id="four-tests" className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl scroll-mt-24">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">Four tests. If you fail all four, don&apos;t build one.</h2>
@@ -414,8 +396,22 @@ export default function CrmDevelopmentClient() {
                 </ul>
               </div>
 
-              <p className="text-slate-600 max-w-[680px]">
-                Not in property? The shape matters more than the sector. If the tests above describe your business, the industry is a detail, bring us your data model and we&apos;ll tell you within a week whether a custom build is justified.
+              <h3 className="text-xl md:text-2xl font-extrabold tracking-tight mb-4 text-slate-900">The same idea in other businesses</h3>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
+                These are examples of how the main record changes, not a list of past clients.
+              </p>
+              <PlainTable
+                head={["Business", "The main record", "What has to hang off it"]}
+                rows={[
+                  ["Recruitment agency", "A candidate put forward for a job", "Interviews, both sides' feedback, and the fee"],
+                  ["Training provider", "A course date", "Places left, attendance, and certificates"],
+                  ["Trades and field service", "A job at an address", "Visits, parts used, and photos from site"],
+                  ["Law or consulting firm", "A matter or project", "Deadlines, related parties, and who mustn't see it"],
+                  ["Distributor", "A customer account", "Agreed prices, stock, and repeat orders"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed  max-w-[720px]">
+                Don&apos;t see yours? Tell us what you track and we&apos;ll tell you within a week whether a custom build is justified.
               </p>
             </section>
 
@@ -425,6 +421,9 @@ export default function CrmDevelopmentClient() {
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">How long does custom CRM development take?</h2>
               <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
                 Discovery, pricing, and rollout take roughly three to five weeks between them. The build in the middle depends on how many record types, user roles, and connections you need, so we put a delivery date in writing once we&apos;ve seen them.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
+                For comparison, two other firms publish 8 to 14 weeks and 10 to 16 weeks for a first version (see <a href="#cost" className="font-bold text-[#7C3AED] hover:underline">their prices below</a>). Be wary of anyone who gives you a date before asking what you track.
               </p>
               <h3 className="text-lg font-bold text-slate-900 mb-6">Six stages to a first release</h3>
 
@@ -453,7 +452,7 @@ export default function CrmDevelopmentClient() {
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">CRM data migration: the stage that decides whether anyone uses it</h2>
               <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
-                More custom CRM projects fail at migration and adoption than at engineering. The software works; the rollout doesn&apos;t. Our guide to <Link href="/guides/ux-for-internal-software" className="font-bold text-[#7C3AED] hover:underline">designing software your team will actually use</Link> covers the design side.
+                A new CRM can work perfectly and still fail, because nobody trusts what&apos;s in it or moves over to it. Our guide to <Link href="/guides/ux-for-internal-software" className="font-bold text-[#7C3AED] hover:underline">designing software your team will actually use</Link> covers the design side.
               </p>
 
               <div className="grid sm:grid-cols-2 gap-x-8 gap-y-8">
@@ -469,11 +468,26 @@ export default function CrmDevelopmentClient() {
             {/* What it actually costs — second heavy section: the honest comparison, the
                 five-year chart, then the ongoing-cost warning */}
             <section className="bg-white text-[#0F172A] rounded-[2rem] p-6 sm:p-8 md:p-12 shadow-2xl">
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900">How much does custom CRM development cost?</h2>
+              <h2 id="cost" className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-slate-900 scroll-mt-28">How much does custom CRM development cost?</h2>
               <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
-                The build price depends mainly on five things: record types, user roles, connections, the state of your old data, and who needs to log in. We price it in writing before work starts, after we&apos;ve seen your data. We don&apos;t publish a range because a small CRM and a large one can be many times apart.
+                Firms that publish prices quote from about £10,000, or $25,000, for a small custom CRM, and well over $100,000 for a large one. Our custom software typically runs from $8,000 to $45,000 or more. We price each CRM in writing, before work starts, once we&apos;ve seen your data.
               </p>
-              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">You can judge which end you&apos;re at from this table.</p>
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
+                These are other firms&apos; own published figures, checked on 1 January 2027:
+              </p>
+              <PlainTable
+                head={["Firm", "Smaller CRM", "Larger CRM"]}
+                rows={[
+                  [<a key="d" href="https://www.dotsquares.com/press-and-events/tech/custom-crm-development-cost" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Dotsquares</a>, "$30,000 to $60,000. UK small business: £10,000 to £25,000", "$100,000 to $200,000 or more"],
+                  [<a key="s" href="https://www.softomatesolutions.com/blog/custom-crm-development-cost-uk/" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Softomate</a>, "£15,000 to £35,000, in 8 to 14 weeks", "£35,000 to £350,000 or more, in 14 to 40 weeks"],
+                  [<a key="m" href="https://magora-systems.com/custom-crm-development-cost/" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Magora</a>, "From £10,000 for one team's first version", "£40,000 to £120,000 for sales and service"],
+                  [<a key="a" href="https://appwrk.com/insights/crm-software-development-cost-guide" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Appwrk</a>, "$25,000 to $45,000, in 3 to 4 months", "$50,000 to $200,000 or more, in 4 to 12 months"],
+                  [<a key="w" href="https://webisoft.com/articles/custom-crm-development-cost" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Webisoft</a>, "$40,000 to $90,000, in 10 to 16 weeks", "$90,000 to $600,000 or more, in 4 to 14 months"],
+                ]}
+              />
+              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
+                Each firm means something different by &quot;small&quot;, so ask what&apos;s included before you compare. The price depends mostly on these five things:
+              </p>
               <PlainTable
                 head={["What decides it", "Smaller build", "Larger build"]}
                 rows={[
@@ -487,38 +501,22 @@ export default function CrmDevelopmentClient() {
               <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
                 The cheapest way to cut the price is to leave things out of the first release. If you can&apos;t yet say what goes in, a <Link href="/services/discovery-sprint" className="font-bold text-[#7C3AED] hover:underline">discovery sprint</Link> gives you a written scope you can use to compare quotes from any developer.
               </p>
-              <h3 className="text-xl md:text-2xl font-extrabold tracking-tight mb-4 text-slate-900">Build versus licence, over five years</h3>
-              <p className="text-slate-600 leading-relaxed mb-8 max-w-[720px]">
-                The comparison people make is build cost versus annual licence, and it makes custom builds look expensive. The comparison that matters runs over the life of the system.
+              <h3 className="text-xl md:text-2xl font-extrabold tracking-tight mb-4 text-slate-900">How many users make a build worth it?</h3>
+              <p className="text-slate-600 leading-relaxed mb-4 max-w-[720px]">
+                It depends on the plan you&apos;d otherwise pay for. Take a made-up build at $45,000, with five years of upkeep on our $599 plan and $100 a month for hosting. That comes to $86,341.
               </p>
-
-              <div className="bg-slate-50 rounded-2xl border border-slate-100 p-6 mb-8">
-                <CostChart />
-              </div>
-
-              <div className="flex flex-col gap-5 mb-8 max-w-[720px]">
-                <p className="text-slate-600 leading-relaxed"><span className="font-bold text-slate-900">Off-the-shelf costs</span> scale with headcount: per-seat licences, higher tiers to unlock features you need, paid add-ons, connector subscriptions, and implementation or consultancy. The number goes up as you grow, and you own nothing at the end of any of it.</p>
-                <p className="text-slate-600 leading-relaxed"><span className="font-bold text-slate-900">A custom build costs</span> more upfront and then flattens: development, hosting, and ongoing maintenance. Adding a hundred users changes your hosting bill, not your licence bill. You own the asset.</p>
-                <p className="text-slate-600 leading-relaxed"><span className="font-bold text-slate-900">Where the crossover lands</span> depends almost entirely on user count. At ten users, off-the-shelf wins decisively and you shouldn&apos;t be reading this page. At two hundred users on a mid-tier plan, the licence cost over five years is frequently several times a custom build. Somewhere between those, it flips.</p>
-              </div>
-
-              <blockquote className="border-l-4 border-[#7C3AED] bg-[#F5F3FF] rounded-r-2xl px-6 py-6 text-slate-800 leading-relaxed mb-6">
-                Run your own version of this before you talk to anyone. Take your current per-user cost, multiply by your realistic headcount in three years, multiply by sixty months, and add your add-ons and implementation fees. That&apos;s the number to compare against. We&apos;ll do it with you on the call, but the arithmetic doesn&apos;t need us.
-              </blockquote>
-              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-100 mb-6">
-                <h4 className="font-bold text-slate-900 mb-3">A made-up example</h4>
-                <p className="text-slate-600 text-sm leading-relaxed mb-3">
-                  A property firm expects 60 people to need access in three years: agents, office staff, and contractors. Say the plan it needs costs $80 per user a month. 60 users x $80 x 60 months is $288,000, before add-ons and setup. That&apos;s enough to make a fixed build price plus five years of hosting and upkeep worth comparing.
-                </p>
-                <p className="text-slate-600 text-sm leading-relaxed mb-3">
-                  With 10 users the same sum is $48,000. At that size, a standard CRM is usually the better buy.
-                </p>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  The $80 is invented. Use the current price for the plan you&apos;d really need, from <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Salesforce</a>, <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">HubSpot</a>, or whichever CRM you&apos;re considering.
-                </p>
-              </div>
-              <p className="text-slate-600 leading-relaxed max-w-[720px] mb-10">
-                Want a page you can share with your team? <Link href="/guides/build-vs-license-crm" className="font-bold text-[#7C3AED] hover:underline">Our build vs license guide</Link> lists the numbers to collect and the four situations where building wins.
+              <ul className="flex flex-col gap-3 mb-6 max-w-[720px]">
+                <li className="text-slate-600 leading-relaxed flex gap-3">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">Against a $100 plan,</span> such as <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noreferrer" className="font-bold text-[#7C3AED] hover:underline">Salesforce Pro Suite</a>, the build is cheaper from about 15 users.</span>
+                </li>
+                <li className="text-slate-600 leading-relaxed flex gap-3">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2.5 shrink-0" />
+                  <span><span className="font-bold text-slate-900">Against a $25 plan,</span> such as Salesforce Starter Suite, it takes about 58.</span>
+                </li>
+              </ul>
+              <p className="text-slate-600 leading-relaxed mb-10 max-w-[720px]">
+                So price the cheapest plan that does what you need, not the most popular one. A bigger build needs more users to pay off. <Link href="/guides/build-vs-license-crm" className="font-bold text-[#7C3AED] hover:underline">Our build vs license guide</Link> has the full sums for 10 to 200 users, and shows how to run your own.
               </p>
 
               <div className="border-t border-slate-100 pt-8">
