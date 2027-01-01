@@ -251,7 +251,7 @@ export default function SpreadsheetToWebAppPage() {
             your accounts, you may just need a{" "}
             <Link href="/services/quickbooks-xero-integration" className={INLINE_LINK}>QuickBooks or Xero connection</Link>. If
             there&apos;s no spreadsheet to replace and you&apos;re starting from a process, see{" "}
-            <Link href="/services/internal-business-tools" className={INLINE_LINK}>internal business tools</Link>.
+            <Link href="/services/internal-business-tools" className={INLINE_LINK}>internal business tools</Link>. If the sheet tracks customers and deals, see <Link href="/services/crm-development" className={INLINE_LINK}>custom CRM development</Link>.
           </p>
         </div>
       </section>

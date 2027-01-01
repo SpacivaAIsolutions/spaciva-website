@@ -3,7 +3,7 @@ import CrmDevelopmentClient from "./CrmDevelopmentClient";
 
 const TITLE = "Custom CRM Development Services (Bespoke CRM) | Spaciva AI";
 const DESCRIPTION =
-  "Custom and bespoke CRM development for firms off-the-shelf systems don't fit. Fixed price, no per-seat fees, your old data moved, and you own the code.";
+  "Custom and bespoke CRM development at a fixed price, with no per-user fees. See what a CRM costs to build, when not to build one, and what you'll own.";
 
 export const metadata: Metadata = {
   title: TITLE,

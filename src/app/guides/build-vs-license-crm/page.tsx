@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
 import GuideArticle, { type GuideData } from "@/components/GuideArticle";
+import { PlainTable } from "@/components/AiDevelopmentPage";
 
 const TITLE = "Build vs License a CRM: The Five-Year Cost Math | Spaciva AI";
 const DESCRIPTION =
@@ -34,6 +35,7 @@ const DATA: GuideData = {
   intro:
     "The comparison most teams make is a custom build's cost against one year of licences, and it makes building look expensive. The comparison that matters runs over the life of the system. Here's how to run it, and the four situations where building actually wins.",
   published: "2026-10-29",
+  updated: "2027-01-01",
   sections: [
     {
       heading: "Start with the default: license",
@@ -47,7 +49,7 @@ const DATA: GuideData = {
         <>
           <p><strong>Off-the-shelf costs scale with headcount:</strong> per-seat licences, higher tiers to unlock features you need, paid add-ons, connector subscriptions, and implementation or consultancy. The number rises as you grow, and you own nothing at the end of it.</p>
           <p><strong>A custom build costs more upfront and then flattens:</strong> development, hosting, and ongoing maintenance. Adding a hundred users changes your hosting bill, not your licence bill, and you own the asset.</p>
-          <p>Where the curves cross depends almost entirely on user count. At ten users, off-the-shelf wins decisively. At a couple of hundred users on a mid-tier plan, five years of licences frequently costs several times a custom build. Somewhere between those, it flips.</p>
+          <p>Where the curves cross depends almost entirely on user count. At ten users on an entry or mid-tier plan, off-the-shelf wins. At a couple of hundred users on a mid-tier plan, five years of licences can cost several times a custom build. Somewhere between those, it flips.</p>
         </>
       ),
     },
@@ -63,6 +65,34 @@ const DATA: GuideData = {
             <li>Add-ons, connectors, and implementation fees over the same period.</li>
           </ol>
           <p>Multiply the first three and add the fourth. That&apos;s the figure to compare against a build&apos;s fixed price plus five years of hosting and maintenance. If the licence figure isn&apos;t clearly higher, license.</p>
+        </>
+      ),
+    },
+    {
+      heading: "What five years of licences cost at today's prices",
+      body: (
+        <>
+          <p>These are list prices per user a month, checked on 1 January 2027, multiplied by 60 months. They leave out tax, add-ons, and setup help. You may be offered a discount.</p>
+          <PlainTable
+            head={["Users", "Salesforce Starter, $25", "HubSpot Professional, $90", "Salesforce Pro Suite, $100", "Salesforce Core, $195"]}
+            rows={[
+              ["10", "$15,000", "$55,500", "$60,000", "$117,000"],
+              ["25", "$37,500", "$136,500", "$150,000", "$292,500"],
+              ["60", "$90,000", "$325,500", "$360,000", "$702,000"],
+              ["200", "$300,000", "$1,081,500", "$1,200,000", "$2,340,000"],
+            ]}
+          />
+          <p>Sources: <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noreferrer">Salesforce</a> and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noreferrer">HubSpot Sales Hub</a>. The HubSpot figures use its yearly price and include the required $1,500 onboarding fee.</p>
+          <p>Now compare that with a build. These two are made-up examples. Each adds our $599 monthly care plan, with the first month included, and $100 a month for hosting:</p>
+          <PlainTable
+            head={["Build price", "Five-year total", "Users to beat a $100 plan", "Users to beat a $25 plan"]}
+            rows={[
+              ["$45,000", "$86,341", "15", "58"],
+              ["$90,000", "$131,341", "22", "88"],
+            ]}
+          />
+          <p>The plan matters as much as the number of people. If a $25 plan does the job, most small firms will never earn back a build. Big new features cost extra on a custom CRM too, so leave room for them.</p>
+          <p>For what firms charge to build one, see <Link href="/services/crm-development#cost">published custom CRM prices</Link>.</p>
         </>
       ),
     },
@@ -93,7 +123,7 @@ const DATA: GuideData = {
     pitch: "When your process doesn't fit HubSpot or Salesforce, we build the CRM that does: your data model, your workflow, and your code, fully owned by you. We'll run the five-year comparison with you before quoting.",
   },
   faqs: [
-    { q: "How much does a custom CRM cost?", a: "It scales with the number of entities, integrations, and user roles, so a responsible quote needs your data model first. The more useful number is the five-year comparison against licences at your projected headcount." },
+    { q: "How much does a custom CRM cost?", a: "Firms that publish prices quote from about £10,000, or $25,000, for a small one, and over $100,000 for a large one. Our custom software typically runs from $8,000 to $45,000 or more. It depends on how many record types, connections, and user roles you need, so compare five-year totals, not only the build price." },
     { q: "Can we migrate our existing data?", a: "Yes. Migration is scoped as part of the build, with validation so duplicates and bad records are caught rather than imported." },
     { q: "Isn't a custom build risky to maintain?", a: "Only if you don't own it. With the code, database, and documentation in your accounts, any competent team can maintain it, including your own." },
   ],

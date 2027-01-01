@@ -154,7 +154,7 @@ const DATA: GuideData = {
       heading: "When you really need a new CRM",
       body: (
         <>
-          <p>Late data alone isn&apos;t a reason to switch. You&apos;d move the same gaps and duplicates into a new system. Think about replacing the CRM if it has no way to connect to other software, if it can&apos;t hold the thing your business tracks (such as properties or shipments), or if licences for everyone who needs access cost too much. Our guide to <Link href="/guides/build-vs-license-crm">building or licensing a CRM</Link> shows how to compare the costs.</p>
+          <p>Late data alone isn&apos;t a reason to switch. You&apos;d move the same gaps and duplicates into a new system. Think about replacing the CRM if it has no way to connect to other software, if it can&apos;t hold the thing your business tracks (such as properties or shipments), or if licences for everyone who needs access cost too much. That&apos;s when <Link href="/services/crm-development">custom CRM development</Link> is worth pricing. Our guide to <Link href="/guides/build-vs-license-crm">building or licensing a CRM</Link> shows how to compare the costs.</p>
         </>
       ),
     },
