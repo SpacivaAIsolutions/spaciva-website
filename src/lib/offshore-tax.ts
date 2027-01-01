@@ -61,6 +61,6 @@ export function offshoreVerdict(input: OffshoreInput, r: OffshoreResult): { titl
 
   const gap = r.usCost - r.offshoreCost;
   if (Math.abs(gap) < input.offshore * 0.02) return { title: "They cost about the same after tax", why: "Choose on the work, the working hours, and who you trust to support it." };
-  if (gap > 0) return { title: `The offshore quote costs about ${dollars(gap)} less`, why: "That's after tax, in today's money. Year-one tax is still higher, so check your cash too." };
-  return { title: `The US quote costs about ${dollars(-gap)} less`, why: "That's after tax, in today's money. The slower deduction cancels the lower price." };
+  if (gap > 0) return { title: `The offshore quote costs about ${dollars(gap)} less`, why: "That's after tax, in today's money. You'd deduct far less in year one, so check your cash too." };
+  return { title: `The US quote costs about ${dollars(-gap)} less`, why: input.us > input.offshore ? "That's after tax, in today's money. The slower deduction cancels the lower offshore price." : "That's after tax, in today's money." };
 }
