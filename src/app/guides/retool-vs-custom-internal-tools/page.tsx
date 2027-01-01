@@ -147,7 +147,7 @@ const DATA: GuideData = {
             ]}
           />
           <p>SilentCore&apos;s and Eltherion&apos;s figures are their estimates, not quotes. All three sell this work, and so do we.</p>
-          <p>The build isn&apos;t the last bill. You&apos;ll also pay for hosting, and for someone to fix and update it. Our <Link href="/services/ai-monitoring-maintenance">care plans</Link> start at $249 a month after the first month, or $599 with regular small changes included.</p>
+          <p>The build isn&apos;t the last bill. You&apos;ll also pay for hosting, and for someone to fix and update it. Our <Link href="/services/ai-monitoring-maintenance">care plans</Link> start at $249 a month after the first month, or $599 with regular small changes included. See <Link href="/guides/software-maintenance-cost">what a full year of maintenance costs</Link>.</p>
         </>
       ),
     },
