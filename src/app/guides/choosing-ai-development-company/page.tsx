@@ -65,7 +65,7 @@ const DATA: GuideData = {
       body: (
         <>
           <p><strong>4. Where does our data go, and who can see it?</strong> Ask for a list: hosting, the AI model provider, any other tools, and the people with access, including their countries. If you&apos;re in the UK or the UAE, access from abroad can bring legal steps. We cover both on our <Link href="/services/ai-development-uk">UK</Link> and <Link href="/services/ai-development-uae">UAE</Link> pages.</p>
-          <p><strong>5. Is it used to train anyone&apos;s model?</strong> The answer should be no, and it should be in the contract, not only in an email.</p>
+          <p><strong>5. Is it used to train anyone&apos;s model?</strong> The answer should be no, and it should be in the contract, not only in an email. We list <Link href="/services/generative-ai-custom-llms#private-data">four ways to keep confidential data private</Link>, from the simplest to hosting your own model.</p>
         </>
       ),
     },
