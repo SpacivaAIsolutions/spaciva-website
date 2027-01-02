@@ -79,7 +79,7 @@ const DATA: GuideData = {
           <ul className="list-disc pl-6 space-y-2 mb-5">
             <li><strong>QuickBooks</strong> suits a business with one stock location, where the person who receives goods already works in QuickBooks. It&apos;s also what the official stock sync expects.</li>
             <li><strong>Shopify</strong> suits a business that sells almost everything there and counts stock there. Leave the stock sync to Shopify switched off, and use QuickBooks for the money.</li>
-            <li><strong>A separate stock system</strong> suits several warehouses, several sales channels, or products you assemble. Shopify and QuickBooks both take their numbers from it. Our page on <Link href="/services/inventory-management">custom inventory management software</Link> covers that setup.</li>
+            <li><strong>A separate stock system</strong> suits several warehouses, several sales channels, or products you assemble. Shopify and QuickBooks both take their numbers from it. Our page on <Link href="/services/inventory-management">custom inventory management software</Link> covers that setup, and our page for <Link href="/industries/retail-ecommerce">online shops and retailers</Link> shows how the same item gets sold twice.</li>
           </ul>
         </>
       ),
