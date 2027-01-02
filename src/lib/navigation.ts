@@ -84,6 +84,7 @@ export const CASE_STUDY_LINKS = [
 
 // Newest first. The /guides index and each guide's "more guides" list render from this.
 export const GUIDES = [
+  { title: "What a Progressive Web App Costs", href: "/guides/progressive-web-app-cost", desc: "Published prices from 14 firms, what offline use adds, and when an ordinary website will do.", published: "2027-01-02" },
   { title: "What Software Maintenance Costs a Year", href: "/guides/software-maintenance-cost", desc: "Published plans from 19 firms, why the 15% to 25% rule can mislead you, and a full year's bill worked out.", published: "2027-01-01" },
   { title: "What a Discovery Sprint Costs", href: "/guides/discovery-sprint-cost", desc: "Published prices from 21 firms, whether the fee comes off the build, and when you can skip it.", published: "2027-01-01" },
   { title: "Retool or Custom Internal Tools", href: "/guides/retool-vs-custom-internal-tools", desc: "What Retool costs at 10 to 100 people, when a custom build costs less, and what you can take if you leave.", published: "2027-01-01" },
